@@ -1,0 +1,18 @@
+# Python / tool caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local-only files (not part of the submission ZIP)
+warehouse/assistant_log.duckdb
+warehouse/assistant_log.duckdb.wal
+warehouse/*.wal
+.claude/
+~$*
+
+# Credentials never belong in the repository
+.env
+.streamlit/secrets.toml

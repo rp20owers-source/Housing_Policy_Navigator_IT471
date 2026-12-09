@@ -1,0 +1,16 @@
+town_name,county_name,renter_households,avg_annual_filings,filing_rate_per_1000_renters,rent_burden_30plus_pct,median_renter_income,share_of_state_filings_pct
+Randolph,Norfolk,3663,374.0,102.1,62.1,60775.0,1.1
+Wareham,Plymouth,1712,134.0,78.0,51.4,59327.0,0.4
+Bridgewater,Plymouth,2224,171.0,76.9,54.2,73477.0,0.5
+Springfield,Hampden,29093,2152.0,74.0,57.7,29895.0,6.3
+Tewksbury,Middlesex,1813,133.0,73.4,58.9,66563.0,0.4
+Framingham,Middlesex,12123,836.0,69.0,53.4,69485.0,2.4
+Braintree,Norfolk,3233,218.0,67.4,52.9,69350.0,0.6
+Holyoke,Hampden,9172,602.0,65.6,51.7,31483.0,1.8
+Stoughton,Norfolk,2932,187.0,63.8,68.4,56155.0,0.5
+Rockland,Plymouth,1623,102.0,62.5,51.7,56773.0,0.3
+Athol,Worcester,1299,80.0,61.6,57.5,31278.0,0.2
+Brockton,Plymouth,15365,908.0,59.1,54.5,50948.0,2.7
+Pittsfield,Berkshire,7250,425.0,58.6,52.8,38227.0,1.2
+Ware,Hampshire,1229,70.0,57.0,64.3,28769.0,0.2
+Norwood,Norfolk,6104,333.0,54.5,54.3,70525.0,1.0

@@ -1,0 +1,176 @@
+year,filing_cause,outcome,cases
+2018,Cause,Dismissed,1633
+2018,Cause,Defaulted,1768
+2018,Cause,Mediated,3454
+2018,Cause,Heard,975
+2018,Cause,Other,181
+2018,Foreclosure,Dismissed,272
+2018,Foreclosure,Defaulted,493
+2018,Foreclosure,Mediated,553
+2018,Foreclosure,Heard,77
+2018,Foreclosure,Other,0
+2018,No Fault,Dismissed,558
+2018,No Fault,Defaulted,496
+2018,No Fault,Mediated,1962
+2018,No Fault,Heard,106
+2018,No Fault,Other,1
+2018,Non-payment,Dismissed,5277
+2018,Non-payment,Defaulted,5231
+2018,Non-payment,Mediated,11252
+2018,Non-payment,Heard,416
+2018,Non-payment,Other,1
+2018,Unknown/Other,Dismissed,2
+2018,Unknown/Other,Defaulted,0
+2018,Unknown/Other,Mediated,1
+2018,Unknown/Other,Heard,2
+2018,Unknown/Other,Other,0
+2019,Cause,Dismissed,951
+2019,Cause,Defaulted,972
+2019,Cause,Mediated,2340
+2019,Cause,Heard,343
+2019,Cause,Other,47
+2019,Foreclosure,Dismissed,161
+2019,Foreclosure,Defaulted,312
+2019,Foreclosure,Mediated,370
+2019,Foreclosure,Heard,57
+2019,Foreclosure,Other,1
+2019,No Fault,Dismissed,598
+2019,No Fault,Defaulted,574
+2019,No Fault,Mediated,2062
+2019,No Fault,Heard,124
+2019,No Fault,Other,1
+2019,Non-payment,Dismissed,5472
+2019,Non-payment,Defaulted,5192
+2019,Non-payment,Mediated,11255
+2019,Non-payment,Heard,332
+2019,Non-payment,Other,11
+2019,Unknown/Other,Dismissed,305
+2019,Unknown/Other,Defaulted,555
+2019,Unknown/Other,Mediated,721
+2019,Unknown/Other,Heard,461
+2019,Unknown/Other,Other,36
+2020,Cause,Dismissed,393
+2020,Cause,Defaulted,208
+2020,Cause,Mediated,1240
+2020,Cause,Heard,313
+2020,Cause,Other,683
+2020,Foreclosure,Dismissed,52
+2020,Foreclosure,Defaulted,64
+2020,Foreclosure,Mediated,106
+2020,Foreclosure,Heard,27
+2020,Foreclosure,Other,2
+2020,No Fault,Dismissed,245
+2020,No Fault,Defaulted,137
+2020,No Fault,Mediated,394
+2020,No Fault,Heard,114
+2020,No Fault,Other,8
+2020,Non-payment,Dismissed,3694
+2020,Non-payment,Defaulted,1755
+2020,Non-payment,Mediated,3477
+2020,Non-payment,Heard,671
+2020,Non-payment,Other,104
+2020,Unknown/Other,Dismissed,0
+2020,Unknown/Other,Defaulted,0
+2020,Unknown/Other,Mediated,3
+2020,Unknown/Other,Heard,3
+2020,Unknown/Other,Other,3
+2021,Cause,Dismissed,1127
+2021,Cause,Defaulted,809
+2021,Cause,Mediated,1549
+2021,Cause,Heard,250
+2021,Cause,Other,1
+2021,Foreclosure,Dismissed,43
+2021,Foreclosure,Defaulted,57
+2021,Foreclosure,Mediated,80
+2021,Foreclosure,Heard,10
+2021,Foreclosure,Other,0
+2021,No Fault,Dismissed,1091
+2021,No Fault,Defaulted,741
+2021,No Fault,Mediated,1934
+2021,No Fault,Heard,100
+2021,No Fault,Other,0
+2021,Non-payment,Dismissed,6580
+2021,Non-payment,Defaulted,2796
+2021,Non-payment,Mediated,2806
+2021,Non-payment,Heard,299
+2021,Non-payment,Other,4
+2021,Unknown/Other,Dismissed,1
+2021,Unknown/Other,Defaulted,0
+2021,Unknown/Other,Mediated,0
+2021,Unknown/Other,Heard,3
+2021,Unknown/Other,Other,1
+2022,Cause,Dismissed,1232
+2022,Cause,Defaulted,1223
+2022,Cause,Mediated,2120
+2022,Cause,Heard,442
+2022,Cause,Other,5
+2022,Foreclosure,Dismissed,70
+2022,Foreclosure,Defaulted,124
+2022,Foreclosure,Mediated,158
+2022,Foreclosure,Heard,27
+2022,Foreclosure,Other,0
+2022,No Fault,Dismissed,1322
+2022,No Fault,Defaulted,1031
+2022,No Fault,Mediated,2819
+2022,No Fault,Heard,255
+2022,No Fault,Other,1
+2022,Non-payment,Dismissed,6916
+2022,Non-payment,Defaulted,4511
+2022,Non-payment,Mediated,5065
+2022,Non-payment,Heard,875
+2022,Non-payment,Other,5
+2022,Unknown/Other,Dismissed,0
+2022,Unknown/Other,Defaulted,0
+2022,Unknown/Other,Mediated,1
+2022,Unknown/Other,Heard,4
+2022,Unknown/Other,Other,0
+2023,Cause,Dismissed,1240
+2023,Cause,Defaulted,1002
+2023,Cause,Mediated,2123
+2023,Cause,Heard,312
+2023,Cause,Other,5
+2023,Foreclosure,Dismissed,62
+2023,Foreclosure,Defaulted,122
+2023,Foreclosure,Mediated,119
+2023,Foreclosure,Heard,17
+2023,Foreclosure,Other,0
+2023,No Fault,Dismissed,1049
+2023,No Fault,Defaulted,977
+2023,No Fault,Mediated,2482
+2023,No Fault,Heard,133
+2023,No Fault,Other,0
+2023,Non-payment,Dismissed,8632
+2023,Non-payment,Defaulted,5513
+2023,Non-payment,Mediated,9617
+2023,Non-payment,Heard,746
+2023,Non-payment,Other,10
+2023,Unknown/Other,Dismissed,2
+2023,Unknown/Other,Defaulted,10
+2023,Unknown/Other,Mediated,2
+2023,Unknown/Other,Heard,3
+2023,Unknown/Other,Other,0
+2024,Cause,Dismissed,1143
+2024,Cause,Defaulted,1022
+2024,Cause,Mediated,2279
+2024,Cause,Heard,288
+2024,Cause,Other,3
+2024,Foreclosure,Dismissed,54
+2024,Foreclosure,Defaulted,88
+2024,Foreclosure,Mediated,114
+2024,Foreclosure,Heard,13
+2024,Foreclosure,Other,0
+2024,No Fault,Dismissed,1015
+2024,No Fault,Defaulted,888
+2024,No Fault,Mediated,2382
+2024,No Fault,Heard,150
+2024,No Fault,Other,1
+2024,Non-payment,Dismissed,8715
+2024,Non-payment,Defaulted,5110
+2024,Non-payment,Mediated,9972
+2024,Non-payment,Heard,681
+2024,Non-payment,Other,20
+2024,Unknown/Other,Dismissed,3
+2024,Unknown/Other,Defaulted,4
+2024,Unknown/Other,Mediated,3
+2024,Unknown/Other,Heard,3
+2024,Unknown/Other,Other,0

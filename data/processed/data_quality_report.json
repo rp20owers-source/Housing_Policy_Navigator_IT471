@@ -1,0 +1,221 @@
+{
+  "acs_release": "ACS 2024 5-year (2020-2024)",
+  "acs_towns": 351,
+  "acs_towns_missing_median_rent": 18,
+  "acs_renter_totals_agree_b25003_b25032_b25036": true,
+  "state_benchmarks": {
+    "population": 7044056.0,
+    "occupied_households": 2785042.0,
+    "renter_households": 1043884.0,
+    "renter_share_pct": 37.5,
+    "median_gross_rent": 1762.0,
+    "median_renter_income": 60987.0,
+    "rent_burden_30plus_pct": 51.8,
+    "rent_burden_50plus_pct": 26.1,
+    "rent_to_income_pct": 34.7,
+    "median_household_income": 103960.0,
+    "poverty_rate_pct": 10.0,
+    "housing_units": 3030406.0,
+    "vacant_for_rent": 38130.0,
+    "rental_vacancy_rate_pct": 3.5,
+    "median_rent_pct_of_income": 30.9,
+    "renter_units_single_family_pct": 14.2,
+    "renter_units_2to4_pct": 36.6,
+    "renter_units_20plus_pct": 27.2,
+    "renter_units_built_1980_later_pct": 30.3
+  },
+  "eviction_years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "raw_place_rows": 2081,
+  "match_type_counts": [
+    {
+      "match_type": "alias",
+      "count": 10,
+      "sum": 927
+    },
+    {
+      "match_type": "ambiguous",
+      "count": 13,
+      "sum": 160
+    },
+    {
+      "match_type": "exact",
+      "count": 1489,
+      "sum": 122204
+    },
+    {
+      "match_type": "invalid",
+      "count": 5,
+      "sum": 198
+    },
+    {
+      "match_type": "missing",
+      "count": 5,
+      "sum": 24180
+    },
+    {
+      "match_type": "neighborhood",
+      "count": 90,
+      "sum": 17050
+    },
+    {
+      "match_type": "out_of_state",
+      "count": 2,
+      "sum": 2
+    },
+    {
+      "match_type": "village",
+      "count": 467,
+      "sum": 6203
+    }
+  ],
+  "unmatched_place_names": [],
+  "reconciliation": [
+    {
+      "year": 2021,
+      "period_start": "2021-01-01",
+      "period_end": "2021-12-31",
+      "total_cases": 22792,
+      "parsed_place_total": 22791,
+      "allocated_to_towns": 17076,
+      "unallocated": 5715,
+      "difference_vs_page_total": 1,
+      "pct_allocated": 74.9,
+      "county_table_total": 17089
+    },
+    {
+      "year": 2022,
+      "period_start": "2022-01-01",
+      "period_end": "2022-12-31",
+      "total_cases": 32797,
+      "parsed_place_total": 32792,
+      "allocated_to_towns": 26071,
+      "unallocated": 6721,
+      "difference_vs_page_total": 5,
+      "pct_allocated": 79.5,
+      "county_table_total": 26084
+    },
+    {
+      "year": 2023,
+      "period_start": "2023-01-01",
+      "period_end": "2023-12-31",
+      "total_cases": 38863,
+      "parsed_place_total": 38859,
+      "allocated_to_towns": 31294,
+      "unallocated": 7565,
+      "difference_vs_page_total": 4,
+      "pct_allocated": 80.5,
+      "county_table_total": 31331
+    },
+    {
+      "year": 2024,
+      "period_start": "2024-01-01",
+      "period_end": "2024-12-31",
+      "total_cases": 38994,
+      "parsed_place_total": 38596,
+      "allocated_to_towns": 35911,
+      "unallocated": 2685,
+      "difference_vs_page_total": 398,
+      "pct_allocated": 92.1,
+      "county_table_total": 36365
+    },
+    {
+      "year": 2025,
+      "period_start": "2025-01-01",
+      "period_end": "2025-12-31",
+      "total_cases": 37886,
+      "parsed_place_total": 37886,
+      "allocated_to_towns": 36032,
+      "unallocated": 1854,
+      "difference_vs_page_total": 0,
+      "pct_allocated": 95.1,
+      "county_table_total": 36075
+    }
+  ],
+  "towns_with_filings_any_year": 339,
+  "mapc_rows": 147,
+  "outcome_report_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "outcome_report_place_rows": 2977,
+  "outcome_report_unmatched_place_names": [],
+  "outcome_report_reconciliation": [
+    {
+      "year": 2018,
+      "total_cases": 39840,
+      "parsed_place_total": 39578,
+      "allocated_to_towns": 39198,
+      "unallocated": 380,
+      "difference_vs_page_total": 262,
+      "pct_allocated": 98.4
+    },
+    {
+      "year": 2019,
+      "total_cases": 37544,
+      "parsed_place_total": 37544,
+      "allocated_to_towns": 36130,
+      "unallocated": 1414,
+      "difference_vs_page_total": 0,
+      "pct_allocated": 96.2
+    },
+    {
+      "year": 2020,
+      "total_cases": 15331,
+      "parsed_place_total": 15325,
+      "allocated_to_towns": 15149,
+      "unallocated": 176,
+      "difference_vs_page_total": 6,
+      "pct_allocated": 98.8
+    },
+    {
+      "year": 2021,
+      "total_cases": 22783,
+      "parsed_place_total": 22782,
+      "allocated_to_towns": 22531,
+      "unallocated": 251,
+      "difference_vs_page_total": 1,
+      "pct_allocated": 98.9
+    },
+    {
+      "year": 2022,
+      "total_cases": 32683,
+      "parsed_place_total": 32676,
+      "allocated_to_towns": 32409,
+      "unallocated": 267,
+      "difference_vs_page_total": 7,
+      "pct_allocated": 99.2
+    },
+    {
+      "year": 2023,
+      "total_cases": 38754,
+      "parsed_place_total": 38750,
+      "allocated_to_towns": 38389,
+      "unallocated": 361,
+      "difference_vs_page_total": 4,
+      "pct_allocated": 99.1
+    },
+    {
+      "year": 2024,
+      "total_cases": 38266,
+      "parsed_place_total": 37872,
+      "allocated_to_towns": 37301,
+      "unallocated": 571,
+      "difference_vs_page_total": 394,
+      "pct_allocated": 97.5
+    }
+  ],
+  "outcome_report_tables_reconciled": "outcomes = disposed, representation = total cases, judgments by cause = judgments entered, disposed + not disposed = total (all years)",
+  "policy_sections_loaded": 21,
+  "policy_sections_rejected": []
+}

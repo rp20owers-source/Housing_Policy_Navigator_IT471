@@ -1,0 +1,3 @@
+# Store every file byte-for-byte: raw sources are verified by SHA-256 (data/raw/extract_manifest.json),
+# so line endings must not change on checkout.
+* -text

@@ -1,0 +1,21 @@
+cause_name,fault_group,outcome_name,cases,share_of_cause_pct
+Non-payment,tenant-fault,Mediated,19589.0,40.0
+Non-payment,tenant-fault,Dismissed,17347.0,35.4
+Non-payment,tenant-fault,Defaulted,10623.0,21.7
+Non-payment,tenant-fault,Heard,1427.0,2.9
+Non-payment,tenant-fault,Other,30.0,0.1
+Cause,tenant-fault,Mediated,4402.0,46.7
+Cause,tenant-fault,Dismissed,2383.0,25.3
+Cause,tenant-fault,Defaulted,2024.0,21.5
+Cause,tenant-fault,Heard,600.0,6.4
+Cause,tenant-fault,Other,8.0,0.1
+No Fault,no-fault,Mediated,4864.0,53.6
+No Fault,no-fault,Dismissed,2064.0,22.7
+No Fault,no-fault,Defaulted,1865.0,20.5
+No Fault,no-fault,Heard,283.0,3.1
+No Fault,no-fault,Other,1.0,0.0
+Foreclosure,other,Mediated,233.0,39.6
+Foreclosure,other,Dismissed,116.0,19.7
+Foreclosure,other,Defaulted,210.0,35.7
+Foreclosure,other,Heard,30.0,5.1
+Foreclosure,other,Other,0.0,0.0

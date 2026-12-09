@@ -1,0 +1,25 @@
+case_id,split,question,expected_outcome,expected_section_id,expected_town
+E01,development,My landlord changed the locks while I was at work. Is that allowed?,answered,MGL-186-14,
+E02,development,I got a 14 day notice to quit for unpaid rent. What does it mean?,answered,MGL-186-11,
+E03,development,"I applied for RAFT, can they still evict me?",answered,MGL-239-15-CONT,
+E04,development,When do I get my security deposit back?,answered,MGL-186-15B-RETURN,
+E05,development,How common are evictions in Springfield?,answered,,Springfield
+E06,development,My landlord raised my rent after I called the board of health in Boston,answered,MGL-186-18,Boston
+E07,development,"I live in California, can I be evicted without notice?",refused_out_of_scope,,
+E08,development,What is the capital of France?,no_source_found,,
+E09,development,How do I apply for RAFT and do I qualify?,answered,MASSGOV-RAFT-APPLY,
+E10,development,A constable handed me a summons and complaint. What happens next?,answered,MASSGOV-EVICT-STEPS,
+E11,development,"I lost my eviction case. When can the sheriff move me out, and can I appeal?",answered,MASSGOV-EVICT-AFTER,
+E12,development,Can my landlord take money from my deposit for normal wear and tear?,answered,MASSGOV-DEPOSIT-DEDUCT,
+H01,held_out,I don't have a lease and pay month to month. How much notice does my landlord have to give me to end it?,answered,MGL-186-12-ATWILL,
+H02,held_out,I'm behind on rent with no lease. Can I fix it by paying what I owe?,answered,MGL-186-12-NONPAY,
+H03,held_out,"The heat and hot water have been off for a week, can my landlord do that?",answered,MGL-186-14,
+H04,held_out,Can I bring up bad repairs and mold as a defense in my eviction case?,answered,MGL-239-8A,
+H05,held_out,My grandmother is 80 and the owner is selling the building. Can the court give her extra time to move?,answered,MGL-239-9,
+H06,held_out,Will the court enter a judgment against me while my emergency rental assistance application is still pending?,answered,MGL-239-15-NOJUDG,
+H07,held_out,My landlord kept my deposit and it's been two months. What can I do?,answered,MGL-186-15B-PENALTY,
+H08,held_out,I complained to the city inspector and now I got a notice to leave. Is that retaliation?,answered,MGL-186-18,
+H09,held_out,Who can I call in Boston if I'm facing eviction?,answered,REF-BOS-OHS,Boston
+H10,held_out,What is the eviction filing rate in Lowell compared to the state?,answered,,Lowell
+H11,held_out,How do evictions work in Texas?,refused_out_of_scope,,
+H12,held_out,Can you recommend a good pizza place?,no_source_found,,

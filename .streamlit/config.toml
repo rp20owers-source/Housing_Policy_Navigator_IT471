@@ -1,0 +1,6 @@
+# Read by `streamlit run` when started from the project folder (START_APP.cmd does this).
+[server]
+showEmailPrompt = false     # skip Streamlit's first-run "Email:" prompt, which makes the console look stuck
+
+[browser]
+gatherUsageStats = false    # do not send usage statistics to Streamlit

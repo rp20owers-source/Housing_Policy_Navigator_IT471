@@ -1,0 +1,63 @@
+town_name,county_name,avg_filings_2018_19,filings_2020,avg_filings_2023_24,pct_change_vs_2018_19
+Norwood,Norfolk,142.5,97.0,301.0,111.2
+Marlborough,Middlesex,123.0,152.0,209.5,70.3
+Northampton,Hampshire,124.0,31.0,190.0,53.2
+North Andover,Essex,101.5,58.0,142.0,39.9
+Malden,Middlesex,388.5,177.0,542.5,39.6
+Canton,Norfolk,109.5,37.0,151.5,38.4
+Framingham,Middlesex,594.0,328.0,784.0,32.0
+Woburn,Middlesex,190.5,61.0,244.5,28.3
+Chelsea,Suffolk,325.0,145.0,413.5,27.2
+Stoughton,Norfolk,180.5,85.0,229.5,27.1
+Bridgewater,Plymouth,135.0,74.0,168.5,24.8
+Quincy,Norfolk,523.0,215.0,633.5,21.1
+Medford,Middlesex,174.0,75.0,210.0,20.7
+Waltham,Middlesex,249.0,81.0,298.5,19.9
+Somerville,Middlesex,254.5,120.0,303.5,19.3
+Revere,Suffolk,432.0,173.0,506.5,17.2
+Southbridge,Worcester,174.5,87.0,204.5,17.2
+Agawam,Hampden,104.5,37.0,118.0,12.9
+Salem,Essex,369.0,158.0,410.5,11.2
+Braintree,Norfolk,207.5,100.0,228.5,10.1
+Weymouth,Norfolk,374.5,160.0,410.5,9.6
+Everett,Middlesex,295.0,109.0,321.0,8.8
+Holyoke,Hampden,615.0,179.0,668.0,8.6
+West Springfield,Hampden,197.0,80.0,213.0,8.1
+Chelmsford,Middlesex,106.0,43.0,114.0,7.5
+Lynn,Essex,965.5,348.0,1030.0,6.7
+Chicopee,Hampden,564.0,186.0,598.0,6.0
+Cambridge,Middlesex,534.0,142.0,553.5,3.7
+Danvers,Essex,148.5,51.0,153.5,3.4
+Methuen,Essex,206.5,97.0,210.5,1.9
+Attleboro,Bristol,197.0,88.0,200.5,1.8
+Lawrence,Essex,908.5,387.0,924.0,1.7
+Boston,Suffolk,5468.0,2010.0,5554.5,1.6
+Randolph,Norfolk,373.5,133.0,379.0,1.5
+Lowell,Middlesex,1246.5,519.0,1263.0,1.3
+Leominster,Worcester,238.5,94.0,239.0,0.2
+Milford,Worcester,144.5,64.0,144.5,0.0
+Middleborough,Plymouth,102.5,61.0,101.0,-1.5
+Gardner,Worcester,185.5,88.0,181.0,-2.4
+Fall River,Bristol,1335.0,657.0,1261.5,-5.5
+Haverhill,Essex,590.0,236.0,557.5,-5.5
+Peabody,Essex,313.0,147.0,295.0,-5.8
+Westfield,Hampden,183.0,48.0,171.5,-6.3
+Taunton,Bristol,427.5,138.0,387.0,-9.5
+Brockton,Plymouth,1088.5,413.0,964.0,-11.4
+Fitchburg,Worcester,494.5,199.0,433.5,-12.3
+Worcester,Worcester,2289.5,1034.0,1992.5,-13.0
+Beverly,Essex,205.0,93.0,178.0,-13.2
+New Bedford,Bristol,1388.0,608.0,1181.0,-14.9
+Springfield,Hampden,2929.5,982.0,2478.0,-15.4
+Wareham,Plymouth,149.5,51.0,125.5,-16.1
+Rockland,Plymouth,133.5,42.0,111.0,-16.9
+Dracut,Middlesex,109.5,44.0,88.0,-19.6
+Gloucester,Essex,148.0,39.0,118.0,-20.3
+Plymouth,Plymouth,182.5,68.0,145.0,-20.5
+Pittsfield,Berkshire,670.0,198.0,524.5,-21.7
+Greenfield,Franklin,178.5,52.0,139.0,-22.1
+Athol,Worcester,108.5,42.0,82.5,-24.0
+Barnstable,Barnstable,240.0,98.0,177.0,-26.3
+Webster,Worcester,160.5,61.0,118.0,-26.5
+North Adams,Berkshire,211.0,71.0,153.0,-27.5
+Yarmouth,Barnstable,106.0,48.0,76.0,-28.3

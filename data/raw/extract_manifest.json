@@ -1,0 +1,279 @@
+[
+  {
+    "file": "data/raw/evictions/filings_2021.html",
+    "url": "https://masslandlords.net/policy/eviction-data/filings-year-ending-2021-12-31/",
+    "retrieved_at": "2026-12-07T21:04:49+00:00",
+    "bytes": 132931,
+    "sha256": "eacda6a352ed3c271e1eddf74977765859d37e6c6d609e23119d63662333b0f5"
+  },
+  {
+    "file": "data/raw/evictions/filings_2022.html",
+    "url": "https://masslandlords.net/policy/eviction-data/filings-year-ending-2022-12-31/",
+    "retrieved_at": "2026-12-07T21:04:50+00:00",
+    "bytes": 134984,
+    "sha256": "16d8329d3e827076c24a1c71d640931d94febc306ba60426f1859ac0d94b05a8"
+  },
+  {
+    "file": "data/raw/evictions/filings_2023.html",
+    "url": "https://masslandlords.net/policy/eviction-data/filings-year-ending-2023-12-31/",
+    "retrieved_at": "2026-12-07T21:04:52+00:00",
+    "bytes": 135370,
+    "sha256": "fa4adf9a72f7d949bcd31cc68bfd0e9f199125f17f4d61f910ff518c933470ff"
+  },
+  {
+    "file": "data/raw/evictions/filings_2024.html",
+    "url": "https://masslandlords.net/policy/eviction-data/filings-year-ending-2024-12-31/",
+    "retrieved_at": "2026-12-07T21:04:54+00:00",
+    "bytes": 134822,
+    "sha256": "28093b58a9280ff8e1613026910e401ba2dd90b94ec6e1de5e76719ba6df7114"
+  },
+  {
+    "file": "data/raw/evictions/filings_2025.html",
+    "url": "https://masslandlords.net/policy/eviction-data/filings-year-ending-2025-12-31/",
+    "retrieved_at": "2026-12-07T21:04:56+00:00",
+    "bytes": 135760,
+    "sha256": "f83bc1594283d5ad1beacbd32a116a134ee6c317e140061fd094550ce8d4d23e"
+  },
+  {
+    "file": "data/raw/evictions/mapc_filings_2022H1.csv",
+    "url": "https://datawrapper.dwcdn.net/azEC6/2/dataset.csv",
+    "retrieved_at": "2026-12-07T21:04:57+00:00",
+    "bytes": 7432,
+    "sha256": "a5a922549959c54408c3dd9358a1805d3b40a04907e906fe6b802f467c1130cc"
+  },
+  {
+    "file": "data/raw/acs/acs2024_5yr_towns.json",
+    "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01003,B25003,B25064,B25119,B25070&geo_ids=060|04000US25",
+    "retrieved_at": "2026-12-07T21:04:58+00:00",
+    "bytes": 342013,
+    "sha256": "5b56572f16eebbc396b4243359ee1cbd93fce835fbeed2cd54b17df6f9db90e9"
+  },
+  {
+    "file": "data/raw/acs/acs2024_5yr_counties.json",
+    "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01003,B25003,B25064,B25119,B25070&geo_ids=050|04000US25",
+    "retrieved_at": "2026-12-07T21:04:59+00:00",
+    "bytes": 15691,
+    "sha256": "41b4747a2a38df520c4c4d49a110ce8903cca670958a95fed8db78980faae4a5"
+  },
+  {
+    "file": "data/raw/acs/acs2024_5yr_state.json",
+    "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01003,B25003,B25064,B25119,B25070&geo_ids=04000US25",
+    "retrieved_at": "2026-12-07T21:05:01+00:00",
+    "bytes": 2923,
+    "sha256": "9b01d956617a557305f3790a912a710a0fc3725b7a43dcd01417e02429d7f3f5"
+  },
+  {
+    "file": "data/raw/policy/mgl_c186_s11.html",
+    "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleI/Chapter186/Section11",
+    "retrieved_at": "2026-12-07T21:05:08+00:00",
+    "bytes": 74039,
+    "sha256": "cca4d3040119ed5193caa00ee025679bab0a40dc26da1a8a260d7ea048bf7d71"
+  },
+  {
+    "file": "data/raw/policy/mgl_c186_s12.html",
+    "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleI/Chapter186/Section12",
+    "retrieved_at": "2026-12-07T21:05:10+00:00",
+    "bytes": 75702,
+    "sha256": "075e2c9a3ed9759c6f931ca4e4aca9671daecf9919b8082f8c6c9704542f1e71"
+  },
+  {
+    "file": "data/raw/policy/mgl_c239_s1.html",
+    "url": "https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleIII/Chapter239/Section1",
+    "retrieved_at": "2026-12-07T21:05:13+00:00",
+    "bytes": 74371,
+    "sha256": "210e10fca9a6492a7823ecac836d8a162f21e4cd5c19c0414e93039d7ce6766d"
+  },
+  {
+    "file": "data/raw/policy/mgl_c239_s8a.html",
+    "url": "https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleIII/Chapter239/Section8A",
+    "retrieved_at": "2026-12-07T21:05:17+00:00",
+    "bytes": 79833,
+    "sha256": "742f045eb34eacb4efbe830f0d3fb6fd7a8ec37e484e768099901fe5f4d96143"
+  },
+  {
+    "file": "data/raw/policy/mgl_c239_s9.html",
+    "url": "https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleIII/Chapter239/Section9",
+    "retrieved_at": "2026-12-07T21:05:22+00:00",
+    "bytes": 75123,
+    "sha256": "784ca18737869123972ce97a1ab5819850387858d4d1ec4b37d39c9edc3d24ab"
+  },
+  {
+    "file": "data/raw/policy/mgl_c239_s15.html",
+    "url": "https://malegislature.gov/Laws/GeneralLaws/PartIII/TitleIII/Chapter239/Section15",
+    "retrieved_at": "2026-12-07T21:05:26+00:00",
+    "bytes": 76247,
+    "sha256": "48c8b4d6d1592d55f0632bf82d4b7182141b60145c4492b3f713d27d1f08f1ba"
+  },
+  {
+    "file": "data/raw/policy/mgl_c186_s14.html",
+    "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleI/Chapter186/Section14",
+    "retrieved_at": "2026-12-07T21:05:28+00:00",
+    "bytes": 75772,
+    "sha256": "2d24a0f696f476c630f04af419311ce12ba8760cb7935d15fb90f6d26dec7d1d"
+  },
+  {
+    "file": "data/raw/policy/mgl_c186_s15b.html",
+    "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleI/Chapter186/Section15B",
+    "retrieved_at": "2026-12-07T21:05:33+00:00",
+    "bytes": 98729,
+    "sha256": "4bcb0a52f0890945846dbc7c7eb638a872e61a15f834a41de23d103804eacc73"
+  },
+  {
+    "file": "data/raw/policy/mgl_c186_s18.html",
+    "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleI/Chapter186/Section18",
+    "retrieved_at": "2026-12-07T21:05:35+00:00",
+    "bytes": 75934,
+    "sha256": "8a48c4c836d8e7c53609207998e574e6f1564a64c7c44e61a8e20f06d8bfe5e5"
+  },
+  {
+    "file": "data/raw/policy/mgl_c186_s31.html",
+    "url": "https://malegislature.gov/Laws/GeneralLaws/PartII/TitleI/Chapter186/Section31",
+    "retrieved_at": "2026-12-09T18:36:18+00:00",
+    "bytes": 74843,
+    "sha256": "a5d59ca51b860ab73a961285e55e7395a09419346f52168657055ce44580bc8e"
+  },
+  {
+    "file": "data/raw/policy/ref_boston_ohs.html",
+    "url": "https://www.boston.gov/departments/housing/office-housing-stability",
+    "retrieved_at": "2026-12-07T21:05:37+00:00",
+    "bytes": 80981,
+    "sha256": "3ad20662473befc5ed4cd8e980c7ecb16064afa67c5e69b8cb1bbf86f26eba32"
+  },
+  {
+    "file": "data/raw/policy/ref_boston_tips_landlord.html",
+    "url": "https://www.boston.gov/departments/housing/tips-talking-your-landlord",
+    "retrieved_at": "2026-12-07T21:05:39+00:00",
+    "bytes": 72938,
+    "sha256": "3cf21473faefea72055ac7d809bb9c913742d2aaa0e50d207a3763d9c5c27797"
+  },
+  {
+    "file": "data/raw/policy/ref_boston_renting.html",
+    "url": "https://www.boston.gov/renting-boston",
+    "retrieved_at": "2026-12-07T21:05:40+00:00",
+    "bytes": 84986,
+    "sha256": "189e9319a9892ba17a880312931cc4f0d49761bbde7de78385839bd46918a6cf"
+  },
+  {
+    "file": "data/raw/policy/ref_hud_massachusetts.html",
+    "url": "https://www.hud.gov/states/massachusetts",
+    "retrieved_at": "2026-12-07T21:05:42+00:00",
+    "bytes": 199745,
+    "sha256": "a5b46b30ae56a869baa6edf991317f647f68e39aa7a82abc81ae6e51d73f86f4"
+  },
+  {
+    "file": "data/raw/evictions/outcomes_2018.html",
+    "url": "https://masslandlords.net/policy/eviction-data/outcomes-2018/",
+    "retrieved_at": "2026-12-09T18:35:55+00:00",
+    "bytes": 160350,
+    "sha256": "cdd12b45d758972f4a824dfb527b340e60e1114b273023d2b70e0f031e1b28cc"
+  },
+  {
+    "file": "data/raw/evictions/outcomes_2019.html",
+    "url": "https://masslandlords.net/policy/eviction-data/outcomes-2019/",
+    "retrieved_at": "2026-12-09T18:35:57+00:00",
+    "bytes": 159634,
+    "sha256": "641b3e33a5f6c014b4836cd6bf8fe929ab876ce097efb3fb96ba614361581d0d"
+  },
+  {
+    "file": "data/raw/evictions/outcomes_2020.html",
+    "url": "https://masslandlords.net/policy/eviction-data/outcomes-2020/",
+    "retrieved_at": "2026-12-09T18:35:59+00:00",
+    "bytes": 157630,
+    "sha256": "ce32f209b41d23b58b6602af23e2c7588daf2c4f28604ec826d5bbd38983d63a"
+  },
+  {
+    "file": "data/raw/evictions/outcomes_2021.html",
+    "url": "https://masslandlords.net/policy/eviction-data/outcomes-2021/",
+    "retrieved_at": "2026-12-09T18:36:01+00:00",
+    "bytes": 157934,
+    "sha256": "17ddc653b9137223bc710db5f4b3cd8fae0789a32826abd8b50dd89b81401528"
+  },
+  {
+    "file": "data/raw/evictions/outcomes_2022.html",
+    "url": "https://masslandlords.net/policy/eviction-data/outcomes-2022/",
+    "retrieved_at": "2026-12-09T18:36:03+00:00",
+    "bytes": 158908,
+    "sha256": "e6b7a63d59f6646802b1f5bb727165a2631c0ae02ae39fbfbaf77ba1a71089fd"
+  },
+  {
+    "file": "data/raw/evictions/outcomes_2023.html",
+    "url": "https://masslandlords.net/policy/eviction-data/outcomes-2023/",
+    "retrieved_at": "2026-12-09T18:36:04+00:00",
+    "bytes": 158991,
+    "sha256": "2d85f0f5118c72e4313565c1bd71d70d9220d93f69cff967125f434a98fbe905"
+  },
+  {
+    "file": "data/raw/evictions/outcomes_2024.html",
+    "url": "https://masslandlords.net/policy/eviction-data/outcomes-2024/",
+    "retrieved_at": "2026-12-09T18:36:06+00:00",
+    "bytes": 135410,
+    "sha256": "d9adee49aa9fb82c793244eb9fdb40f77b222ded78ae91e1388279c1cea51df5"
+  },
+  {
+    "file": "data/raw/acs/acs2024_5yr_towns_market.json",
+    "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25002,B25004,B17001,B19013,B25071&geo_ids=060|04000US25",
+    "retrieved_at": "2026-12-09T18:37:14+00:00",
+    "bytes": 984053,
+    "sha256": "ad1f8495fcce83a81e8fff7b88d3a357b6dd563e79c2cfdaa4dfdecec49decfa"
+  },
+  {
+    "file": "data/raw/acs/acs2024_5yr_counties_market.json",
+    "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25002,B25004,B17001,B19013,B25071&geo_ids=050|04000US25",
+    "retrieved_at": "2026-12-09T18:37:16+00:00",
+    "bytes": 45355,
+    "sha256": "e19258b8b23495e266c20002e5c98986463f1c258897b2ec9c8a05fbe1bf7589"
+  },
+  {
+    "file": "data/raw/acs/acs2024_5yr_state_market.json",
+    "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25002,B25004,B17001,B19013,B25071&geo_ids=04000US25",
+    "retrieved_at": "2026-12-09T18:37:17+00:00",
+    "bytes": 7580,
+    "sha256": "61feb1786b4a675b0301e8825eef38056f392febf66825a403a0a455f63e61e6"
+  },
+  {
+    "file": "data/raw/acs/acs2024_5yr_towns_stock.json",
+    "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25032,B25036&geo_ids=060|04000US25",
+    "retrieved_at": "2026-12-09T23:18:05+00:00",
+    "bytes": 628169,
+    "sha256": "9f5ad7ecaa41f4e5646c4577d1a7ed59b87e3ca66fb728896a7b4c6e1d018ae3"
+  },
+  {
+    "file": "data/raw/acs/acs2024_5yr_counties_stock.json",
+    "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25032,B25036&geo_ids=050|04000US25",
+    "retrieved_at": "2026-12-09T23:18:06+00:00",
+    "bytes": 28773,
+    "sha256": "546aab2e66429b76fbc027c7ddf7e3c1b0a2c61cdd0b651cd2b1b3c860173abc"
+  },
+  {
+    "file": "data/raw/acs/acs2024_5yr_state_stock.json",
+    "url": "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25032,B25036&geo_ids=04000US25",
+    "retrieved_at": "2026-12-09T23:18:08+00:00",
+    "bytes": 4577,
+    "sha256": "6fd561eb671e1f8372c9198a375d4b79b79041b039c26a1af6bdcbe4a4d37102"
+  },
+  {
+    "file": "data/raw/policy/massgov_tenants_guide_eviction.txt",
+    "url": "https://www.mass.gov/info-details/tenants-guide-to-eviction",
+    "retrieved_at": "2026-12-08T06:41:28+00:00",
+    "bytes": 13874,
+    "sha256": "eb4cb5bde63430795887cdc08dd82f82442c2e5b9621b974fe334de2b5dc8409",
+    "method": "Captured in a web browser on 8 December 2026: the text of the page's <main> element with whitespace collapsed, from the page title to the end of the content (feedback form removed). Mass.gov refuses scripted downloads (HTTP 403), so this snapshot is kept instead of being re-downloaded; the SHA-256 was computed in the browser and matches the saved file.",
+    "page_last_updated": "July 9, 2025"
+  },
+  {
+    "file": "data/raw/policy/massgov_apply_raft.txt",
+    "url": "https://www.mass.gov/how-to/apply-for-raft-emergency-help-for-housing-costs",
+    "retrieved_at": "2026-12-08T06:41:01+00:00",
+    "bytes": 7245,
+    "sha256": "abcf0b56cab46925ebadd37fec93543774ffd7b891b8e5f1a0dbabd2d9db89a6",
+    "method": "Captured in a web browser on 8 December 2026: the text of the page's <main> element with whitespace collapsed, from the page title to the end of the content (feedback form removed). Mass.gov refuses scripted downloads (HTTP 403), so this snapshot is kept instead of being re-downloaded; the SHA-256 was computed in the browser and matches the saved file."
+  },
+  {
+    "file": "data/raw/policy/massgov_security_deposits.txt",
+    "url": "https://www.mass.gov/info-details/security-deposits-and-last-months-rent",
+    "retrieved_at": "2026-12-08T06:40:32+00:00",
+    "bytes": 8673,
+    "sha256": "b66e2ab810f8d081cd8b17a91fe983ec3753547d8e7ad3cbabacbfc9f6898b87",
+    "method": "Captured in a web browser on 8 December 2026: the text of the page's <main> element with whitespace collapsed, from the page title to the end of the content (feedback form removed). Mass.gov refuses scripted downloads (HTTP 403), so this snapshot is kept instead of being re-downloaded; the SHA-256 was computed in the browser and matches the saved file."
+  }
+]

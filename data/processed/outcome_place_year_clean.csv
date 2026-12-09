@@ -1,0 +1,2978 @@
+year,place_name,town_name,match_type,filings,note
+2018,Florence,Northampton,village,44,Village of Northampton
+2018,Chestnut Hill,,ambiguous,44,Spans Newton/Brookline/Boston; not allocated to one town
+2018,Springfield,Springfield,exact,2911,
+2018,North Adams,North Adams,exact,239,
+2018,Indian Orchard,Springfield,neighborhood,163,Springfield neighborhood
+2018,Holyoke,Holyoke,exact,636,
+2018,Pittsfield,Pittsfield,exact,711,
+2018,Fall River,Fall River,exact,1398,
+2018,New Bedford,New Bedford,exact,1461,
+2018,Dorchester,Boston,neighborhood,1316,Boston neighborhood
+2018,Turners Falls,Montague,village,57,Village of Montague
+2018,Linwood,,ambiguous,2,Village split between Northbridge and Uxbridge; not allocated (outcome reports)
+2018,Worcester,Worcester,exact,2420,
+2018,Fitchburg,Fitchburg,exact,528,
+2018,Lawrence,Lawrence,exact,981,
+2018,Hyannis,Barnstable,village,177,Village of Barnstable
+2018,Brockton,Brockton,exact,1164,
+2018,Lowell,Lowell,exact,1303,
+2018,East Falmouth,Falmouth,village,67,Village of Falmouth
+2018,Southbridge,Southbridge,exact,191,
+2018,Lynn,Lynn,exact,1009,
+2018,Humarock,Scituate,village,2,Village mostly in Scituate
+2018,Chicopee,Chicopee,exact,613,
+2018,Randolph,Randolph,exact,352,
+2018,Dennis Port,Dennis,village,34,Village of Dennis
+2018,Mattapan,Boston,neighborhood,386,Boston neighborhood
+2018,Athol,Athol,exact,120,
+2018,Ware,Ware,exact,102,
+2018,Greenfield,Greenfield,exact,179,
+2018,Webster,Webster,exact,172,
+2018,Chelsea,Chelsea,exact,359,
+2018,West Yarmouth,Yarmouth,village,53,Village of Yarmouth
+2018,Salem,Salem,exact,411,
+2018,Haverhill,Haverhill,exact,598,
+2018,Adams,Adams,exact,82,
+2018,Roxbury,Boston,neighborhood,563,Boston neighborhood
+2018,Gardner,Gardner,exact,186,
+2018,Buzzards Bay,Bourne,village,31,Village of Bourne
+2018,Hyde Park,Boston,neighborhood,299,Boston neighborhood
+2018,Leeds,Northampton,village,9,Village of Northampton
+2018,Framingham,Framingham,exact,589,
+2018,Vineyard Haven,Tisbury,village,16,Village of Tisbury
+2018,Taunton,Taunton,exact,457,
+2018,Revere,Revere,exact,421,
+2018,Orange,Orange,exact,63,
+2018,Bondsville,Palmer,village,15,Village spans Palmer and Belchertown; assigned to Palmer
+2018,Ayer,Ayer,exact,59,
+2018,West Wareham,Wareham,village,17,Village of Wareham
+2018,Charlestown,Boston,neighborhood,130,Boston neighborhood
+2018,Roslindale,Boston,neighborhood,223,Boston neighborhood
+2018,Everett,Everett,exact,315,
+2018,South Easton,Easton,village,76,Village of Easton
+2018,Dorchester Center,Boston,neighborhood,678,Boston neighborhood (postal name)
+2018,Malden,Malden,exact,432,
+2018,Winchendon,Winchendon,exact,73,
+2018,Millers Falls,Montague,village,9,Village spans Montague and Erving; assigned to Montague (larger share)
+2018,Stoughton,Stoughton,exact,188,
+2018,West Springfield,West Springfield,exact,198,
+2018,Danvers,Danvers,exact,178,
+2018,Hull,Hull,exact,69,
+2018,Three Rivers,Palmer,village,19,Village of Palmer
+2018,South Boston,Boston,neighborhood,214,Boston neighborhood
+2018,Rockland,Rockland,exact,111,
+2018,Gilbertville,Hardwick,village,7,Village of Hardwick
+2018,Peabody,Peabody,exact,306,
+2018,Sunderland,Sunderland,exact,22,
+2018,Gloucester,Gloucester,exact,167,
+2018,Leominster,Leominster,exact,235,
+2018,Milford,Milford,exact,158,
+2018,Whitinsville,Northbridge,village,39,Village of Northbridge
+2018,Whitman,Whitman,exact,81,
+2018,Woburn,Woburn,exact,209,
+2018,Beverly,Beverly,exact,215,
+2018,Quincy,Quincy,exact,500,
+2018,Middleborough,Middleborough,exact,123,
+2018,Westfield,Westfield,exact,216,
+2018,Canton,Canton,exact,113,
+2018,Braintree,Braintree,exact,186,
+2018,Bridgewater,Bridgewater,exact,138,
+2018,South Yarmouth,Yarmouth,village,60,Village of Yarmouth
+2018,Cambridge,Cambridge,exact,538,
+2018,Amesbury,Amesbury,exact,83,
+2018,New Braintree,New Braintree,exact,5,
+2018,Allston,Boston,neighborhood,145,Boston neighborhood
+2018,Wales,Wales,exact,9,
+2018,Baldwinville,Templeton,village,9,Village of Templeton
+2018,Foxborough,Foxborough,exact,80,
+2018,Salisbury,Salisbury,exact,39,
+2018,Abington,Abington,exact,75,
+2018,Cheshire,Cheshire,exact,15,
+2018,Methuen,Methuen,exact,216,
+2018,Forestdale,Sandwich,village,20,Village of Sandwich
+2018,Holbrook,Holbrook,exact,49,
+2018,Palmer,Palmer,exact,55,
+2018,Feeding Hills,Agawam,village,52,Village of Agawam
+2018,North Andover,North Andover,exact,126,
+2018,Spencer,Spencer,exact,52,
+2018,Jamaica Plain,Boston,neighborhood,166,Boston neighborhood
+2018,South Dennis,Dennis,village,16,Village of Dennis
+2018,Savoy,Savoy,exact,3,
+2018,Thorndike,Palmer,village,3,Village of Palmer
+2018,Norwood,Norwood,exact,123,
+2018,Lenox Dale,Lenox,village,2,Village of Lenox
+2018,Attleborough,Attleboro,alias,185,Spelling variant of the city name
+2018,Avon,Avon,exact,18,
+2018,Brighton,Boston,neighborhood,181,Boston neighborhood
+2018,Mansfield,Mansfield,exact,95,
+2018,Southfield,New Marlborough,village,2,Village of New Marlborough
+2018,Housatonic,Great Barrington,village,3,Village of Great Barrington
+2018,Waltham,Waltham,exact,241,
+2018,Westborough,Westborough,exact,71,
+2018,North Brookfield,North Brookfield,exact,18,
+2018,Dracut,Dracut,exact,113,
+2018,Belchertown,Belchertown,exact,55,
+2018,Provincetown,Provincetown,exact,11,
+2018,Marstons Mills,Barnstable,village,18,Village of Barnstable
+2018,Edgartown,Edgartown,exact,15,
+2018,West Dennis,Dennis,village,8,Village of Dennis
+2018,North Attleborough,North Attleborough,exact,105,
+2018,Winthrop,Winthrop,exact,63,
+2018,Stockbridge,Stockbridge,exact,7,
+2018,Seekonk,Seekonk,exact,49,
+2018,East Boston,Boston,neighborhood,144,Boston neighborhood
+2018,Millbury,Millbury,exact,47,
+2018,Plainville,Plainville,exact,29,
+2018,Chilmark,Chilmark,exact,3,
+2018,Bedford,Bedford,exact,46,
+2018,Somerville,Somerville,exact,257,
+2018,Clinton,Clinton,exact,46,
+2018,Dudley,Dudley,exact,38,
+2018,Blackstone,Blackstone,exact,30,
+2018,Millis,Millis,exact,26,
+2018,Mashpee,Mashpee,exact,46,
+2018,Plymouth,Plymouth,exact,184,
+2018,Dedham,Dedham,exact,80,
+2018,Medford,Medford,exact,182,
+2018,Huntington,Huntington,exact,7,
+2018,East Brookfield,East Brookfield,exact,7,
+2018,Royalston,Royalston,exact,4,
+2018,Charlemont,Charlemont,exact,4,
+2018,Weymouth,Weymouth,exact,169,
+2018,Raynham,Raynham,exact,42,
+2018,Easthampton,Easthampton,exact,50,
+2018,Plainfield,Plainfield,exact,2,
+2018,Saugus,Saugus,exact,82,
+2018,Nantucket,Nantucket,exact,31,
+2018,Cotuit,Barnstable,village,10,Village of Barnstable
+2018,Pepperell,Pepperell,exact,34,
+2018,South Deerfield,Deerfield,village,6,Village of Deerfield
+2018,Tewksbury,Tewksbury,exact,85,
+2018,East Weymouth,Weymouth,village,157,Section of Weymouth
+2018,Shirley,Shirley,exact,21,
+2018,Wellfleet,Wellfleet,exact,8,
+2018,Lunenburg,Lunenburg,exact,29,
+2018,Newton Center,Newton,village,11,Village of Newton
+2018,Leyden,Leyden,exact,2,
+2018,South Hadley,South Hadley,exact,49,
+2018,Marshfield,Marshfield,exact,70,
+2018,Erving,Erving,exact,5,
+2018,Pocasset,Bourne,village,8,Village of Bourne
+2018,Pembroke,Pembroke,exact,49,
+2018,Roxbury Crossing,Boston,neighborhood,163,Boston neighborhood (postal name)
+2018,Warren,Warren,exact,14,
+2018,Northborough,Northborough,exact,38,
+2018,Swampscott,Swampscott,exact,37,
+2018,Great Barrington,Great Barrington,exact,19,
+2018,Oak Bluffs,Oak Bluffs,exact,12,
+2018,West Warren,Warren,village,3,Village of Warren
+2018,Hudson,Hudson,exact,50,
+2018,Stoneham,Stoneham,exact,56,
+2018,Ludlow,Ludlow,exact,55,
+2018,Fiskdale,Sturbridge,village,8,Village of Sturbridge
+2018,Rockport,Rockport,exact,18,
+2018,Chelmsford,Chelmsford,exact,87,
+2018,Maynard,Maynard,exact,26,
+2018,Wakefield,Wakefield,exact,64,
+2018,Warwick,Warwick,exact,2,
+2018,Brewster,Brewster,exact,25,
+2018,Kingston,Kingston,exact,32,
+2018,Melrose,Melrose,exact,68,
+2018,East Taunton,Taunton,village,16,Section of Taunton
+2018,Auburn,Auburn,exact,40,
+2018,Wareham,Wareham,exact,54,
+2018,Chesterfield,Chesterfield,exact,3,
+2018,Lakeville,Lakeville,exact,26,
+2018,Bellingham,Bellingham,exact,40,
+2018,Petersham,Petersham,exact,3,
+2018,Southampton,Southampton,exact,14,
+2018,South Barre,Barre,village,13,Village of Barre
+2018,Ashland,Ashland,exact,39,
+2018,Carver,Carver,exact,27,
+2018,Nahant,Nahant,exact,8,
+2018,Berkley,Berkley,exact,15,
+2018,Monson,Monson,exact,20,
+2018,Charlton,Charlton,exact,30,
+2018,Southwick,Southwick,exact,22,
+2018,Harwich Port,Harwich,village,4,Village of Harwich
+2018,Centerville,Barnstable,village,31,Village of Barnstable
+2018,Watertown,Watertown,exact,73,
+2018,West Roxbury,Boston,neighborhood,69,Boston neighborhood
+2018,East Wareham,Wareham,village,49,Village of Wareham
+2018,Townsend,Townsend,exact,20,
+2018,Dalton,Dalton,exact,15,
+2018,Brimfield,Brimfield,exact,8,
+2018,Eastham,Eastham,exact,11,
+2018,Tyngsborough,Tyngsborough,exact,25,
+2018,West Boylston,West Boylston,exact,17,
+2018,North Oxford,Oxford,village,5,Village of Oxford
+2018,Norton,Norton,exact,42,
+2018,Swansea,Swansea,exact,35,
+2018,Georgetown,Georgetown,exact,18,
+2018,Millville,Millville,exact,7,
+2018,Newburyport,Newburyport,exact,38,
+2018,Sandisfield,Sandisfield,exact,2,
+2018,West Tisbury,West Tisbury,exact,6,
+2018,West Brookfield,West Brookfield,exact,8,
+2018,Uxbridge,Uxbridge,exact,29,
+2018,Sheffield,Sheffield,exact,7,
+2018,Ipswich,Ipswich,exact,28,
+2018,Newtonville,Newton,village,11,Village of Newton
+2018,Wilmington,Wilmington,exact,47,
+2018,Andover,Andover,exact,69,
+2018,Fairhaven,Fairhaven,exact,33,
+2018,Oxford,Oxford,exact,28,
+2018,New Salem,New Salem,exact,2,
+2018,Burlington,Burlington,exact,49,
+2018,Northampton,Northampton,exact,57,
+2018,Osterville,Barnstable,village,7,Village of Barnstable
+2018,Hinsdale,Hinsdale,exact,4,
+2018,Medway,Medway,exact,25,
+2018,North Reading,North Reading,exact,29,
+2018,Shrewsbury,Shrewsbury,exact,68,
+2018,Rowley,Rowley,exact,11,
+2018,West Bridgewater,West Bridgewater,exact,13,
+2018,Barre,Barre,exact,10,
+2018,Washington,Washington,exact,1,
+2018,Franklin,Franklin,exact,58,
+2018,Cummaquid,Barnstable,village,1,Village of Barnstable
+2018,Leicester,Leicester,exact,20,
+2018,Westford,Westford,exact,40,
+2018,Somerset,Somerset,exact,33,
+2018,Ashburnham,Ashburnham,exact,11,
+2018,Colrain,Colrain,exact,3,
+2018,Billerica,Billerica,exact,72,
+2018,Middleton,Middleton,exact,16,
+2018,Phillipston,Phillipston,exact,3,
+2018,Yarmouth Port,Yarmouth,village,9,Village of Yarmouth
+2018,Amherst,Amherst,exact,67,
+2018,Byfield,Newbury,village,5,Village of Newbury
+2018,West Barnstable,Barnstable,village,5,Village of Barnstable
+2018,Westwood,Westwood,exact,26,
+2018,Hanson,Hanson,exact,18,
+2018,Berlin,Berlin,exact,5,
+2018,Worthington,Worthington,exact,2,
+2018,East Sandwich,Sandwich,village,6,Village of Sandwich
+2018,Sturbridge,Sturbridge,exact,16,
+2018,Marblehead,Marblehead,exact,34,
+2018,Shelburne Falls,Shelburne,village,3,Village spans Shelburne and Buckland; assigned to Shelburne
+2018,Hopedale,Hopedale,exact,10,
+2018,Natick,Natick,exact,56,
+2018,Orleans,Orleans,exact,10,
+2018,Becket,Becket,exact,3,
+2018,Westport,Westport,exact,26,
+2018,Mattapoisett,Mattapoisett,exact,10,
+2018,Westminster,Westminster,exact,12,
+2018,Rutland,Rutland,exact,13,
+2018,Williamsburg,Williamsburg,exact,4,
+2018,Brookline,Brookline,exact,94,
+2018,East Bridgewater,East Bridgewater,exact,22,
+2018,Boston,Boston,exact,981,
+2018,South Grafton,Grafton,village,7,Village of Grafton
+2018,Cherry Valley,Leicester,village,17,Village of Leicester
+2018,Douglas,Douglas,exact,13,
+2018,Attleboro Falls,North Attleborough,village,3,Village of North Attleborough
+2018,Lee,Lee,exact,9,
+2018,E. Boston,Boston,neighborhood,61,Boston neighborhood (abbreviation)
+2018,Chester,Chester,exact,2,
+2018,North Truro,Truro,village,3,Village of Truro
+2018,Brookfield,Brookfield,exact,5,
+2018,Harwich,Harwich,exact,18,
+2018,East Longmeadow,East Longmeadow,exact,23,
+2018,Halifax,Halifax,exact,11,
+2018,Cohasset,Cohasset,exact,11,
+2018,Hanover,Hanover,exact,20,
+2018,Essex,Essex,exact,5,
+2018,Jefferson,Holden,village,5,Village of Holden
+2018,Marion,Marion,exact,7,
+2018,North Dighton,Dighton,village,6,Village of Dighton
+2018,Walpole,Walpole,exact,34,
+2018,West Townsend,Townsend,village,3,Village of Townsend
+2018,Bernardston,Bernardston,exact,3,
+2018,Duxbury,Duxbury,exact,21,
+2018,Groveland,Groveland,exact,9,
+2018,North Easton,Easton,village,18,Village of Easton
+2018,Agawam,Agawam,exact,39,
+2018,Milton,Milton,exact,37,
+2018,Lancaster,Lancaster,exact,11,
+2018,Gill,Gill,exact,2,
+2018,Whately,Whately,exact,2,
+2018,Florida,Florida,exact,1,
+2018,New Marlborough,New Marlborough,exact,2,
+2018,Auburndale,Newton,village,12,Village of Newton
+2018,North Billerica,Billerica,village,14,Village of Billerica
+2018,Ashby,Ashby,exact,4,
+2018,Belmont,Belmont,exact,32,
+2018,Lynnfield,Lynnfield,exact,15,
+2018,Williamstown,Williamstown,exact,10,
+2018,Acton,Acton,exact,28,
+2018,Granville,Granville,exact,2,
+2018,Acushnet,Acushnet,exact,13,
+2018,Otis,Otis,exact,2,
+2018,Ashley Falls,Sheffield,village,1,Village of Sheffield (outcome reports)
+2018,Boxborough,Boxborough,exact,6,
+2018,Montgomery,Montgomery,exact,1,
+2018,West Newbury,West Newbury,exact,5,
+2018,Clarksburg,Clarksburg,exact,2,
+2018,Wendell,Wendell,exact,1,
+2018,North Grafton,Grafton,village,9,Village of Grafton
+2018,Ashfield,Ashfield,exact,2,
+2018,Newton Upper Falls,Newton,village,7,Village of Newton
+2018,Scituate,Scituate,exact,21,
+2018,Southborough,Southborough,exact,11,
+2018,North Falmouth,Falmouth,village,3,Village of Falmouth
+2018,Sutton,Sutton,exact,10,
+2018,Arlington,Arlington,exact,47,
+2018,North Chelmsford,Chelmsford,village,10,Village of Chelmsford
+2018,Wrentham,Wrentham,exact,12,
+2018,Sagamore,Bourne,village,4,Village of Bourne
+2018,Hopkinton,Hopkinton,exact,16,
+2018,Needham,Needham,exact,31,
+2018,Plympton,Plympton,exact,3,
+2018,Upton,Upton,exact,8,
+2018,Monterey,Monterey,exact,1,
+2018,East Freetown,Freetown,village,5,Village of Freetown
+2018,Sterling,Sterling,exact,8,
+2018,Lexington,Lexington,exact,32,
+2018,North Dartmouth,Dartmouth,village,24,Village of Dartmouth
+2018,Littleton,Littleton,exact,9,
+2018,Lenox,Lenox,exact,5,
+2018,Templeton,Templeton,exact,8,
+2018,Truro,Truro,exact,2,
+2018,Wilbraham,Wilbraham,exact,14,
+2018,Chatham,Chatham,exact,6,
+2018,South Chatham,Chatham,village,1,Village of Chatham
+2018,Bradford,Haverhill,neighborhood,13,Section of Haverhill
+2018,Onset,Wareham,village,21,Village of Wareham
+2018,Hadley,Hadley,exact,5,
+2018,Northbridge,Northbridge,exact,15,
+2018,Sudbury,Sudbury,exact,16,
+2018,Cataumet,Bourne,village,1,Village of Bourne
+2018,Rehoboth,Rehoboth,exact,10,
+2018,Reading,Reading,exact,21,
+2018,Paxton,Paxton,exact,4,
+2018,Hingham,Hingham,exact,18,
+2018,Granby,Granby,exact,5,
+2018,Holland,Holland,exact,2,
+2018,Grafton,Grafton,exact,14,
+2018,Merrimac,Merrimac,exact,5,
+2018,West Chatham,Chatham,village,1,Village of Chatham
+2018,Sandwich,Sandwich,exact,16,
+2018,West Stockbridge,West Stockbridge,exact,1,
+2018,Concord,Concord,exact,13,
+2018,Sharon,Sharon,exact,13,
+2018,Rochdale,Leicester,village,8,Village of Leicester
+2018,South Attleboro,Attleboro,village,6,Village of Attleboro
+2018,South Egremont,Egremont,village,1,Village of Egremont
+2018,South Weymouth,Weymouth,village,39,Section of Weymouth
+2018,Dighton,Dighton,exact,5,
+2018,Hubbardston,Hubbardston,exact,3,
+2018,Mendon,Mendon,exact,4,
+2018,North Weymouth,Weymouth,village,38,Section of Weymouth
+2018,Assonet,Freetown,village,6,Village of Freetown
+2018,Richmond,Richmond,exact,1,
+2018,Northfield,Northfield,exact,2,
+2018,South Lancaster,Lancaster,village,1,Village of Lancaster
+2018,Stow,Stow,exact,4,
+2018,West Hatfield,Hatfield,village,2,Village of Hatfield
+2018,Hampden,Hampden,exact,3,
+2018,Medfield,Medfield,exact,7,
+2018,Falmouth,Falmouth,exact,18,
+2018,Longmeadow,Longmeadow,exact,9,
+2018,West Harwich,Harwich,village,7,Village of Harwich
+2018,Russell,Russell,exact,1,
+2018,Shutesbury,Shutesbury,exact,1,
+2018,Needham Heights,Needham,village,16,Section of Needham
+2018,Leverett,Leverett,exact,1,
+2018,West Falmouth,Falmouth,village,1,Village of Falmouth
+2018,Buckland,Buckland,exact,1,
+2018,Oakham,Oakham,exact,1,
+2018,West Newton,Newton,village,7,Village of Newton
+2018,Topsfield,Topsfield,exact,3,
+2018,Hanscom Afb,,ambiguous,1,Base spans Bedford/Lincoln/Lexington/Concord; not allocated
+2018,Montague,Montague,exact,4,
+2018,Holden,Holden,exact,8,
+2018,Boylston,Boylston,exact,2,
+2018,Newbury,Newbury,exact,3,
+2018,Dennis,Dennis,exact,6,
+2018,Wellesley,Wellesley,exact,12,
+2018,Winchester,Winchester,exact,9,
+2018,South Dartmouth,Dartmouth,village,14,Village of Dartmouth
+2018,Bolton,Bolton,exact,2,
+2018,Manchester,Manchester-by-the-Sea,alias,2,Legal name is Manchester-by-the-Sea
+2018,Norwell,Norwell,exact,4,
+2018,Rochester,Rochester,exact,2,
+2018,Boxford,Boxford,exact,3,
+2018,South Hamilton,Hamilton,village,3,Village of Hamilton
+2018,Holliston,Holliston,exact,5,
+2018,Dartmouth,Dartmouth,exact,12,
+2018,Monument Beach,Bourne,village,1,Village of Bourne
+2018,Weston,Weston,exact,4,
+2018,Hardwick,Hardwick,exact,1,
+2018,Lanesborough,Lanesborough,exact,1,
+2018,Lincoln,Lincoln,exact,2,
+2018,Bourne,Bourne,exact,6,
+2018,Wayland,Wayland,exact,4,
+2018,Hatfield,Hatfield,exact,1,
+2018,North Hatfield,Hatfield,village,1,Village of Hatfield
+2018,East Walpole,Walpole,village,7,Village of Walpole
+2018,Newton,Newton,exact,23,
+2018,Sagamore Beach,Bourne,village,1,Village mostly in Bourne
+2018,Groton,Groton,exact,3,
+2018,Norfolk,Norfolk,exact,3,
+2018,Easton,Easton,exact,6,
+2018,Hamilton,Hamilton,exact,2,
+2018,Waban,Newton,village,2,Village of Newton
+2018,Wenham,Wenham,exact,1,
+2018,Barnstable,Barnstable,exact,8,
+2018,Dover,Dover,exact,1,
+2018,Newton Highlands,Newton,village,15,Village of Newton
+2018,South Lee,Lee,village,1,Village of Lee
+2018,Harvard,Harvard,exact,1,
+2018,Charlton City,Charlton,village,1,Village of Charlton (outcome reports)
+2018,North Uxbridge,Uxbridge,village,1,Village of Uxbridge
+2018,South Harwich,Harwich,village,1,Village of Harwich (outcome reports)
+2018,Wellesley Hills,Wellesley,village,2,Section of Wellesley
+2018,Charleston,,ambiguous,1,Could be Charlestown (Boston) or an out-of-state city; not allocated (outcome reports)
+2018,Marlborough,Marlborough,exact,2,
+2018,Newton Lower Falls,Newton,village,5,Village of Newton
+2018,(not given),,missing,256,City field blank in court record
+2018,Ashford,,out_of_state,1,No Massachusetts place of this name (outcome reports)
+2018,Brant Rock,Marshfield,village,1,Village of Marshfield (outcome reports)
+2018,Chesnut Hill,,ambiguous,1,Misspelling of Chestnut Hill (spans Newton/Brookline/Boston); not allocated (outcome reports)
+2018,Duncannon,,out_of_state,1,No Massachusetts place of this name (outcome reports)
+2018,Eau Claire,,out_of_state,1,No Massachusetts place of this name (outcome reports)
+2018,New Castle,,out_of_state,1,No Massachusetts place of this name (outcome reports)
+2018,Westport Point,Westport,village,1,Village of Westport (outcome reports)
+2018,span,,invalid,71,Clerical/markup artifact in the court-record city field
+2019,Florence,Northampton,village,55,Village of Northampton
+2019,Monroe Bridge,Monroe,village,2,Village of Monroe
+2019,Mill River,New Marlborough,village,2,Village of New Marlborough (outcome reports)
+2019,Woronoco,Russell,village,2,Village of Russell
+2019,Springfield,Springfield,exact,2631,
+2019,Indian Orchard,Springfield,neighborhood,154,Springfield neighborhood
+2019,Holyoke,Holyoke,exact,594,
+2019,Gilbertville,Hardwick,village,17,Village of Hardwick
+2019,Thorndike,Palmer,village,10,Village of Palmer
+2019,Fall River,Fall River,exact,1272,
+2019,Pittsfield,Pittsfield,exact,629,
+2019,New Bedford,New Bedford,exact,1315,
+2019,North Adams,North Adams,exact,183,
+2019,Dorchester,Boston,neighborhood,1138,Boston neighborhood
+2019,Randolph,Randolph,exact,395,
+2019,Chestnut Hill,,ambiguous,26,Spans Newton/Brookline/Boston; not allocated to one town
+2019,Worcester,Worcester,exact,2159,
+2019,Fitchburg,Fitchburg,exact,461,
+2019,Hyannis,Barnstable,village,161,Village of Barnstable
+2019,Turners Falls,Montague,village,46,Village of Montague
+2019,Lowell,Lowell,exact,1190,
+2019,Lawrence,Lawrence,exact,836,
+2019,Brockton,Brockton,exact,1013,
+2019,Greenfield,Greenfield,exact,178,
+2019,Lynn,Lynn,exact,921,
+2019,Hyde Park,Boston,neighborhood,323,Boston neighborhood
+2019,Adams,Adams,exact,81,
+2019,Southbridge,Southbridge,exact,158,
+2019,Chicopee,Chicopee,exact,515,
+2019,Gardner,Gardner,exact,185,
+2019,Haverhill,Haverhill,exact,544,
+2019,Rockland,Rockland,exact,156,
+2019,Webster,Webster,exact,149,
+2019,Framingham,Framingham,exact,599,
+2019,Ware,Ware,exact,86,
+2019,Revere,Revere,exact,443,
+2019,East Falmouth,Falmouth,village,49,Village of Falmouth
+2019,Roxbury,Boston,neighborhood,501,Boston neighborhood
+2019,Charlestown,Boston,neighborhood,140,Boston neighborhood
+2019,Athol,Athol,exact,97,
+2019,Chelsea,Chelsea,exact,291,
+2019,Mattapan,Boston,neighborhood,298,Boston neighborhood
+2019,Salem,Salem,exact,327,
+2019,Three Rivers,Palmer,village,23,Village of Palmer
+2019,Orange,Orange,exact,61,
+2019,Rowe,Rowe,exact,3,
+2019,West Wareham,Wareham,village,16,Village of Wareham
+2019,West Springfield,West Springfield,exact,196,
+2019,Dennis Port,Dennis,village,21,Village of Dennis
+2019,Housatonic,Great Barrington,village,5,Village of Great Barrington
+2019,Taunton,Taunton,exact,370,
+2019,Everett,Everett,exact,275,
+2019,Stoughton,Stoughton,exact,173,
+2019,Braintree,Braintree,exact,229,
+2019,Vineyard Haven,Tisbury,village,12,Village of Tisbury
+2019,Marlborough,Marlborough,exact,244,
+2019,Whitinsville,Northbridge,village,44,Village of Northbridge
+2019,Peabody,Peabody,exact,320,
+2019,Spencer,Spencer,exact,73,
+2019,Foxborough,Foxborough,exact,104,
+2019,Roslindale,Boston,neighborhood,178,Boston neighborhood
+2019,West Yarmouth,Yarmouth,village,32,Village of Yarmouth
+2019,South Dennis,Dennis,village,22,Village of Dennis
+2019,Leominster,Leominster,exact,242,
+2019,Quincy,Quincy,exact,545,
+2019,Pocasset,Bourne,village,17,Village of Bourne
+2019,Buzzards Bay,Bourne,village,20,Village of Bourne
+2019,Baldwinville,Templeton,village,11,Village of Templeton
+2019,Malden,Malden,exact,345,
+2019,Dorchester Center,Boston,neighborhood,531,Boston neighborhood (postal name)
+2019,Norwood,Norwood,exact,162,
+2019,Humarock,Scituate,village,1,Village mostly in Scituate
+2019,West Dennis,Dennis,village,12,Village of Dennis
+2019,Feeding Hills,Agawam,village,64,Village of Agawam
+2019,Westborough,Westborough,exact,100,
+2019,Whitman,Whitman,exact,79,
+2019,Siasconset,Nantucket,village,1,Village of Nantucket (outcome reports)
+2019,Salisbury,Salisbury,exact,42,
+2019,Abington,Abington,exact,81,
+2019,Hull,Hull,exact,52,
+2019,Winchendon,Winchendon,exact,52,
+2019,Cambridge,Cambridge,exact,530,
+2019,Bridgewater,Bridgewater,exact,132,
+2019,Jamaica Plain,Boston,neighborhood,186,Boston neighborhood
+2019,Beverly,Beverly,exact,194,
+2019,Canton,Canton,exact,106,
+2019,Holbrook,Holbrook,exact,52,
+2019,South Boston,Boston,neighborhood,159,Boston neighborhood
+2019,North Brookfield,North Brookfield,exact,22,
+2019,Milford,Milford,exact,131,
+2019,South Yarmouth,Yarmouth,village,54,Village of Yarmouth
+2019,Palmer,Palmer,exact,56,
+2019,Attleborough,Attleboro,alias,198,Spelling variant of the city name
+2019,Woburn,Woburn,exact,172,
+2019,Danvers,Danvers,exact,119,
+2019,Gloucester,Gloucester,exact,129,
+2019,Millis,Millis,exact,35,
+2019,New Ashford,New Ashford,exact,1,
+2019,East Boston,Boston,neighborhood,177,Boston neighborhood
+2019,Saugus,Saugus,exact,116,
+2019,Waltham,Waltham,exact,257,
+2019,Ayer,Ayer,exact,31,
+2019,Methuen,Methuen,exact,197,
+2019,Brighton,Boston,neighborhood,180,Boston neighborhood
+2019,Sunderland,Sunderland,exact,15,
+2019,Clinton,Clinton,exact,54,
+2019,Charlemont,Charlemont,exact,5,
+2019,Belchertown,Belchertown,exact,55,
+2019,Provincetown,Provincetown,exact,11,
+2019,Mansfield,Mansfield,exact,86,
+2019,Westfield,Westfield,exact,150,
+2019,Allston,Boston,neighborhood,106,Boston neighborhood
+2019,Tewksbury,Tewksbury,exact,105,
+2019,Dracut,Dracut,exact,106,
+2019,Middleborough,Middleborough,exact,82,
+2019,Wendell,Wendell,exact,3,
+2019,Oxford,Oxford,exact,48,
+2019,Winthrop,Winthrop,exact,61,
+2019,South Deerfield,Deerfield,village,7,Village of Deerfield
+2019,Ashland,Ashland,exact,56,
+2019,Becket,Becket,exact,6,
+2019,Somerville,Somerville,exact,252,
+2019,North Egremont,Egremont,village,4,Village of Egremont (outcome reports)
+2019,Aquinnah,Aquinnah,exact,1,
+2019,Plymouth,Plymouth,exact,180,
+2019,Plainville,Plainville,exact,26,
+2019,Amesbury,Amesbury,exact,51,
+2019,Millville,Millville,exact,10,
+2019,South Easton,Easton,village,32,Village of Easton
+2019,Otis,Otis,exact,5,
+2019,Shirley,Shirley,exact,22,
+2019,Wheelwright,Hardwick,village,1,Village of Hardwick
+2019,Roxbury Crossing,Boston,neighborhood,180,Boston neighborhood (postal name)
+2019,Dedham,Dedham,exact,73,
+2019,Medford,Medford,exact,166,
+2019,Southwick,Southwick,exact,28,
+2019,Fiskdale,Sturbridge,village,9,Village of Sturbridge
+2019,North Attleborough,North Attleborough,exact,83,
+2019,East Weymouth,Weymouth,village,155,Section of Weymouth
+2019,Easthampton,Easthampton,exact,46,
+2019,East Wareham,Wareham,village,62,Village of Wareham
+2019,Shelburne Falls,Shelburne,village,5,Village spans Shelburne and Buckland; assigned to Shelburne
+2019,Northampton,Northampton,exact,81,
+2019,Holland,Holland,exact,7,
+2019,Millbury,Millbury,exact,37,
+2019,Chelmsford,Chelmsford,exact,94,
+2019,Cheshire,Cheshire,exact,9,
+2019,Bedford,Bedford,exact,37,
+2019,Erving,Erving,exact,5,
+2019,Lunenburg,Lunenburg,exact,28,
+2019,Seekonk,Seekonk,exact,38,
+2019,Wareham,Wareham,exact,60,
+2019,Mashpee,Mashpee,exact,38,
+2019,North Andover,North Andover,exact,77,
+2019,Leverett,Leverett,exact,5,
+2019,Bondsville,Palmer,village,5,Village spans Palmer and Belchertown; assigned to Palmer
+2019,Fairhaven,Fairhaven,exact,42,
+2019,Marion,Marion,exact,13,
+2019,North Oxford,Oxford,village,6,Village of Oxford
+2019,Buckland,Buckland,exact,5,
+2019,East Sandwich,Sandwich,village,9,Village of Sandwich
+2019,Lynnfield,Lynnfield,exact,30,
+2019,Newton Center,Newton,village,10,Village of Newton
+2019,Stockbridge,Stockbridge,exact,5,
+2019,Warwick,Warwick,exact,2,
+2019,Weymouth,Weymouth,exact,138,
+2019,Lakeville,Lakeville,exact,27,
+2019,West Barnstable,Barnstable,village,7,Village of Barnstable
+2019,Littleton,Littleton,exact,22,
+2019,Marstons Mills,Barnstable,village,12,Village of Barnstable
+2019,Swampscott,Swampscott,exact,34,
+2019,North Billerica,Billerica,village,26,Village of Billerica
+2019,Pepperell,Pepperell,exact,28,
+2019,Cotuit,Barnstable,village,8,Village of Barnstable
+2019,Ipswich,Ipswich,exact,32,
+2019,Wakefield,Wakefield,exact,60,
+2019,Great Barrington,Great Barrington,exact,17,
+2019,Raynham,Raynham,exact,32,
+2019,Montgomery,Montgomery,exact,2,
+2019,Dudley,Dudley,exact,27,
+2019,Franklin,Franklin,exact,75,
+2019,Ludlow,Ludlow,exact,50,
+2019,Nahant,Nahant,exact,8,
+2019,Northborough,Northborough,exact,33,
+2019,Chilmark,Chilmark,exact,2,
+2019,North Chelmsford,Chelmsford,village,21,Village of Chelmsford
+2019,Cummington,Cummington,exact,2,
+2019,Huntington,Huntington,exact,5,
+2019,Hudson,Hudson,exact,43,
+2019,Brewster,Brewster,exact,22,
+2019,Newburyport,Newburyport,exact,38,
+2019,Wellfleet,Wellfleet,exact,6,
+2019,Carver,Carver,exact,25,
+2019,Wales,Wales,exact,4,
+2019,Medfield,Medfield,exact,26,
+2019,South Hadley,South Hadley,exact,38,
+2019,Sheffield,Sheffield,exact,7,
+2019,Warren,Warren,exact,11,
+2019,Tyngsborough,Tyngsborough,exact,24,
+2019,Avon,Avon,exact,9,
+2019,Stoneham,Stoneham,exact,44,
+2019,Westwood,Westwood,exact,30,
+2019,Richmond,Richmond,exact,3,
+2019,Bellingham,Bellingham,exact,33,
+2019,Pembroke,Pembroke,exact,36,
+2019,Essex,Essex,exact,7,
+2019,Marshfield,Marshfield,exact,50,
+2019,Monson,Monson,exact,17,
+2019,Osterville,Barnstable,village,7,Village of Barnstable
+2019,Northfield,Northfield,exact,6,
+2019,Hinsdale,Hinsdale,exact,4,
+2019,Leeds,Northampton,village,2,Village of Northampton
+2019,Melrose,Melrose,exact,53,
+2019,Chatham,Chatham,exact,12,
+2019,Walpole,Walpole,exact,47,
+2019,Manchester,Manchester-by-the-Sea,alias,10,Legal name is Manchester-by-the-Sea
+2019,E. Boston,Boston,neighborhood,78,Boston neighborhood (abbreviation)
+2019,Granby,Granby,exact,12,
+2019,Granville,Granville,exact,3,
+2019,Sagamore,Bourne,village,7,Village of Bourne
+2019,Agawam,Agawam,exact,54,
+2019,Billerica,Billerica,exact,76,
+2019,East Taunton,Taunton,village,12,Section of Taunton
+2019,Hanover,Hanover,exact,26,
+2019,Watertown,Watertown,exact,60,
+2019,Bradford,Haverhill,neighborhood,25,Section of Haverhill
+2019,Amherst,Amherst,exact,70,
+2019,Eastham,Eastham,exact,9,
+2019,North Reading,North Reading,exact,27,
+2019,Hopkinton,Hopkinton,exact,27,
+2019,Williamstown,Williamstown,exact,14,
+2019,Auburn,Auburn,exact,29,
+2019,Norton,Norton,exact,34,
+2019,South Grafton,Grafton,village,8,Village of Grafton
+2019,Douglas,Douglas,exact,15,
+2019,Haydenville,Williamsburg,village,2,Village of Williamsburg
+2019,West Roxbury,Boston,neighborhood,54,Boston neighborhood
+2019,Oak Bluffs,Oak Bluffs,exact,8,
+2019,West Warren,Warren,village,2,Village of Warren
+2019,West Bridgewater,West Bridgewater,exact,12,
+2019,Ashfield,Ashfield,exact,3,
+2019,Newtonville,Newton,village,9,Village of Newton
+2019,Shrewsbury,Shrewsbury,exact,61,
+2019,Barre,Barre,exact,9,
+2019,Brimfield,Brimfield,exact,6,
+2019,Hanson,Hanson,exact,17,
+2019,Marblehead,Marblehead,exact,33,
+2019,Petersham,Petersham,exact,2,
+2019,West Brookfield,West Brookfield,exact,6,
+2019,Charlton,Charlton,exact,21,
+2019,Boylston,Boylston,exact,7,
+2019,Boston,Boston,exact,988,
+2019,Cohasset,Cohasset,exact,12,
+2019,Duxbury,Duxbury,exact,24,
+2019,Kingston,Kingston,exact,20,
+2019,Rockport,Rockport,exact,11,
+2019,Nantucket,Nantucket,exact,16,
+2019,Oakham,Oakham,exact,3,
+2019,Andover,Andover,exact,52,
+2019,Brookline,Brookline,exact,92,
+2019,West Boylston,West Boylston,exact,12,
+2019,Wilmington,Wilmington,exact,35,
+2019,Centerville,Barnstable,village,21,Village of Barnstable
+2019,Leicester,Leicester,exact,17,
+2019,Plainfield,Plainfield,exact,1,
+2019,North Dartmouth,Dartmouth,village,36,Village of Dartmouth
+2019,Orleans,Orleans,exact,9,
+2019,Chester,Chester,exact,2,
+2019,Truro,Truro,exact,3,
+2019,Mattapoisett,Mattapoisett,exact,9,
+2019,Maynard,Maynard,exact,15,
+2019,Burlington,Burlington,exact,36,
+2019,Townsend,Townsend,exact,13,
+2019,Merrimac,Merrimac,exact,9,
+2019,North Dighton,Dighton,village,6,Village of Dighton
+2019,West Townsend,Townsend,village,3,Village of Townsend
+2019,Berlin,Berlin,exact,4,
+2019,Harwich,Harwich,exact,17,
+2019,Rowley,Rowley,exact,8,
+2019,Wrentham,Wrentham,exact,15,
+2019,Hopedale,Hopedale,exact,8,
+2019,Lee,Lee,exact,8,
+2019,Middleton,Middleton,exact,12,
+2019,Rochester,Rochester,exact,7,
+2019,Whately,Whately,exact,2,
+2019,Blackstone,Blackstone,exact,12,
+2019,Florida,Florida,exact,1,
+2019,Holden,Holden,exact,23,
+2019,Ashburnham,Ashburnham,exact,8,
+2019,Ashby,Ashby,exact,4,
+2019,Sturbridge,Sturbridge,exact,12,
+2019,Acton,Acton,exact,28,
+2019,Natick,Natick,exact,42,
+2019,Scituate,Scituate,exact,23,
+2019,Swansea,Swansea,exact,20,
+2019,Edgartown,Edgartown,exact,5,
+2019,Woods Hole,Falmouth,village,1,Village of Falmouth
+2019,Rehoboth,Rehoboth,exact,14,
+2019,Colrain,Colrain,exact,2,
+2019,Mendon,Mendon,exact,7,
+2019,West Newbury,West Newbury,exact,5,
+2019,Brookfield,Brookfield,exact,4,
+2019,Clarksburg,Clarksburg,exact,2,
+2019,Hubbardston,Hubbardston,exact,5,
+2019,Jefferson,Holden,village,4,Village of Holden
+2019,Needham,Needham,exact,33,
+2019,Northbridge,Northbridge,exact,18,
+2019,Forestdale,Sandwich,village,5,Village of Sandwich
+2019,Sharon,Sharon,exact,20,
+2019,Russell,Russell,exact,2,
+2019,Georgetown,Georgetown,exact,9,
+2019,Arlington,Arlington,exact,46,
+2019,Sudbury,Sudbury,exact,19,
+2019,Acushnet,Acushnet,exact,11,
+2019,Halifax,Halifax,exact,8,
+2019,Uxbridge,Uxbridge,exact,14,
+2019,North Grafton,Grafton,village,8,Village of Grafton
+2019,Southampton,Southampton,exact,6,
+2019,Westport,Westport,exact,16,
+2019,East Freetown,Freetown,village,5,Village of Freetown
+2019,East Longmeadow,East Longmeadow,exact,16,
+2019,Medway,Medway,exact,13,
+2019,Boxborough,Boxborough,exact,5,
+2019,Cherry Valley,Leicester,village,11,Village of Leicester
+2019,South Chatham,Chatham,village,1,Village of Chatham
+2019,Westminster,Westminster,exact,7,
+2019,Hingham,Hingham,exact,21,
+2019,Bernardston,Bernardston,exact,2,
+2019,North Easton,Easton,village,12,Village of Easton
+2019,Reading,Reading,exact,23,
+2019,Onset,Wareham,village,20,Village of Wareham
+2019,Sterling,Sterling,exact,7,
+2019,Belmont,Belmont,exact,22,
+2019,Cataumet,Bourne,village,1,Village of Bourne
+2019,Somerset,Somerset,exact,16,
+2019,Princeton,Princeton,exact,3,
+2019,Rutland,Rutland,exact,7,
+2019,Lancaster,Lancaster,exact,7,
+2019,Lexington,Lexington,exact,27,
+2019,Worthington,Worthington,exact,1,
+2019,Falmouth,Falmouth,exact,27,
+2019,Concord,Concord,exact,15,
+2019,Wilbraham,Wilbraham,exact,12,
+2019,Sagamore Beach,Bourne,village,3,Village mostly in Bourne
+2019,Blandford,Blandford,exact,1,
+2019,Chesterfield,Chesterfield,exact,1,
+2019,Bourne,Bourne,exact,16,
+2019,East Bridgewater,East Bridgewater,exact,11,
+2019,Lenox,Lenox,exact,4,
+2019,Yarmouth Port,Yarmouth,village,4,Village of Yarmouth
+2019,Lincoln,Lincoln,exact,5,
+2019,South Weymouth,Weymouth,village,42,Section of Weymouth
+2019,Sutton,Sutton,exact,7,
+2019,Millers Falls,Montague,village,1,Village spans Montague and Erving; assigned to Montague (larger share)
+2019,Auburndale,Newton,village,7,Village of Newton
+2019,Hadley,Hadley,exact,4,
+2019,Dalton,Dalton,exact,5,
+2019,North Falmouth,Falmouth,village,2,Village of Falmouth
+2019,West Harwich,Harwich,village,9,Village of Harwich
+2019,Byfield,Newbury,village,2,Village of Newbury
+2019,Southborough,Southborough,exact,7,
+2019,Milton,Milton,exact,19,
+2019,Plympton,Plympton,exact,2,
+2019,Winchester,Winchester,exact,15,
+2019,Norwell,Norwell,exact,7,
+2019,Upton,Upton,exact,5,
+2019,Lanesborough,Lanesborough,exact,2,
+2019,Waban,Newton,village,5,Village of Newton
+2019,Paxton,Paxton,exact,3,
+2019,Templeton,Templeton,exact,5,
+2019,Carlisle,Carlisle,exact,3,
+2019,Grafton,Grafton,exact,11,
+2019,South Lancaster,Lancaster,village,1,Village of Lancaster
+2019,Wenham,Wenham,exact,3,
+2019,South Attleboro,Attleboro,village,5,Village of Attleboro
+2019,Stow,Stow,exact,4,
+2019,Holliston,Holliston,exact,8,
+2019,Phillipston,Phillipston,exact,1,
+2019,West Newton,Newton,village,8,Village of Newton
+2019,Westford,Westford,exact,13,
+2019,Hampden,Hampden,exact,3,
+2019,Harwich Port,Harwich,village,1,Village of Harwich
+2019,Assonet,Freetown,village,5,Village of Freetown
+2019,South Barre,Barre,village,3,Village of Barre
+2019,Needham Heights,Needham,village,15,Section of Needham
+2019,Newton Upper Falls,Newton,village,3,Village of Newton
+2019,Hanscom Afb,,ambiguous,1,Base spans Bedford/Lincoln/Lexington/Concord; not allocated
+2019,Berkley,Berkley,exact,3,
+2019,Groveland,Groveland,exact,3,
+2019,East Brookfield,East Brookfield,exact,1,
+2019,Newbury,Newbury,exact,3,
+2019,Norfolk,Norfolk,exact,5,
+2019,Weston,Weston,exact,5,
+2019,Sandwich,Sandwich,exact,9,
+2019,Dennis,Dennis,exact,6,
+2019,Dighton,Dighton,exact,3,
+2019,Bolton,Bolton,exact,2,
+2019,Williamsburg,Williamsburg,exact,1,
+2019,Hamilton,Hamilton,exact,3,
+2019,Squantum,Quincy,neighborhood,1,Quincy neighborhood (outcome reports)
+2019,West Tisbury,West Tisbury,exact,1,
+2019,East Walpole,Walpole,village,9,Village of Walpole
+2019,Groton,Groton,exact,4,
+2019,Monument Beach,Bourne,village,1,Village of Bourne
+2019,Wellesley,Wellesley,exact,10,
+2019,South Dartmouth,Dartmouth,village,11,Village of Dartmouth
+2019,Topsfield,Topsfield,exact,2,
+2019,Dunstable,Dunstable,exact,1,
+2019,Longmeadow,Longmeadow,exact,5,
+2019,Wayland,Wayland,exact,4,
+2019,Wellesley Hills,Wellesley,village,9,Section of Wellesley
+2019,Hatfield,Hatfield,exact,1,
+2019,Newton,Newton,exact,23,
+2019,Newton Highlands,Newton,village,23,Village of Newton
+2019,Tisbury,Tisbury,exact,1,
+2019,North Pembroke,Pembroke,village,1,Village of Pembroke
+2019,Dartmouth,Dartmouth,exact,8,
+2019,Montague,Montague,exact,2,
+2019,North Weymouth,Weymouth,village,11,Section of Weymouth
+2019,Rochdale,Leicester,village,2,Village of Leicester
+2019,Barnstable,Barnstable,exact,7,
+2019,Harvard,Harvard,exact,1,
+2019,North Uxbridge,Uxbridge,village,2,Village of Uxbridge
+2019,Boxford,Boxford,exact,1,
+2019,Easton,Easton,exact,3,
+2019,South Hamilton,Hamilton,village,1,Village of Hamilton
+2019,Freetown,Freetown,exact,1,
+2019,Manchaug,Sutton,village,1,Village of Sutton
+2019,South Walpole,Walpole,village,1,Village of Walpole
+2019,Arlington Heights,Arlington,village,1,Village of Arlington (outcome reports)
+2019,Beverly Farms,Beverly,neighborhood,1,Beverly neighborhood (outcome reports)
+2019,First Floor Lynn,Lynn,alias,1,Address fragment typed into the city field (outcome reports)
+2019,Newton Lower Falls,Newton,village,1,Village of Newton
+2019,White Horse Beach,Plymouth,village,1,Village of Plymouth (outcome reports)
+2019,(not given),,missing,1318,City field blank in court record
+2019,J,,invalid,14,Truncated city field (outcome reports)
+2019,RB Springfield,,ambiguous,1,Unclear prefix (Springfield or West Springfield); not allocated (outcome reports)
+2019,Whi,,invalid,1,Truncated city field (outcome reports)
+2019,span,,invalid,53,Clerical/markup artifact in the court-record city field
+2020,Florence,Northampton,village,17,Village of Northampton
+2020,Chestnut Hill,,ambiguous,17,Spans Newton/Brookline/Boston; not allocated to one town
+2020,Gilbertville,Hardwick,village,9,Village of Hardwick
+2020,Three Rivers,Palmer,village,22,Village of Palmer
+2020,Fall River,Fall River,exact,657,
+2020,New Bedford,New Bedford,exact,608,
+2020,Springfield,Springfield,exact,932,
+2020,Worcester,Worcester,exact,1034,
+2020,Southbridge,Southbridge,exact,87,
+2020,North Adams,North Adams,exact,71,
+2020,Rowe,Rowe,exact,2,
+2020,Lawrence,Lawrence,exact,387,
+2020,Hyannis,Barnstable,village,71,Village of Barnstable
+2020,Indian Orchard,Springfield,neighborhood,50,Springfield neighborhood
+2020,Fitchburg,Fitchburg,exact,199,
+2020,Lowell,Lowell,exact,519,
+2020,Framingham,Framingham,exact,328,
+2020,Dorchester,Boston,neighborhood,420,Boston neighborhood
+2020,Holyoke,Holyoke,exact,179,
+2020,Pittsfield,Pittsfield,exact,198,
+2020,Brockton,Brockton,exact,413,
+2020,Gardner,Gardner,exact,88,
+2020,Orange,Orange,exact,34,
+2020,Thorndike,Palmer,village,3,Village of Palmer
+2020,East Falmouth,Falmouth,village,24,Village of Falmouth
+2020,Randolph,Randolph,exact,133,
+2020,Chelsea,Chelsea,exact,145,
+2020,Hyde Park,Boston,neighborhood,135,Boston neighborhood
+2020,Marlborough,Marlborough,exact,152,
+2020,Lynn,Lynn,exact,348,
+2020,Haverhill,Haverhill,exact,234,
+2020,Salem,Salem,exact,158,
+2020,Mattapan,Boston,neighborhood,139,Boston neighborhood
+2020,Buzzards Bay,Bourne,village,13,Village of Bourne
+2020,West Wareham,Wareham,village,8,Village of Wareham
+2020,Webster,Webster,exact,61,
+2020,Athol,Athol,exact,42,
+2020,Roxbury,Boston,neighborhood,215,Boston neighborhood
+2020,West Yarmouth,Yarmouth,village,19,Village of Yarmouth
+2020,Adams,Adams,exact,29,
+2020,Turners Falls,Montague,village,14,Village of Montague
+2020,Norwood,Norwood,exact,97,
+2020,Chicopee,Chicopee,exact,186,
+2020,Revere,Revere,exact,173,
+2020,Dennis Port,Dennis,village,10,Village of Dennis
+2020,Stoughton,Stoughton,exact,85,
+2020,Ware,Ware,exact,31,
+2020,Abington,Abington,exact,49,
+2020,Greenfield,Greenfield,exact,52,
+2020,Malden,Malden,exact,177,
+2020,Whitman,Whitman,exact,42,
+2020,Peabody,Peabody,exact,147,
+2020,North Chatham,Chatham,village,2,Village of Chatham
+2020,Russell,Russell,exact,5,
+2020,West Springfield,West Springfield,exact,80,
+2020,Braintree,Braintree,exact,100,
+2020,Bridgewater,Bridgewater,exact,74,
+2020,Mashpee,Mashpee,exact,38,
+2020,Baldwinville,Templeton,village,5,Village of Templeton
+2020,Middleborough,Middleborough,exact,61,
+2020,Everett,Everett,exact,109,
+2020,Mansfield,Mansfield,exact,60,
+2020,Holbrook,Holbrook,exact,27,
+2020,Rockland,Rockland,exact,42,
+2020,Beverly,Beverly,exact,93,
+2020,Westborough,Westborough,exact,43,
+2020,Quincy,Quincy,exact,214,
+2020,Spencer,Spencer,exact,27,
+2020,East Sandwich,Sandwich,village,8,Village of Sandwich
+2020,Leominster,Leominster,exact,94,
+2020,Taunton,Taunton,exact,129,
+2020,Dorchester Center,Boston,neighborhood,210,Boston neighborhood (postal name)
+2020,Milford,Milford,exact,64,
+2020,Shelburne Falls,Shelburne,village,4,Village spans Shelburne and Buckland; assigned to Shelburne
+2020,Seekonk,Seekonk,exact,31,
+2020,Bondsville,Palmer,village,4,Village spans Palmer and Belchertown; assigned to Palmer
+2020,Shirley,Shirley,exact,15,
+2020,Methuen,Methuen,exact,97,
+2020,Salisbury,Salisbury,exact,17,
+2020,Hull,Hull,exact,21,
+2020,North Andover,North Andover,exact,58,
+2020,Provincetown,Provincetown,exact,6,
+2020,Attleborough,Attleboro,alias,88,Spelling variant of the city name
+2020,Whitinsville,Northbridge,village,14,Village of Northbridge
+2020,Lunenburg,Lunenburg,exact,20,
+2020,Foxborough,Foxborough,exact,33,
+2020,Danvers,Danvers,exact,51,
+2020,West Brookfield,West Brookfield,exact,7,
+2020,West Dennis,Dennis,village,4,Village of Dennis
+2020,South Yarmouth,Yarmouth,village,21,Village of Yarmouth
+2020,Allston,Boston,neighborhood,52,Boston neighborhood
+2020,Jamaica Plain,Boston,neighborhood,67,Boston neighborhood
+2020,Canton,Canton,exact,37,
+2020,Feeding Hills,Agawam,village,20,Village of Agawam
+2020,Winchendon,Winchendon,exact,17,
+2020,Winthrop,Winthrop,exact,29,
+2020,Belchertown,Belchertown,exact,24,
+2020,East Boston,Boston,neighborhood,66,Boston neighborhood
+2020,South Dennis,Dennis,village,6,Village of Dennis
+2020,Charlestown,Boston,neighborhood,27,Boston neighborhood
+2020,Eastham,Eastham,exact,8,
+2020,Woburn,Woburn,exact,61,
+2020,Cohasset,Cohasset,exact,12,
+2020,North Billerica,Billerica,village,17,Village of Billerica
+2020,Rockport,Rockport,exact,11,
+2020,Somerville,Somerville,exact,120,
+2020,Vineyard Haven,Tisbury,village,3,Village of Tisbury
+2020,Yarmouth Port,Yarmouth,village,8,Village of Yarmouth
+2020,Charlemont,Charlemont,exact,2,
+2020,Saugus,Saugus,exact,42,
+2020,Westwood,Westwood,exact,23,
+2020,Raynham,Raynham,exact,21,
+2020,Weymouth,Weymouth,exact,84,
+2020,Warren,Warren,exact,8,
+2020,Oxford,Oxford,exact,21,
+2020,West Stockbridge,West Stockbridge,exact,2,
+2020,Tewksbury,Tewksbury,exact,44,
+2020,Dracut,Dracut,exact,44,
+2020,South Hadley,South Hadley,exact,26,
+2020,Amesbury,Amesbury,exact,24,
+2020,South Boston,Boston,neighborhood,49,Boston neighborhood
+2020,Savoy,Savoy,exact,1,
+2020,Easthampton,Easthampton,exact,23,
+2020,Jefferson,Holden,village,5,Village of Holden
+2020,East Taunton,Taunton,village,9,Section of Taunton
+2020,Wakefield,Wakefield,exact,35,
+2020,Clinton,Clinton,exact,19,
+2020,Brighton,Boston,neighborhood,61,Boston neighborhood
+2020,South Easton,Easton,village,14,Village of Easton
+2020,Forestdale,Sandwich,village,6,Village of Sandwich
+2020,Cambridge,Cambridge,exact,142,
+2020,Gloucester,Gloucester,exact,39,
+2020,Sunderland,Sunderland,exact,5,
+2020,Northborough,Northborough,exact,19,
+2020,Roslindale,Boston,neighborhood,39,Boston neighborhood
+2020,Dalton,Dalton,exact,9,
+2020,Medford,Medford,exact,75,
+2020,Waltham,Waltham,exact,81,
+2020,Housatonic,Great Barrington,village,1,Village of Great Barrington
+2020,Andover,Andover,exact,43,
+2020,Newton Center,Newton,village,5,Village of Newton
+2020,Norton,Norton,exact,24,
+2020,Millville,Millville,exact,4,
+2020,Swampscott,Swampscott,exact,17,
+2020,Burlington,Burlington,exact,30,
+2020,Plainville,Plainville,exact,10,
+2020,Bedford,Bedford,exact,16,
+2020,Hopkinton,Hopkinton,exact,18,
+2020,Plymouth,Plymouth,exact,68,
+2020,Ludlow,Ludlow,exact,25,
+2020,Maynard,Maynard,exact,12,
+2020,North Attleborough,North Attleborough,exact,34,
+2020,Wendell,Wendell,exact,1,
+2020,Bellingham,Bellingham,exact,19,
+2020,Franklin,Franklin,exact,37,
+2020,Westfield,Westfield,exact,48,
+2020,Roxbury Crossing,Boston,neighborhood,69,Boston neighborhood (postal name)
+2020,Avon,Avon,exact,5,
+2020,Boylston,Boylston,exact,5,
+2020,Newburyport,Newburyport,exact,20,
+2020,Millbury,Millbury,exact,15,
+2020,Osterville,Barnstable,village,4,Village of Barnstable
+2020,Great Barrington,Great Barrington,exact,8,
+2020,Ashland,Ashland,exact,18,
+2020,Marshfield,Marshfield,exact,27,
+2020,Stoneham,Stoneham,exact,23,
+2020,Chelmsford,Chelmsford,exact,36,
+2020,Buckland,Buckland,exact,2,
+2020,Monterey,Monterey,exact,1,
+2020,Uxbridge,Uxbridge,exact,14,
+2020,West Boylston,West Boylston,exact,8,
+2020,Westford,Westford,exact,23,
+2020,North Grafton,Grafton,village,8,Village of Grafton
+2020,Millis,Millis,exact,8,
+2020,Boxborough,Boxborough,exact,5,
+2020,Hardwick,Hardwick,exact,3,
+2020,Townsend,Townsend,exact,9,
+2020,Edgartown,Edgartown,exact,4,
+2020,Leeds,Northampton,village,1,Village of Northampton
+2020,Nantucket,Nantucket,exact,10,
+2020,Ashby,Ashby,exact,3,
+2020,Watertown,Watertown,exact,31,
+2020,East Wareham,Wareham,village,21,Village of Wareham
+2020,Hadley,Hadley,exact,5,
+2020,Kingston,Kingston,exact,12,
+2020,Charlton,Charlton,exact,12,
+2020,Cheshire,Cheshire,exact,3,
+2020,Acton,Acton,exact,20,
+2020,Cotuit,Barnstable,village,3,Village of Barnstable
+2020,Huntington,Huntington,exact,2,
+2020,Medfield,Medfield,exact,11,
+2020,Dover,Dover,exact,5,
+2020,Shrewsbury,Shrewsbury,exact,32,
+2020,Brookfield,Brookfield,exact,3,
+2020,Centerville,Barnstable,village,12,Village of Barnstable
+2020,Fairhaven,Fairhaven,exact,14,
+2020,North Oxford,Oxford,village,2,Village of Oxford
+2020,West Warren,Warren,village,1,Village of Warren
+2020,Dudley,Dudley,exact,10,
+2020,East Weymouth,Weymouth,village,47,Section of Weymouth
+2020,Billerica,Billerica,exact,35,
+2020,Hanover,Hanover,exact,12,
+2020,Needham,Needham,exact,25,
+2020,Worthington,Worthington,exact,1,
+2020,Marblehead,Marblehead,exact,17,
+2020,Hopedale,Hopedale,exact,5,
+2020,Lakeville,Lakeville,exact,9,
+2020,Ashburnham,Ashburnham,exact,5,
+2020,Marstons Mills,Barnstable,village,4,Village of Barnstable
+2020,Palmer,Palmer,exact,10,
+2020,Wareham,Wareham,exact,18,
+2020,Marion,Marion,exact,4,
+2020,Monson,Monson,exact,7,
+2020,Holland,Holland,exact,2,
+2020,Pepperell,Pepperell,exact,9,
+2020,West Chatham,Chatham,village,1,Village of Chatham
+2020,Blackstone,Blackstone,exact,7,
+2020,Williamstown,Williamstown,exact,6,
+2020,Newtonville,Newton,village,4,Village of Newton
+2020,North Chelmsford,Chelmsford,village,7,Village of Chelmsford
+2020,Amherst,Amherst,exact,28,
+2020,Wellfleet,Wellfleet,exact,2,
+2020,West Newbury,West Newbury,exact,3,
+2020,Boston,Boston,exact,428,
+2020,Carver,Carver,exact,8,
+2020,Pocasset,Bourne,village,2,Village of Bourne
+2020,Southampton,Southampton,exact,4,
+2020,Auburn,Auburn,exact,11,
+2020,Ayer,Ayer,exact,5,
+2020,Orleans,Orleans,exact,4,
+2020,Richmond,Richmond,exact,1,
+2020,Mattapoisett,Mattapoisett,exact,4,
+2020,Melrose,Melrose,exact,18,
+2020,Upton,Upton,exact,5,
+2020,Fiskdale,Sturbridge,village,2,Village of Sturbridge
+2020,Lanesborough,Lanesborough,exact,2,
+2020,Granville,Granville,exact,1,
+2020,Rutland,Rutland,exact,5,
+2020,Sandwich,Sandwich,exact,13,
+2020,Walpole,Walpole,exact,15,
+2020,Sheffield,Sheffield,exact,2,
+2020,Tyngsborough,Tyngsborough,exact,7,
+2020,Dedham,Dedham,exact,15,
+2020,Ipswich,Ipswich,exact,8,
+2020,Agawam,Agawam,exact,17,
+2020,Colrain,Colrain,exact,1,
+2020,North Dartmouth,Dartmouth,village,14,Village of Dartmouth
+2020,Manchester,Manchester-by-the-Sea,alias,3,Legal name is Manchester-by-the-Sea
+2020,Nahant,Nahant,exact,2,
+2020,Ashfield,Ashfield,exact,1,
+2020,East Longmeadow,East Longmeadow,exact,9,
+2020,Harwich,Harwich,exact,7,
+2020,Harwich Port,Harwich,village,1,Village of Harwich
+2020,Hudson,Hudson,exact,11,
+2020,Northbridge,Northbridge,exact,9,
+2020,Westport,Westport,exact,9,
+2020,Becket,Becket,exact,1,
+2020,Shutesbury,Shutesbury,exact,1,
+2020,Brimfield,Brimfield,exact,2,
+2020,Erving,Erving,exact,1,
+2020,Leicester,Leicester,exact,6,
+2020,Wales,Wales,exact,1,
+2020,Wrentham,Wrentham,exact,6,
+2020,North Reading,North Reading,exact,8,
+2020,Sturbridge,Sturbridge,exact,5,
+2020,Wilmington,Wilmington,exact,12,
+2020,Oakham,Oakham,exact,1,
+2020,Brookline,Brookline,exact,30,
+2020,Holliston,Holliston,exact,7,
+2020,Rehoboth,Rehoboth,exact,6,
+2020,Sterling,Sterling,exact,4,
+2020,Brewster,Brewster,exact,5,
+2020,East Bridgewater,East Bridgewater,exact,7,
+2020,Pembroke,Pembroke,exact,9,
+2020,Sudbury,Sudbury,exact,9,
+2020,Hanscom Afb,,ambiguous,1,Base spans Bedford/Lincoln/Lexington/Concord; not allocated
+2020,Hanson,Hanson,exact,5,
+2020,Sherborn,Sherborn,exact,2,
+2020,South Weymouth,Weymouth,village,26,Section of Weymouth
+2020,West Townsend,Townsend,village,1,Village of Townsend
+2020,Arlington,Arlington,exact,20,
+2020,E. Boston,Boston,neighborhood,19,Boston neighborhood (abbreviation)
+2020,North Easton,Easton,village,6,Village of Easton
+2020,Hingham,Hingham,exact,10,
+2020,Northampton,Northampton,exact,13,
+2020,West Roxbury,Boston,neighborhood,14,Boston neighborhood
+2020,Falmouth,Falmouth,exact,14,
+2020,South Grafton,Grafton,village,2,Village of Grafton
+2020,West Newton,Newton,village,6,Village of Newton
+2020,Lynnfield,Lynnfield,exact,5,
+2020,Natick,Natick,exact,14,
+2020,Wenham,Wenham,exact,2,
+2020,Bolton,Bolton,exact,2,
+2020,East Freetown,Freetown,village,2,Village of Freetown
+2020,Holden,Holden,exact,7,
+2020,Southborough,Southborough,exact,4,
+2020,Williamsburg,Williamsburg,exact,1,
+2020,Duxbury,Duxbury,exact,6,
+2020,Lexington,Lexington,exact,12,
+2020,Squantum,Quincy,neighborhood,1,Quincy neighborhood (outcome reports)
+2020,Lancaster,Lancaster,exact,3,
+2020,North Falmouth,Falmouth,village,1,Village of Falmouth
+2020,Swansea,Swansea,exact,6,
+2020,Douglas,Douglas,exact,3,
+2020,Montague,Montague,exact,3,
+2020,Mendon,Mendon,exact,2,
+2020,Scituate,Scituate,exact,6,
+2020,Somerset,Somerset,exact,6,
+2020,Belmont,Belmont,exact,8,
+2020,Granby,Granby,exact,2,
+2020,Newton Upper Falls,Newton,village,2,Village of Newton
+2020,Northfield,Northfield,exact,1,
+2020,Reading,Reading,exact,8,
+2020,Dunstable,Dunstable,exact,1,
+2020,Merrimac,Merrimac,exact,2,
+2020,Groveland,Groveland,exact,2,
+2020,Hatfield,Hatfield,exact,1,
+2020,Stow,Stow,exact,2,
+2020,Acushnet,Acushnet,exact,3,
+2020,Princeton,Princeton,exact,1,
+2020,West Bridgewater,West Bridgewater,exact,2,
+2020,Wilbraham,Wilbraham,exact,4,
+2020,Cherry Valley,Leicester,village,3,Village of Leicester
+2020,Sagamore Beach,Bourne,village,1,Village mostly in Bourne
+2020,Halifax,Halifax,exact,2,
+2020,Wellesley Hills,Wellesley,village,8,Section of Wellesley
+2020,Boxford,Boxford,exact,2,
+2020,Milton,Milton,exact,7,
+2020,South Hamilton,Hamilton,village,2,Village of Hamilton
+2020,Georgetown,Georgetown,exact,2,
+2020,Templeton,Templeton,exact,2,
+2020,East Walpole,Walpole,village,6,Village of Walpole
+2020,North Dighton,Dighton,village,1,Village of Dighton
+2020,Assonet,Freetown,village,2,Village of Freetown
+2020,Concord,Concord,exact,4,
+2020,Grafton,Grafton,exact,4,
+2020,Littleton,Littleton,exact,2,
+2020,Middleton,Middleton,exact,2,
+2020,North Brookfield,North Brookfield,exact,1,
+2020,Carlisle,Carlisle,exact,1,
+2020,Paxton,Paxton,exact,1,
+2020,Hampden,Hampden,exact,1,
+2020,Lenox,Lenox,exact,1,
+2020,Norwell,Norwell,exact,2,
+2020,Rochester,Rochester,exact,1,
+2020,Onset,Wareham,village,4,Village of Wareham
+2020,Rochdale,Leicester,village,2,Village of Leicester
+2020,Groton,Groton,exact,2,
+2020,Rowley,Rowley,exact,1,
+2020,Sharon,Sharon,exact,3,
+2020,Lee,Lee,exact,1,
+2020,Topsfield,Topsfield,exact,1,
+2020,West Harwich,Harwich,village,2,Village of Harwich
+2020,Berkley,Berkley,exact,1,
+2020,Harvard,Harvard,exact,1,
+2020,Lincoln,Lincoln,exact,1,
+2020,Medway,Medway,exact,2,
+2020,Newbury,Newbury,exact,1,
+2020,Wayland,Wayland,exact,2,
+2020,Bradford,Haverhill,neighborhood,2,Section of Haverhill
+2020,Dighton,Dighton,exact,1,
+2020,North Uxbridge,Uxbridge,village,2,Village of Uxbridge
+2020,South Dartmouth,Dartmouth,village,5,Village of Dartmouth
+2020,Wellesley,Wellesley,exact,4,
+2020,Winchester,Winchester,exact,3,
+2020,Needham Heights,Needham,village,4,Section of Needham
+2020,Sutton,Sutton,exact,1,
+2020,Auburndale,Newton,village,1,Village of Newton
+2020,Bourne,Bourne,exact,2,
+2020,Southwick,Southwick,exact,1,
+2020,Barnstable,Barnstable,exact,4,
+2020,Dartmouth,Dartmouth,exact,3,
+2020,Weston,Weston,exact,1,
+2020,Dennis,Dennis,exact,1,
+2020,Newton,Newton,exact,6,
+2020,Longmeadow,Longmeadow,exact,1,
+2020,North Weymouth,Weymouth,village,3,Section of Weymouth
+2020,Easton,Easton,exact,1,
+2020,Newton Highlands,Newton,village,4,Village of Newton
+2020,Newton Lower Falls,Newton,village,2,Village of Newton
+2020,(not given),,missing,137,City field blank in court record
+2020,span,,invalid,21,Clerical/markup artifact in the court-record city field
+2021,West Hyannisport,Barnstable,village,5,Village of Barnstable
+2021,Woronoco,Russell,village,2,Village of Russell
+2021,Florence,Northampton,village,16,Village of Northampton
+2021,Wendell Depot,Wendell,village,1,Village of Wendell
+2021,Fall River,Fall River,exact,962,
+2021,East Falmouth,Falmouth,village,61,Village of Falmouth
+2021,Springfield,Springfield,exact,1592,
+2021,Holyoke,Holyoke,exact,376,
+2021,New Bedford,New Bedford,exact,856,
+2021,North Adams,North Adams,exact,123,
+2021,Greenfield,Greenfield,exact,140,
+2021,Sunderland,Sunderland,exact,29,
+2021,Fitchburg,Fitchburg,exact,317,
+2021,Worcester,Worcester,exact,1384,
+2021,Chestnut Hill,,ambiguous,16,Spans Newton/Brookline/Boston; not allocated to one town
+2021,Southbridge,Southbridge,exact,125,
+2021,Lowell,Lowell,exact,785,
+2021,Indian Orchard,Springfield,neighborhood,73,Springfield neighborhood
+2021,Pittsfield,Pittsfield,exact,323,
+2021,Lawrence,Lawrence,exact,549,
+2021,Gardner,Gardner,exact,143,
+2021,Randolph,Randolph,exact,227,
+2021,Framingham,Framingham,exact,464,
+2021,Adams,Adams,exact,57,
+2021,Orange,Orange,exact,52,
+2021,Chicopee,Chicopee,exact,366,
+2021,Marlborough,Marlborough,exact,253,
+2021,Hyannis,Barnstable,village,90,Village of Barnstable
+2021,Lynn,Lynn,exact,577,
+2021,Athol,Athol,exact,72,
+2021,Hyde Park,Boston,neighborhood,208,Boston neighborhood
+2021,Brockton,Brockton,exact,563,
+2021,Turners Falls,Montague,village,24,Village of Montague
+2021,Dennis Port,Dennis,village,18,Village of Dennis
+2021,Pocasset,Bourne,village,16,Village of Bourne
+2021,Haverhill,Haverhill,exact,325,
+2021,West Yarmouth,Yarmouth,village,28,Village of Yarmouth
+2021,Chelsea,Chelsea,exact,181,
+2021,Ayer,Ayer,exact,38,
+2021,Ware,Ware,exact,50,
+2021,Revere,Revere,exact,258,
+2021,Dorchester,Boston,neighborhood,457,Boston neighborhood
+2021,Webster,Webster,exact,83,
+2021,Norwood,Norwood,exact,140,
+2021,Everett,Everett,exact,196,
+2021,Taunton,Taunton,exact,255,
+2021,Quincy,Quincy,exact,411,
+2021,Provincetown,Provincetown,exact,13,
+2021,Milford,Milford,exact,123,
+2021,Gilbertville,Hardwick,village,5,Village of Hardwick
+2021,Malden,Malden,exact,258,
+2021,Thorndike,Palmer,village,3,Village of Palmer
+2021,Whitinsville,Northbridge,village,30,Village of Northbridge
+2021,East Sandwich,Sandwich,village,15,Village of Sandwich
+2021,Baldwinville,Templeton,village,8,Village of Templeton
+2021,Saugus,Saugus,exact,110,
+2021,West Dennis,Dennis,village,9,Village of Dennis
+2021,Tolland,Tolland,exact,2,
+2021,Stoughton,Stoughton,exact,111,
+2021,Hardwick,Hardwick,exact,12,
+2021,West Springfield,West Springfield,exact,114,
+2021,Rockland,Rockland,exact,67,
+2021,Clinton,Clinton,exact,52,
+2021,Buzzards Bay,Bourne,village,13,Village of Bourne
+2021,Braintree,Braintree,exact,134,
+2021,Three Rivers,Palmer,village,11,Village of Palmer
+2021,Bondsville,Palmer,village,7,Village spans Palmer and Belchertown; assigned to Palmer
+2021,Vineyard Haven,Tisbury,village,7,Village of Tisbury
+2021,Leominster,Leominster,exact,150,
+2021,Peabody,Peabody,exact,184,
+2021,Winchendon,Winchendon,exact,37,
+2021,Middleborough,Middleborough,exact,82,
+2021,Salem,Salem,exact,146,
+2021,South Yarmouth,Yarmouth,village,41,Village of Yarmouth
+2021,Methuen,Methuen,exact,158,
+2021,North Falmouth,Falmouth,village,9,Village of Falmouth
+2021,East Boston,Boston,neighborhood,134,Boston neighborhood
+2021,Roslindale,Boston,neighborhood,95,Boston neighborhood
+2021,Nantucket,Nantucket,exact,33,
+2021,Bridgewater,Bridgewater,exact,86,
+2021,Waltham,Waltham,exact,196,
+2021,South Easton,Easton,village,33,Village of Easton
+2021,Belchertown,Belchertown,exact,47,
+2021,Jamaica Plain,Boston,neighborhood,120,Boston neighborhood
+2021,Lunenburg,Lunenburg,exact,32,
+2021,Canton,Canton,exact,68,
+2021,Charlemont,Charlemont,exact,4,
+2021,Mattapan,Boston,neighborhood,115,Boston neighborhood
+2021,Salisbury,Salisbury,exact,26,
+2021,Allston,Boston,neighborhood,90,Boston neighborhood
+2021,Stockbridge,Stockbridge,exact,6,
+2021,North Andover,North Andover,exact,87,
+2021,Feeding Hills,Agawam,village,35,Village of Agawam
+2021,South Dennis,Dennis,village,11,Village of Dennis
+2021,Harwich Port,Harwich,village,5,Village of Harwich
+2021,Marstons Mills,Barnstable,village,14,Village of Barnstable
+2021,Foxborough,Foxborough,exact,48,
+2021,Great Barrington,Great Barrington,exact,20,
+2021,Berlin,Berlin,exact,8,
+2021,Amesbury,Amesbury,exact,45,
+2021,Attleborough,Attleboro,alias,118,Spelling variant of the city name
+2021,East Taunton,Taunton,village,17,Section of Taunton
+2021,Florida,Florida,exact,2,
+2021,Housatonic,Great Barrington,village,2,Village of Great Barrington
+2021,Spencer,Spencer,exact,31,
+2021,West Warren,Warren,village,3,Village of Warren
+2021,Woburn,Woburn,exact,101,
+2021,Lanesborough,Lanesborough,exact,8,
+2021,Danvers,Danvers,exact,68,
+2021,Newton Center,Newton,village,10,Village of Newton
+2021,Bedford,Bedford,exact,34,
+2021,Beverly,Beverly,exact,101,
+2021,Oxford,Oxford,exact,35,
+2021,Dorchester Center,Boston,neighborhood,234,Boston neighborhood (postal name)
+2021,Avon,Avon,exact,11,
+2021,Westfield,Westfield,exact,101,
+2021,Roxbury,Boston,neighborhood,144,Boston neighborhood
+2021,Tewksbury,Tewksbury,exact,70,
+2021,Royalston,Royalston,exact,3,
+2021,Dalton,Dalton,exact,16,
+2021,Westborough,Westborough,exact,43,
+2021,Hull,Hull,exact,24,
+2021,Bellingham,Bellingham,exact,38,
+2021,Abington,Abington,exact,37,
+2021,Holbrook,Holbrook,exact,25,
+2021,Easthampton,Easthampton,exact,37,
+2021,Newtonville,Newton,village,12,Village of Newton
+2021,Huntington,Huntington,exact,5,
+2021,Shelburne Falls,Shelburne,village,4,Village spans Shelburne and Buckland; assigned to Shelburne
+2021,Winthrop,Winthrop,exact,39,
+2021,Mashpee,Mashpee,exact,31,
+2021,Brighton,Boston,neighborhood,96,Boston neighborhood
+2021,Wales,Wales,exact,4,
+2021,Wareham,Wareham,exact,46,
+2021,North Attleborough,North Attleborough,exact,60,
+2021,Plainville,Plainville,exact,17,
+2021,Southfield,New Marlborough,village,1,Village of New Marlborough
+2021,Eastham,Eastham,exact,10,
+2021,Gloucester,Gloucester,exact,58,
+2021,Carver,Carver,exact,23,
+2021,Marshfield,Marshfield,exact,50,
+2021,Plymouth,Plymouth,exact,112,
+2021,Yarmouth Port,Yarmouth,village,10,Village of Yarmouth
+2021,Swampscott,Swampscott,exact,27,
+2021,Sagamore Beach,Bourne,village,7,Village mostly in Bourne
+2021,Whitman,Whitman,exact,28,
+2021,Hadley,Hadley,exact,10,
+2021,Andover,Andover,exact,63,
+2021,Franklin,Franklin,exact,60,
+2021,Goshen,Goshen,exact,2,
+2021,Mansfield,Mansfield,exact,44,
+2021,North Billerica,Billerica,village,20,Village of Billerica
+2021,Watertown,Watertown,exact,60,
+2021,Ashland,Ashland,exact,31,
+2021,Somerville,Somerville,exact,141,
+2021,Dracut,Dracut,exact,54,
+2021,Hudson,Hudson,exact,35,
+2021,Seekonk,Seekonk,exact,25,
+2021,Mattapoisett,Mattapoisett,exact,11,
+2021,East Wareham,Wareham,village,39,Village of Wareham
+2021,Cambridge,Cambridge,exact,187,
+2021,Northborough,Northborough,exact,25,
+2021,Oak Bluffs,Oak Bluffs,exact,8,
+2021,Weymouth,Weymouth,exact,95,
+2021,East Otis,Otis,village,1,Village of Otis
+2021,Halifax,Halifax,exact,13,
+2021,Palmer,Palmer,exact,21,
+2021,Stoneham,Stoneham,exact,37,
+2021,Northampton,Northampton,exact,49,
+2021,Shrewsbury,Shrewsbury,exact,61,
+2021,North Brookfield,North Brookfield,exact,8,
+2021,Lakeville,Lakeville,exact,18,
+2021,Russell,Russell,exact,3,
+2021,Littleton,Littleton,exact,15,
+2021,Westport,Westport,exact,26,
+2021,Blackstone,Blackstone,exact,15,
+2021,Erving,Erving,exact,3,
+2021,Millbury,Millbury,exact,22,
+2021,Millis,Millis,exact,13,
+2021,Raynham,Raynham,exact,22,
+2021,Chatham,Chatham,exact,10,
+2021,Marion,Marion,exact,8,
+2021,Dedham,Dedham,exact,40,
+2021,Fiskdale,Sturbridge,village,5,Village of Sturbridge
+2021,Ludlow,Ludlow,exact,34,
+2021,South Hadley,South Hadley,exact,28,
+2021,Dudley,Dudley,exact,18,
+2021,Forestdale,Sandwich,village,7,Village of Sandwich
+2021,Medford,Medford,exact,89,
+2021,South Grafton,Grafton,village,7,Village of Grafton
+2021,Uxbridge,Uxbridge,exact,21,
+2021,Millers Falls,Montague,village,2,Village spans Montague and Erving; assigned to Montague (larger share)
+2021,Cheshire,Cheshire,exact,5,
+2021,Sheffield,Sheffield,exact,5,
+2021,West Stockbridge,West Stockbridge,exact,2,
+2021,Norton,Norton,exact,29,
+2021,Tyngsborough,Tyngsborough,exact,17,
+2021,West Hatfield,Hatfield,village,5,Village of Hatfield
+2021,Hinsdale,Hinsdale,exact,3,
+2021,Pepperell,Pepperell,exact,17,
+2021,Wrentham,Wrentham,exact,16,
+2021,Wellfleet,Wellfleet,exact,4,
+2021,Chelmsford,Chelmsford,exact,49,
+2021,Fairhaven,Fairhaven,exact,23,
+2021,Heath,Heath,exact,1,
+2021,West Townsend,Townsend,village,3,Village of Townsend
+2021,Boxborough,Boxborough,exact,7,
+2021,Hingham,Hingham,exact,31,
+2021,North Easton,Easton,village,18,Village of Easton
+2021,West Wareham,Wareham,village,3,Village of Wareham
+2021,Wilmington,Wilmington,exact,31,
+2021,Warren,Warren,exact,7,
+2021,Sudbury,Sudbury,exact,24,
+2021,Townsend,Townsend,exact,12,
+2021,Centerville,Barnstable,village,18,Village of Barnstable
+2021,Whately,Whately,exact,2,
+2021,Granby,Granby,exact,8,
+2021,Maynard,Maynard,exact,13,
+2021,Monson,Monson,exact,11,
+2021,Wakefield,Wakefield,exact,32,
+2021,Warwick,Warwick,exact,1,
+2021,West Roxbury,Boston,neighborhood,39,Boston neighborhood
+2021,Granville,Granville,exact,2,
+2021,East Weymouth,Weymouth,village,68,Section of Weymouth
+2021,Lancaster,Lancaster,exact,10,
+2021,Medfield,Medfield,exact,15,
+2021,Shirley,Shirley,exact,9,
+2021,Acton,Acton,exact,27,
+2021,Westwood,Westwood,exact,18,
+2021,East Freetown,Freetown,village,6,Village of Freetown
+2021,Woods Hole,Falmouth,village,1,Village of Falmouth
+2021,Belmont,Belmont,exact,30,
+2021,Williamsburg,Williamsburg,exact,3,
+2021,Colrain,Colrain,exact,2,
+2021,Hatfield,Hatfield,exact,4,
+2021,Rowley,Rowley,exact,7,
+2021,Burlington,Burlington,exact,29,
+2021,Cherry Valley,Leicester,village,13,Village of Leicester
+2021,Peru,Peru,exact,1,
+2021,Phillipston,Phillipston,exact,2,
+2021,Manchester,Manchester-by-the-Sea,alias,6,Legal name is Manchester-by-the-Sea
+2021,Ashfield,Ashfield,exact,2,
+2021,Hanover,Hanover,exact,16,
+2021,West Bridgewater,West Bridgewater,exact,8,
+2021,Jefferson,Holden,village,4,Village of Holden
+2021,Amherst,Amherst,exact,43,
+2021,Sharon,Sharon,exact,20,
+2021,Walpole,Walpole,exact,27,
+2021,Auburn,Auburn,exact,18,
+2021,Barre,Barre,exact,6,
+2021,Windsor,Windsor,exact,1,
+2021,Kingston,Kingston,exact,14,
+2021,Somerset,Somerset,exact,20,
+2021,Groveland,Groveland,exact,7,
+2021,Northbridge,Northbridge,exact,17,
+2021,Sagamore,Bourne,village,4,Village of Bourne
+2021,Ipswich,Ipswich,exact,14,
+2021,North Dartmouth,Dartmouth,village,25,Village of Dartmouth
+2021,West Barnstable,Barnstable,village,3,Village of Barnstable
+2021,Newburyport,Newburyport,exact,18,
+2021,Mendon,Mendon,exact,6,
+2021,Billerica,Billerica,exact,41,
+2021,Charlestown,Boston,neighborhood,17,Boston neighborhood
+2021,East Bridgewater,East Bridgewater,exact,14,
+2021,New Salem,New Salem,exact,1,
+2021,Orleans,Orleans,exact,6,
+2021,Lee,Lee,exact,6,
+2021,Lenox,Lenox,exact,5,
+2021,Arlington,Arlington,exact,42,
+2021,Dighton,Dighton,exact,7,
+2021,Leeds,Northampton,village,1,Village of Northampton
+2021,Wilbraham,Wilbraham,exact,14,
+2021,Georgetown,Georgetown,exact,8,
+2021,South Deerfield,Deerfield,village,2,Village of Deerfield
+2021,Westminster,Westminster,exact,7,
+2021,Marblehead,Marblehead,exact,19,
+2021,Medway,Medway,exact,12,
+2021,Needham,Needham,exact,27,
+2021,Cohasset,Cohasset,exact,7,
+2021,Brewster,Brewster,exact,9,
+2021,East Brookfield,East Brookfield,exact,2,
+2021,Falmouth,Falmouth,exact,29,
+2021,Westford,Westford,exact,20,
+2021,Natick,Natick,exact,30,
+2021,Newbury,Newbury,exact,6,
+2021,Brookfield,Brookfield,exact,3,
+2021,North Oxford,Oxford,village,2,Village of Oxford
+2021,Reading,Reading,exact,22,
+2021,Agawam,Agawam,exact,25,
+2021,Hopkinton,Hopkinton,exact,13,
+2021,North Chelmsford,Chelmsford,village,8,Village of Chelmsford
+2021,Princeton,Princeton,exact,3,
+2021,Melrose,Melrose,exact,23,
+2021,Charlton,Charlton,exact,11,
+2021,Douglas,Douglas,exact,7,
+2021,East Longmeadow,East Longmeadow,exact,13,
+2021,Leicester,Leicester,exact,9,
+2021,Swansea,Swansea,exact,13,
+2021,West Brookfield,West Brookfield,exact,3,
+2021,Upton,Upton,exact,6,
+2021,Merrimac,Merrimac,exact,5,
+2021,West Chatham,Chatham,village,1,Village of Chatham
+2021,East Dennis,Dennis,village,2,Village of Dennis
+2021,North Grafton,Grafton,village,6,Village of Grafton
+2021,Bourne,Bourne,exact,15,
+2021,Brookline,Brookline,exact,44,
+2021,Chester,Chester,exact,1,
+2021,E. Boston,Boston,neighborhood,30,Boston neighborhood (abbreviation)
+2021,Milton,Milton,exact,20,
+2021,Edgartown,Edgartown,exact,3,
+2021,Harwich,Harwich,exact,9,
+2021,Southwick,Southwick,exact,7,
+2021,Pembroke,Pembroke,exact,13,
+2021,Plympton,Plympton,exact,2,
+2021,Boston,Boston,exact,426,
+2021,Boylston,Boylston,exact,3,
+2021,Hubbardston,Hubbardston,exact,3,
+2021,Onset,Wareham,village,15,Village of Wareham
+2021,South Boston,Boston,neighborhood,23,Boston neighborhood
+2021,Hopedale,Hopedale,exact,4,
+2021,North Reading,North Reading,exact,10,
+2021,Richmond,Richmond,exact,1,
+2021,Gill,Gill,exact,1,
+2021,Holliston,Holliston,exact,9,
+2021,Ashburnham,Ashburnham,exact,4,
+2021,Ashby,Ashby,exact,2,
+2021,Northfield,Northfield,exact,2,
+2021,West Boylston,West Boylston,exact,5,
+2021,Sturbridge,Sturbridge,exact,6,
+2021,Dennis,Dennis,exact,9,
+2021,Lexington,Lexington,exact,20,
+2021,Berkley,Berkley,exact,4,
+2021,Concord,Concord,exact,11,
+2021,Paxton,Paxton,exact,3,
+2021,Westhampton,Westhampton,exact,1,
+2021,Bolton,Bolton,exact,3,
+2021,South Lancaster,Lancaster,village,1,Village of Lancaster
+2021,Cotuit,Barnstable,village,2,Village of Barnstable
+2021,Lynnfield,Lynnfield,exact,7,
+2021,Rehoboth,Rehoboth,exact,7,
+2021,Duxbury,Duxbury,exact,9,
+2021,Clarksburg,Clarksburg,exact,1,
+2021,Nahant,Nahant,exact,2,
+2021,Teaticket,Falmouth,village,1,Village of Falmouth
+2021,Longmeadow,Longmeadow,exact,9,
+2021,Norwell,Norwell,exact,6,
+2021,Roxbury Crossing,Boston,neighborhood,34,Boston neighborhood (postal name)
+2021,Becket,Becket,exact,1,
+2021,Shutesbury,Shutesbury,exact,1,
+2021,Middleton,Middleton,exact,5,
+2021,Sutton,Sutton,exact,5,
+2021,South Weymouth,Weymouth,village,29,Section of Weymouth
+2021,Wayland,Wayland,exact,7,
+2021,Buckland,Buckland,exact,1,
+2021,Conway,Conway,exact,1,
+2021,Oakham,Oakham,exact,1,
+2021,Southborough,Southborough,exact,5,
+2021,Williamstown,Williamstown,exact,4,
+2021,Boxford,Boxford,exact,4,
+2021,Rutland,Rutland,exact,4,
+2021,Newton Upper Falls,Newton,village,3,Village of Newton
+2021,North Truro,Truro,village,1,Village of Truro
+2021,Scituate,Scituate,exact,9,
+2021,Hanson,Hanson,exact,5,
+2021,Lincoln,Lincoln,exact,3,
+2021,West Newbury,West Newbury,exact,2,
+2021,Bernardston,Bernardston,exact,1,
+2021,Holden,Holden,exact,8,
+2021,Groton,Groton,exact,5,
+2021,Rockport,Rockport,exact,3,
+2021,Sandwich,Sandwich,exact,9,
+2021,Acushnet,Acushnet,exact,4,
+2021,Hampden,Hampden,exact,2,
+2021,South Dartmouth,Dartmouth,village,13,Village of Dartmouth
+2021,East Templeton,Templeton,village,3,Village of Templeton
+2021,South Hamilton,Hamilton,village,3,Village of Hamilton
+2021,Rochdale,Leicester,village,4,Village of Leicester
+2021,West Tisbury,West Tisbury,exact,1,
+2021,Monument Beach,Bourne,village,1,Village of Bourne
+2021,Weston,Weston,exact,4,
+2021,Needham Heights,Needham,village,10,Section of Needham
+2021,Southampton,Southampton,exact,2,
+2021,Auburndale,Newton,village,3,Village of Newton
+2021,Dartmouth,Dartmouth,exact,11,
+2021,Topsfield,Topsfield,exact,2,
+2021,Wellesley,Wellesley,exact,9,
+2021,Winchester,Winchester,exact,7,
+2021,Dunstable,Dunstable,exact,1,
+2021,Millville,Millville,exact,1,
+2021,Stow,Stow,exact,2,
+2021,Bradford,Haverhill,neighborhood,4,Section of Haverhill
+2021,Grafton,Grafton,exact,5,
+2021,Osterville,Barnstable,village,1,Village of Barnstable
+2021,Brimfield,Brimfield,exact,1,
+2021,Newton Centre,Newton,village,1,Village of Newton
+2021,Sherborn,Sherborn,exact,1,
+2021,Templeton,Templeton,exact,2,
+2021,Montague,Montague,exact,2,
+2021,Assonet,Freetown,village,2,Village of Freetown
+2021,Deerfield,Deerfield,exact,1,
+2021,East Walpole,Walpole,village,5,Village of Walpole
+2021,Rochester,Rochester,exact,1,
+2021,South Barre,Barre,village,1,Village of Barre
+2021,Norfolk,Norfolk,exact,2,
+2021,West Harwich,Harwich,village,2,Village of Harwich
+2021,Newton Highlands,Newton,village,13,Village of Newton
+2021,Newton,Newton,exact,12,
+2021,North Weymouth,Weymouth,village,8,Section of Weymouth
+2021,Easton,Easton,exact,3,
+2021,Waban,Newton,village,1,Village of Newton
+2021,Manchaug,Sutton,village,1,Village of Sutton
+2021,Fayville,Southborough,village,1,Village of Southborough
+2021,West Newton,Newton,village,1,Village of Newton
+2021,Wellesley Hills,Wellesley,village,1,Section of Wellesley
+2021,Barnstable,Barnstable,exact,1,
+2021,E. Weymouth,Weymouth,village,1,Section of Weymouth (abbreviation)
+2021,Manomet,Plymouth,village,1,Village of Plymouth
+2021,(not given),,missing,218,City field blank in court record
+2021,Berkshire,,ambiguous,1,County name or a Lanesborough village; not allocated (outcome reports)
+2021,span,,invalid,16,Clerical/markup artifact in the court-record city field
+2022,Florence,Northampton,village,62,Village of Northampton
+2022,Springfield,Springfield,exact,2056,
+2022,Fall River,Fall River,exact,1189,
+2022,Holyoke,Holyoke,exact,525,
+2022,North Adams,North Adams,exact,178,
+2022,Monroe Bridge,Monroe,village,1,Village of Monroe
+2022,New Bedford,New Bedford,exact,1105,
+2022,Worcester,Worcester,exact,2028,
+2022,Pittsfield,Pittsfield,exact,494,
+2022,Lynn,Lynn,exact,933,
+2022,Indian Orchard,Springfield,neighborhood,103,Springfield neighborhood
+2022,East Falmouth,Falmouth,village,59,Village of Falmouth
+2022,Three Rivers,Palmer,village,30,Village of Palmer
+2022,Lowell,Lowell,exact,1052,
+2022,Norwood,Norwood,exact,282,
+2022,Fitchburg,Fitchburg,exact,387,
+2022,Chicopee,Chicopee,exact,530,
+2022,Southbridge,Southbridge,exact,160,
+2022,Randolph,Randolph,exact,306,
+2022,Chestnut Hill,,ambiguous,20,Spans Newton/Brookline/Boston; not allocated to one town
+2022,Lawrence,Lawrence,exact,713,
+2022,Buzzards Bay,Bourne,village,32,Village of Bourne
+2022,Hyannis,Barnstable,village,131,Village of Barnstable
+2022,Turners Falls,Montague,village,38,Village of Montague
+2022,Woronoco,Russell,village,1,Village of Russell
+2022,Chelsea,Chelsea,exact,304,
+2022,Lenox Dale,Lenox,village,4,Village of Lenox
+2022,Haverhill,Haverhill,exact,519,
+2022,Brockton,Brockton,exact,786,
+2022,Revere,Revere,exact,432,
+2022,Webster,Webster,exact,139,
+2022,Dorchester,Boston,neighborhood,744,Boston neighborhood
+2022,Gardner,Gardner,exact,162,
+2022,Framingham,Framingham,exact,545,
+2022,Rockland,Rockland,exact,138,
+2022,Stoughton,Stoughton,exact,210,
+2022,Malden,Malden,exact,451,
+2022,Everett,Everett,exact,314,
+2022,Quincy,Quincy,exact,693,
+2022,Greenfield,Greenfield,exact,131,
+2022,Mattapan,Boston,neighborhood,273,Boston neighborhood
+2022,Athol,Athol,exact,85,
+2022,Marlborough,Marlborough,exact,282,
+2022,Sunderland,Sunderland,exact,27,
+2022,Gilbertville,Hardwick,village,8,Village of Hardwick
+2022,West Yarmouth,Yarmouth,village,36,Village of Yarmouth
+2022,Bridgewater,Bridgewater,exact,180,
+2022,Salem,Salem,exact,278,
+2022,West Springfield,West Springfield,exact,191,
+2022,Adams,Adams,exact,57,
+2022,Whitinsville,Northbridge,village,45,Village of Northbridge
+2022,Vineyard Haven,Tisbury,village,12,Village of Tisbury
+2022,Peabody,Peabody,exact,315,
+2022,Taunton,Taunton,exact,337,
+2022,Mount Washington,Mount Washington,exact,1,
+2022,West Wareham,Wareham,village,13,Village of Wareham
+2022,Hyde Park,Boston,neighborhood,199,Boston neighborhood
+2022,Ware,Ware,exact,57,
+2022,Orange,Orange,exact,45,
+2022,Dennis Port,Dennis,village,18,Village of Dennis
+2022,South Yarmouth,Yarmouth,village,65,Village of Yarmouth
+2022,Plainville,Plainville,exact,46,
+2022,West Hyannisport,Barnstable,village,1,Village of Barnstable
+2022,Middleborough,Middleborough,exact,128,
+2022,Westborough,Westborough,exact,101,
+2022,Fiskdale,Sturbridge,village,17,Village of Sturbridge
+2022,Woburn,Woburn,exact,208,
+2022,Saugus,Saugus,exact,142,
+2022,Waltham,Waltham,exact,315,
+2022,Warwick,Warwick,exact,4,
+2022,Amesbury,Amesbury,exact,83,
+2022,Winthrop,Winthrop,exact,88,
+2022,Braintree,Braintree,exact,177,
+2022,Foxborough,Foxborough,exact,83,
+2022,Berlin,Berlin,exact,14,
+2022,Jamaica Plain,Boston,neighborhood,182,Boston neighborhood
+2022,Roslindale,Boston,neighborhood,140,Boston neighborhood
+2022,Leominster,Leominster,exact,196,
+2022,Bondsville,Palmer,village,9,Village spans Palmer and Belchertown; assigned to Palmer
+2022,Roxbury,Boston,neighborhood,286,Boston neighborhood
+2022,Attleborough,Attleboro,alias,208,Spelling variant of the city name
+2022,Charlemont,Charlemont,exact,6,
+2022,West Dennis,Dennis,village,10,Village of Dennis
+2022,Feeding Hills,Agawam,village,53,Village of Agawam
+2022,East Boston,Boston,neighborhood,182,Boston neighborhood
+2022,North Truro,Truro,village,9,Village of Truro
+2022,Hinsdale,Hinsdale,exact,9,
+2022,West Warren,Warren,village,5,Village of Warren
+2022,Beverly,Beverly,exact,174,
+2022,South Dennis,Dennis,village,16,Village of Dennis
+2022,West Brookfield,West Brookfield,exact,16,
+2022,Gloucester,Gloucester,exact,122,
+2022,Bellingham,Bellingham,exact,69,
+2022,Cambridge,Cambridge,exact,444,
+2022,Clinton,Clinton,exact,57,
+2022,Ayer,Ayer,exact,31,
+2022,Pocasset,Bourne,village,12,Village of Bourne
+2022,Nahant,Nahant,exact,14,
+2022,Southfield,New Marlborough,village,2,Village of New Marlborough
+2022,Ashfield,Ashfield,exact,7,
+2022,Cheshire,Cheshire,exact,13,
+2022,South Easton,Easton,village,41,Village of Easton
+2022,Wrentham,Wrentham,exact,44,
+2022,Whitman,Whitman,exact,58,
+2022,Salisbury,Salisbury,exact,33,
+2022,Royalston,Royalston,exact,5,
+2022,South Chatham,Chatham,village,4,Village of Chatham
+2022,North Andover,North Andover,exact,110,
+2022,Methuen,Methuen,exact,182,
+2022,Spencer,Spencer,exact,45,
+2022,Charlestown,Boston,neighborhood,64,Boston neighborhood
+2022,Nantucket,Nantucket,exact,39,
+2022,Tewksbury,Tewksbury,exact,110,
+2022,East Taunton,Taunton,village,24,Section of Taunton
+2022,Warren,Warren,exact,19,
+2022,Hull,Hull,exact,38,
+2022,Winchendon,Winchendon,exact,38,
+2022,Milford,Milford,exact,103,
+2022,Cummaquid,Barnstable,village,2,Village of Barnstable
+2022,Allston,Boston,neighborhood,106,Boston neighborhood
+2022,Belchertown,Belchertown,exact,52,
+2022,Dorchester Center,Boston,neighborhood,322,Boston neighborhood (postal name)
+2022,Watertown,Watertown,exact,112,
+2022,Danvers,Danvers,exact,92,
+2022,Chilmark,Chilmark,exact,3,
+2022,Edgartown,Edgartown,exact,14,
+2022,Easthampton,Easthampton,exact,55,
+2022,Andover,Andover,exact,113,
+2022,East Wareham,Wareham,village,73,Village of Wareham
+2022,Brighton,Boston,neighborhood,146,Boston neighborhood
+2022,Oak Bluffs,Oak Bluffs,exact,15,
+2022,Westfield,Westfield,exact,135,
+2022,Great Barrington,Great Barrington,exact,23,
+2022,Hadley,Hadley,exact,17,
+2022,Medford,Medford,exact,182,
+2022,Oxford,Oxford,exact,44,
+2022,Marshfield,Marshfield,exact,80,
+2022,Baldwinville,Templeton,village,6,Village of Templeton
+2022,Holbrook,Holbrook,exact,34,
+2022,Lakeville,Lakeville,exact,33,
+2022,Somerville,Somerville,exact,233,
+2022,Swampscott,Swampscott,exact,42,
+2022,North Falmouth,Falmouth,village,8,Village of Falmouth
+2022,South Hadley,South Hadley,exact,52,
+2022,North Attleborough,North Attleborough,exact,84,
+2022,Wakefield,Wakefield,exact,73,
+2022,Thorndike,Palmer,village,2,Village of Palmer
+2022,Dracut,Dracut,exact,85,
+2022,Lunenburg,Lunenburg,exact,29,
+2022,Cohasset,Cohasset,exact,21,
+2022,Mashpee,Mashpee,exact,39,
+2022,Millis,Millis,exact,22,
+2022,North Brookfield,North Brookfield,exact,13,
+2022,Weymouth,Weymouth,exact,149,
+2022,Brewster,Brewster,exact,27,
+2022,Mansfield,Mansfield,exact,63,
+2022,Abington,Abington,exact,43,
+2022,Chelmsford,Chelmsford,exact,90,
+2022,North Chelmsford,Chelmsford,village,24,Village of Chelmsford
+2022,Palmer,Palmer,exact,32,
+2022,Buckland,Buckland,exact,5,
+2022,Franklin,Franklin,exact,82,
+2022,Ipswich,Ipswich,exact,34,
+2022,Newton Center,Newton,village,10,Village of Newton
+2022,Canton,Canton,exact,55,
+2022,Granville,Granville,exact,4,
+2022,Burlington,Burlington,exact,62,
+2022,Avon,Avon,exact,11,
+2022,Newtonville,Newton,village,13,Village of Newton
+2022,Sharon,Sharon,exact,44,
+2022,Truro,Truro,exact,5,
+2022,Maynard,Maynard,exact,25,
+2022,Chesterfield,Chesterfield,exact,3,
+2022,Dudley,Dudley,exact,28,
+2022,South Deerfield,Deerfield,village,5,Village of Deerfield
+2022,Dedham,Dedham,exact,60,
+2022,Colrain,Colrain,exact,4,
+2022,Dalton,Dalton,exact,16,
+2022,Norton,Norton,exact,45,
+2022,Lee,Lee,exact,14,
+2022,Carver,Carver,exact,27,
+2022,East Dennis,Dennis,village,6,Village of Dennis
+2022,Northborough,Northborough,exact,33,
+2022,West Bridgewater,West Bridgewater,exact,16,
+2022,Uxbridge,Uxbridge,exact,31,
+2022,Auburn,Auburn,exact,37,
+2022,East Weymouth,Weymouth,village,122,Section of Weymouth
+2022,Shelburne Falls,Shelburne,village,4,Village spans Shelburne and Buckland; assigned to Shelburne
+2022,Becket,Becket,exact,4,
+2022,North Billerica,Billerica,village,24,Village of Billerica
+2022,Agawam,Agawam,exact,63,
+2022,Hopedale,Hopedale,exact,13,
+2022,Millbury,Millbury,exact,29,
+2022,Sandisfield,Sandisfield,exact,2,
+2022,Wales,Wales,exact,4,
+2022,Billerica,Billerica,exact,87,
+2022,Sheffield,Sheffield,exact,7,
+2022,Ludlow,Ludlow,exact,45,
+2022,Acton,Acton,exact,46,
+2022,Natick,Natick,exact,69,
+2022,Plymouth,Plymouth,exact,118,
+2022,Tolland,Tolland,exact,1,
+2022,Stockbridge,Stockbridge,exact,4,
+2022,Provincetown,Provincetown,exact,6,
+2022,Tyngsborough,Tyngsborough,exact,23,
+2022,Bedford,Bedford,exact,27,
+2022,East Sandwich,Sandwich,village,7,Village of Sandwich
+2022,Eastham,Eastham,exact,10,
+2022,North Reading,North Reading,exact,30,
+2022,Blackstone,Blackstone,exact,18,
+2022,Hudson,Hudson,exact,38,
+2022,Shrewsbury,Shrewsbury,exact,71,
+2022,West Roxbury,Boston,neighborhood,60,Boston neighborhood
+2022,Leeds,Northampton,village,2,Village of Northampton
+2022,Melrose,Melrose,exact,53,
+2022,Rutland,Rutland,exact,15,
+2022,West Townsend,Townsend,village,4,Village of Townsend
+2022,South Lancaster,Lancaster,village,3,Village of Lancaster
+2022,Bolton,Bolton,exact,9,
+2022,Wareham,Wareham,exact,39,
+2022,Yarmouth Port,Yarmouth,village,9,Village of Yarmouth
+2022,Stoneham,Stoneham,exact,38,
+2022,Brookfield,Brookfield,exact,6,
+2022,Hanson,Hanson,exact,18,
+2022,East Otis,Otis,village,1,Village of Otis
+2022,Harwich Port,Harwich,village,3,Village of Harwich
+2022,Hingham,Hingham,exact,38,
+2022,Fairhaven,Fairhaven,exact,27,
+2022,Groveland,Groveland,exact,11,
+2022,Wilmington,Wilmington,exact,38,
+2022,Russell,Russell,exact,3,
+2022,Pembroke,Pembroke,exact,30,
+2022,Seekonk,Seekonk,exact,23,
+2022,Erving,Erving,exact,3,
+2022,Newburyport,Newburyport,exact,29,
+2022,Marion,Marion,exact,8,
+2022,Sagamore,Bourne,village,6,Village of Bourne
+2022,Northampton,Northampton,exact,46,
+2022,South Boston,Boston,neighborhood,54,Boston neighborhood
+2022,Forestdale,Sandwich,village,7,Village of Sandwich
+2022,Kingston,Kingston,exact,20,
+2022,Amherst,Amherst,exact,59,
+2022,Ashland,Ashland,exact,26,
+2022,Pepperell,Pepperell,exact,18,
+2022,Charlton,Charlton,exact,20,
+2022,Mendon,Mendon,exact,9,
+2022,Marblehead,Marblehead,exact,30,
+2022,Monson,Monson,exact,13,
+2022,E. Boston,Boston,neighborhood,61,Boston neighborhood (abbreviation)
+2022,Mattapoisett,Mattapoisett,exact,9,
+2022,Chatham,Chatham,exact,9,
+2022,South Egremont,Egremont,village,2,Village of Egremont
+2022,Wellfleet,Wellfleet,exact,4,
+2022,North Dartmouth,Dartmouth,village,34,Village of Dartmouth
+2022,West Boylston,West Boylston,exact,11,
+2022,North Chatham,Chatham,village,1,Village of Chatham
+2022,Plympton,Plympton,exact,4,
+2022,Williamstown,Williamstown,exact,11,
+2022,Bernardston,Bernardston,exact,3,
+2022,Leyden,Leyden,exact,1,
+2022,Milton,Milton,exact,38,
+2022,Sturbridge,Sturbridge,exact,13,
+2022,Walpole,Walpole,exact,33,
+2022,Hanover,Hanover,exact,19,
+2022,Leicester,Leicester,exact,15,
+2022,Westwood,Westwood,exact,20,
+2022,Richmond,Richmond,exact,2,
+2022,Westport,Westport,exact,21,
+2022,Raynham,Raynham,exact,18,
+2022,South Grafton,Grafton,village,6,Village of Grafton
+2022,Townsend,Townsend,exact,12,
+2022,Northbridge,Northbridge,exact,21,
+2022,Florida,Florida,exact,1,
+2022,Housatonic,Great Barrington,village,1,Village of Great Barrington
+2022,Northfield,Northfield,exact,4,
+2022,Westford,Westford,exact,28,
+2022,Southwick,Southwick,exact,12,
+2022,South Weymouth,Weymouth,village,66,Section of Weymouth
+2022,Southampton,Southampton,exact,7,
+2022,Williamsburg,Williamsburg,exact,3,
+2022,Arlington,Arlington,exact,51,
+2022,Lenox,Lenox,exact,6,
+2022,Clarksburg,Clarksburg,exact,2,
+2022,Wendell,Wendell,exact,1,
+2022,North Grafton,Grafton,village,9,Village of Grafton
+2022,East Bridgewater,East Bridgewater,exact,16,
+2022,Rockport,Rockport,exact,8,
+2022,Cummington,Cummington,exact,1,
+2022,Jefferson,Holden,village,4,Village of Holden
+2022,Belmont,Belmont,exact,28,
+2022,Littleton,Littleton,exact,10,
+2022,Barre,Barre,exact,6,
+2022,Centerville,Barnstable,village,15,Village of Barnstable
+2022,Lexington,Lexington,exact,35,
+2022,South Barre,Barre,village,6,Village of Barre
+2022,Windsor,Windsor,exact,1,
+2022,Merrimac,Merrimac,exact,7,
+2022,Auburndale,Newton,village,10,Village of Newton
+2022,Boston,Boston,exact,674,
+2022,West Tisbury,West Tisbury,exact,3,
+2022,Halifax,Halifax,exact,8,
+2022,Upton,Upton,exact,8,
+2022,Oakham,Oakham,exact,2,
+2022,Rowley,Rowley,exact,6,
+2022,Ashburnham,Ashburnham,exact,6,
+2022,Shirley,Shirley,exact,7,
+2022,Rochester,Rochester,exact,5,
+2022,Lynnfield,Lynnfield,exact,11,
+2022,Berkley,Berkley,exact,6,
+2022,Boylston,Boylston,exact,4,
+2022,Cherry Valley,Leicester,village,10,Village of Leicester
+2022,Cotuit,Barnstable,village,3,Village of Barnstable
+2022,Medfield,Medfield,exact,11,
+2022,Onset,Wareham,village,20,Village of Wareham
+2022,Bradford,Haverhill,neighborhood,12,Section of Haverhill
+2022,East Longmeadow,East Longmeadow,exact,14,
+2022,Hatfield,Hatfield,exact,3,
+2022,Middleton,Middleton,exact,8,
+2022,Haydenville,Williamsburg,village,1,Village of Williamsburg
+2022,North Oxford,Oxford,village,2,Village of Oxford
+2022,Reading,Reading,exact,22,
+2022,Lancaster,Lancaster,exact,7,
+2022,Brookline,Brookline,exact,50,
+2022,Essex,Essex,exact,3,
+2022,Osterville,Barnstable,village,3,Village of Barnstable
+2022,North Easton,Easton,village,11,Village of Easton
+2022,Sudbury,Sudbury,exact,15,
+2022,Wilbraham,Wilbraham,exact,12,
+2022,Douglas,Douglas,exact,7,
+2022,Marstons Mills,Barnstable,village,4,Village of Barnstable
+2022,Sagamore Beach,Bourne,village,3,Village mostly in Bourne
+2022,Westminster,Westminster,exact,6,
+2022,East Freetown,Freetown,village,4,Village of Freetown
+2022,Lincoln,Lincoln,exact,5,
+2022,West Chatham,Chatham,village,1,Village of Chatham
+2022,Acushnet,Acushnet,exact,8,
+2022,Millers Falls,Montague,village,1,Village spans Montague and Erving; assigned to Montague (larger share)
+2022,Rehoboth,Rehoboth,exact,9,
+2022,Pelham,Pelham,exact,1,
+2022,Swansea,Swansea,exact,12,
+2022,Chester,Chester,exact,1,
+2022,Georgetown,Georgetown,exact,6,
+2022,Harwich,Harwich,exact,9,
+2022,Needham,Needham,exact,21,
+2022,Byfield,Newbury,village,2,Village of Newbury
+2022,Scituate,Scituate,exact,13,
+2022,Somerset,Somerset,exact,13,
+2022,North Dighton,Dighton,village,3,Village of Dighton
+2022,Holden,Holden,exact,12,
+2022,Concord,Concord,exact,12,
+2022,Hopkinton,Hopkinton,exact,10,
+2022,South Dartmouth,Dartmouth,village,23,Village of Dartmouth
+2022,Falmouth,Falmouth,exact,21,
+2022,Hardwick,Hardwick,exact,2,
+2022,Whately,Whately,exact,1,
+2022,Topsfield,Topsfield,exact,4,
+2022,Lanesborough,Lanesborough,exact,2,
+2022,Longmeadow,Longmeadow,exact,10,
+2022,Roxbury Crossing,Boston,neighborhood,38,Boston neighborhood (postal name)
+2022,Paxton,Paxton,exact,3,
+2022,Westhampton,Westhampton,exact,1,
+2022,Grafton,Grafton,exact,11,
+2022,Holliston,Holliston,exact,8,
+2022,Phillipston,Phillipston,exact,1,
+2022,West Hatfield,Hatfield,village,2,Village of Hatfield
+2022,Hampden,Hampden,exact,3,
+2022,Princeton,Princeton,exact,2,
+2022,Teaticket,Falmouth,village,1,Village of Falmouth
+2022,Norwell,Norwell,exact,6,
+2022,Brimfield,Brimfield,exact,2,
+2022,Leverett,Leverett,exact,1,
+2022,Sandwich,Sandwich,exact,11,
+2022,Conway,Conway,exact,1,
+2022,Attleboro Falls,North Attleborough,village,1,Village of North Attleborough
+2022,Orleans,Orleans,exact,3,
+2022,Devens,,ambiguous,1,Spans Ayer/Harvard/Shirley; not allocated
+2022,Granby,Granby,exact,3,
+2022,Medway,Medway,exact,6,
+2022,Huntington,Huntington,exact,1,
+2022,Groton,Groton,exact,5,
+2022,Sutton,Sutton,exact,4,
+2022,Dighton,Dighton,exact,3,
+2022,Boxborough,Boxborough,exact,2,
+2022,Holland,Holland,exact,1,
+2022,Southborough,Southborough,exact,4,
+2022,Manchester,Manchester-by-the-Sea,alias,2,Legal name is Manchester-by-the-Sea
+2022,Sterling,Sterling,exact,3,
+2022,West Newton,Newton,village,5,Village of Newton
+2022,Rochdale,Leicester,village,4,Village of Leicester
+2022,Bourne,Bourne,exact,7,
+2022,West Barnstable,Barnstable,village,1,Village of Barnstable
+2022,Needham Heights,Needham,village,10,Section of Needham
+2022,Ashby,Ashby,exact,1,
+2022,Newton Upper Falls,Newton,village,2,Village of Newton
+2022,Winchester,Winchester,exact,7,
+2022,East Walpole,Walpole,village,8,Village of Walpole
+2022,Newbury,Newbury,exact,2,
+2022,Stow,Stow,exact,2,
+2022,North Hatfield,Hatfield,village,1,Village of Hatfield
+2022,North Weymouth,Weymouth,village,16,Section of Weymouth
+2022,Duxbury,Duxbury,exact,4,
+2022,Hamilton,Hamilton,exact,2,
+2022,Tisbury,Tisbury,exact,1,
+2022,Newton Highlands,Newton,village,21,Village of Newton
+2022,Sherborn,Sherborn,exact,1,
+2022,Wayland,Wayland,exact,3,
+2022,Wellesley Hills,Wellesley,village,7,Section of Wellesley
+2022,Assonet,Freetown,village,2,Village of Freetown
+2022,Dennis,Dennis,exact,3,
+2022,Wellesley,Wellesley,exact,6,
+2022,North Scituate,Scituate,village,1,Village of Scituate
+2022,Dover,Dover,exact,1,
+2022,Weston,Weston,exact,2,
+2022,Newton,Newton,exact,14,
+2022,Harvard,Harvard,exact,1,
+2022,East Templeton,Templeton,village,1,Village of Templeton
+2022,South Attleboro,Attleboro,village,1,Village of Attleboro
+2022,South Hamilton,Hamilton,village,1,Village of Hamilton
+2022,Templeton,Templeton,exact,1,
+2022,Dartmouth,Dartmouth,exact,4,
+2022,Montague,Montague,exact,1,
+2022,Fayville,Southborough,village,1,Village of Southborough
+2022,Easton,Easton,exact,2,
+2022,Norfolk,Norfolk,exact,1,
+2022,West Harwich,Harwich,village,1,Village of Harwich
+2022,North Uxbridge,Uxbridge,village,1,Village of Uxbridge
+2022,Barnstable,Barnstable,exact,3,
+2022,Newton Lower Falls,Newton,village,5,Village of Newton
+2022,Spring Valley,,ambiguous,1,Not a uniquely identifiable Massachusetts place; not allocated
+2022,(not given),,missing,216,City field blank in court record
+2022,South Harwich,Harwich,village,1,Village of Harwich (outcome reports)
+2022,span,,invalid,29,Clerical/markup artifact in the court-record city field
+2023,Florence,Northampton,village,69,Village of Northampton
+2023,Holyoke,Holyoke,exact,730,
+2023,Turners Falls,Montague,village,70,Village of Montague
+2023,Springfield,Springfield,exact,2547,
+2023,Chestnut Hill,,ambiguous,35,Spans Newton/Brookline/Boston; not allocated to one town
+2023,Fall River,Fall River,exact,1324,
+2023,New Bedford,New Bedford,exact,1275,
+2023,Dorchester,Boston,neighborhood,1209,Boston neighborhood
+2023,Lawrence,Lawrence,exact,965,
+2023,Lowell,Lowell,exact,1308,
+2023,Southbridge,Southbridge,exact,201,
+2023,Worcester,Worcester,exact,2168,
+2023,Indian Orchard,Springfield,neighborhood,116,Springfield neighborhood
+2023,Lynn,Lynn,exact,1031,
+2023,Chelsea,Chelsea,exact,400,
+2023,Chicopee,Chicopee,exact,628,
+2023,Pittsfield,Pittsfield,exact,497,
+2023,Randolph,Randolph,exact,351,
+2023,Marlborough,Marlborough,exact,418,
+2023,Fitchburg,Fitchburg,exact,437,
+2023,Framingham,Framingham,exact,712,
+2023,Mattapan,Boston,neighborhood,371,Boston neighborhood
+2023,Roxbury,Boston,neighborhood,590,Boston neighborhood
+2023,Stoughton,Stoughton,exact,266,
+2023,Haverhill,Haverhill,exact,599,
+2023,Salem,Salem,exact,405,
+2023,Brockton,Brockton,exact,918,
+2023,Norwood,Norwood,exact,280,
+2023,Revere,Revere,exact,495,
+2023,North Adams,North Adams,exact,128,
+2023,Hyannis,Barnstable,village,131,Village of Barnstable
+2023,Gardner,Gardner,exact,187,
+2023,Adams,Adams,exact,78,
+2023,Orange,Orange,exact,70,
+2023,New Ashford,New Ashford,exact,2,
+2023,Malden,Malden,exact,518,
+2023,Greenfield,Greenfield,exact,140,
+2023,Three Rivers,Palmer,village,23,Village of Palmer
+2023,Athol,Athol,exact,89,
+2023,Berlin,Berlin,exact,22,
+2023,West Springfield,West Springfield,exact,212,
+2023,East Falmouth,Falmouth,village,43,Village of Falmouth
+2023,Everett,Everett,exact,301,
+2023,Quincy,Quincy,exact,662,
+2023,Canton,Canton,exact,154,
+2023,Danvers,Danvers,exact,186,
+2023,Hyde Park,Boston,neighborhood,235,Boston neighborhood
+2023,Westborough,Westborough,exact,128,
+2023,Webster,Webster,exact,117,
+2023,Nahant,Nahant,exact,23,
+2023,Buzzards Bay,Bourne,village,23,Village of Bourne
+2023,Ware,Ware,exact,66,
+2023,Bridgewater,Bridgewater,exact,176,
+2023,Leominster,Leominster,exact,267,
+2023,Woburn,Woburn,exact,240,
+2023,Taunton,Taunton,exact,351,
+2023,Peabody,Peabody,exact,321,
+2023,Sunderland,Sunderland,exact,23,
+2023,Braintree,Braintree,exact,221,
+2023,Gilbertville,Hardwick,village,7,Village of Hardwick
+2023,Rockland,Rockland,exact,105,
+2023,South Dennis,Dennis,village,22,Village of Dennis
+2023,Dorchester Center,Boston,neighborhood,549,Boston neighborhood (postal name)
+2023,Cheshire,Cheshire,exact,19,
+2023,East Boston,Boston,neighborhood,231,Boston neighborhood
+2023,South Easton,Easton,village,57,Village of Easton
+2023,Charlemont,Charlemont,exact,7,
+2023,Whitinsville,Northbridge,village,38,Village of Northbridge
+2023,Roslindale,Boston,neighborhood,158,Boston neighborhood
+2023,Cambridge,Cambridge,exact,568,
+2023,South Deerfield,Deerfield,village,11,Village of Deerfield
+2023,West Barnstable,Barnstable,village,15,Village of Barnstable
+2023,West Yarmouth,Yarmouth,village,28,Village of Yarmouth
+2023,West Warren,Warren,village,6,Village of Warren
+2023,Saugus,Saugus,exact,139,
+2023,Beverly,Beverly,exact,203,
+2023,Foxborough,Foxborough,exact,86,
+2023,Dennis Port,Dennis,village,16,Village of Dennis
+2023,Abington,Abington,exact,80,
+2023,North Billerica,Billerica,village,53,Village of Billerica
+2023,Plainville,Plainville,exact,41,
+2023,Milford,Milford,exact,138,
+2023,Feeding Hills,Agawam,village,57,Village of Agawam
+2023,Charlestown,Boston,neighborhood,80,Boston neighborhood
+2023,Methuen,Methuen,exact,225,
+2023,Palmer,Palmer,exact,57,
+2023,Attleborough,Attleboro,alias,202,Spelling variant of the city name
+2023,Plainfield,Plainfield,exact,3,
+2023,Ayer,Ayer,exact,34,
+2023,Fiskdale,Sturbridge,village,14,Village of Sturbridge
+2023,Allston,Boston,neighborhood,131,Boston neighborhood
+2023,Jamaica Plain,Boston,neighborhood,168,Boston neighborhood
+2023,Tewksbury,Tewksbury,exact,130,
+2023,Waltham,Waltham,exact,272,
+2023,North Andover,North Andover,exact,126,
+2023,Hull,Hull,exact,45,
+2023,Dedham,Dedham,exact,106,
+2023,Middleborough,Middleborough,exact,99,
+2023,Westfield,Westfield,exact,173,
+2023,Raynham,Raynham,exact,56,
+2023,East Sandwich,Sandwich,village,14,Village of Sandwich
+2023,Oxford,Oxford,exact,55,
+2023,Weymouth,Weymouth,exact,216,
+2023,Hadley,Hadley,exact,21,
+2023,Maynard,Maynard,exact,40,
+2023,Great Barrington,Great Barrington,exact,28,
+2023,Spencer,Spencer,exact,46,
+2023,Erving,Erving,exact,7,
+2023,South Yarmouth,Yarmouth,village,45,Village of Yarmouth
+2023,Somerville,Somerville,exact,293,
+2023,Brighton,Boston,neighborhood,168,Boston neighborhood
+2023,Gloucester,Gloucester,exact,110,
+2023,Medford,Medford,exact,213,
+2023,Northampton,Northampton,exact,107,
+2023,Kingston,Kingston,exact,47,
+2023,Vineyard Haven,Tisbury,village,7,Village of Tisbury
+2023,Baldwinville,Templeton,village,7,Village of Templeton
+2023,West Wareham,Wareham,village,8,Village of Wareham
+2023,Mansfield,Mansfield,exact,85,
+2023,Watertown,Watertown,exact,117,
+2023,North Attleborough,North Attleborough,exact,105,
+2023,North Brookfield,North Brookfield,exact,17,
+2023,Northborough,Northborough,exact,51,
+2023,Shirley,Shirley,exact,26,
+2023,Andover,Andover,exact,119,
+2023,Whitman,Whitman,exact,51,
+2023,Chilmark,Chilmark,exact,3,
+2023,Wrentham,Wrentham,exact,38,
+2023,Bedford,Bedford,exact,46,
+2023,Clinton,Clinton,exact,47,
+2023,Newtonville,Newton,village,18,Village of Newton
+2023,Melrose,Melrose,exact,93,
+2023,Franklin,Franklin,exact,105,
+2023,Warren,Warren,exact,17,
+2023,Winchendon,Winchendon,exact,34,
+2023,Tyngsborough,Tyngsborough,exact,37,
+2023,Ludlow,Ludlow,exact,69,
+2023,East Wareham,Wareham,village,71,Village of Wareham
+2023,Easthampton,Easthampton,exact,52,
+2023,South Boston,Boston,neighborhood,108,Boston neighborhood
+2023,Amesbury,Amesbury,exact,51,
+2023,Osterville,Barnstable,village,11,Village of Barnstable
+2023,Chelmsford,Chelmsford,exact,105,
+2023,Newton Center,Newton,village,12,Village of Newton
+2023,South Hadley,South Hadley,exact,54,
+2023,Burlington,Burlington,exact,75,
+2023,Rockport,Rockport,exact,21,
+2023,Norton,Norton,exact,57,
+2023,Acton,Acton,exact,64,
+2023,Thorndike,Palmer,village,2,Village of Palmer
+2023,Ashfield,Ashfield,exact,5,
+2023,Harwich Port,Harwich,village,5,Village of Harwich
+2023,Westwood,Westwood,exact,42,
+2023,Shelburne Falls,Shelburne,village,5,Village spans Shelburne and Buckland; assigned to Shelburne
+2023,Dudley,Dudley,exact,32,
+2023,Cohasset,Cohasset,exact,21,
+2023,Dracut,Dracut,exact,82,
+2023,Seekonk,Seekonk,exact,38,
+2023,Lakeville,Lakeville,exact,29,
+2023,Ashland,Ashland,exact,45,
+2023,Provincetown,Provincetown,exact,8,
+2023,Edgartown,Edgartown,exact,11,
+2023,Williamstown,Williamstown,exact,21,
+2023,Holbrook,Holbrook,exact,29,
+2023,Housatonic,Great Barrington,village,2,Village of Great Barrington
+2023,Charlton,Charlton,exact,34,
+2023,Billerica,Billerica,exact,105,
+2023,Boxborough,Boxborough,exact,13,
+2023,West Roxbury,Boston,neighborhood,79,Boston neighborhood
+2023,Bellingham,Bellingham,exact,42,
+2023,Lee,Lee,exact,15,
+2023,Hudson,Hudson,exact,48,
+2023,Winthrop,Winthrop,exact,44,
+2023,East Taunton,Taunton,village,16,Section of Taunton
+2023,Belchertown,Belchertown,exact,36,
+2023,Sharon,Sharon,exact,43,
+2023,Walpole,Walpole,exact,58,
+2023,Colrain,Colrain,exact,4,
+2023,Roxbury Crossing,Boston,neighborhood,142,Boston neighborhood (postal name)
+2023,Lunenburg,Lunenburg,exact,24,
+2023,Yarmouth Port,Yarmouth,village,12,Village of Yarmouth
+2023,Douglas,Douglas,exact,20,
+2023,West Chatham,Chatham,village,3,Village of Chatham
+2023,Millbury,Millbury,exact,31,
+2023,Millers Falls,Montague,village,3,Village spans Montague and Erving; assigned to Montague (larger share)
+2023,Wakefield,Wakefield,exact,58,
+2023,North Chelmsford,Chelmsford,village,21,Village of Chelmsford
+2023,Avon,Avon,exact,10,
+2023,West Stockbridge,West Stockbridge,exact,3,
+2023,Natick,Natick,exact,75,
+2023,Nantucket,Nantucket,exact,23,
+2023,Plymouth,Plymouth,exact,128,
+2023,Brookline,Brookline,exact,131,
+2023,South Grafton,Grafton,village,10,Village of Grafton
+2023,Auburn,Auburn,exact,36,
+2023,Blackstone,Blackstone,exact,20,
+2023,Eastham,Eastham,exact,11,
+2023,Southwick,Southwick,exact,21,
+2023,Oak Bluffs,Oak Bluffs,exact,10,
+2023,Salisbury,Salisbury,exact,18,
+2023,Swampscott,Swampscott,exact,30,
+2023,Hanson,Hanson,exact,22,
+2023,Sheffield,Sheffield,exact,7,
+2023,Bondsville,Palmer,village,4,Village spans Palmer and Belchertown; assigned to Palmer
+2023,Buckland,Buckland,exact,4,
+2023,Auburndale,Newton,village,19,Village of Newton
+2023,Mashpee,Mashpee,exact,29,
+2023,Pocasset,Bourne,village,6,Village of Bourne
+2023,East Weymouth,Weymouth,village,110,Section of Weymouth
+2023,Rowley,Rowley,exact,12,
+2023,Brewster,Brewster,exact,20,
+2023,Southfield,New Marlborough,village,1,Village of New Marlborough
+2023,Hopkinton,Hopkinton,exact,30,
+2023,Hinsdale,Hinsdale,exact,4,
+2023,Leeds,Northampton,village,2,Village of Northampton
+2023,Hingham,Hingham,exact,43,
+2023,Shrewsbury,Shrewsbury,exact,69,
+2023,Granville,Granville,exact,3,
+2023,Pepperell,Pepperell,exact,22,
+2023,Stoneham,Stoneham,exact,41,
+2023,Marshfield,Marshfield,exact,48,
+2023,Agawam,Agawam,exact,54,
+2023,Fairhaven,Fairhaven,exact,30,
+2023,West Brookfield,West Brookfield,exact,7,
+2023,Westford,Westford,exact,41,
+2023,Lynnfield,Lynnfield,exact,21,
+2023,Hanover,Hanover,exact,25,
+2023,Medway,Medway,exact,23,
+2023,Littleton,Littleton,exact,16,
+2023,Brookfield,Brookfield,exact,6,
+2023,Arlington,Arlington,exact,75,
+2023,Ipswich,Ipswich,exact,23,
+2023,North Dartmouth,Dartmouth,village,41,Village of Dartmouth
+2023,Halifax,Halifax,exact,13,
+2023,Newburyport,Newburyport,exact,30,
+2023,North Reading,North Reading,exact,25,
+2023,Marblehead,Marblehead,exact,33,
+2023,Wales,Wales,exact,3,
+2023,Boston,Boston,exact,999,
+2023,Wareham,Wareham,exact,35,
+2023,Northbridge,Northbridge,exact,25,
+2023,Royalston,Royalston,exact,2,
+2023,Sudbury,Sudbury,exact,28,
+2023,Belmont,Belmont,exact,39,
+2023,Merrimac,Merrimac,exact,10,
+2023,Lexington,Lexington,exact,49,
+2023,Stockbridge,Stockbridge,exact,3,
+2023,Wilbraham,Wilbraham,exact,22,
+2023,Orleans,Orleans,exact,9,
+2023,South Weymouth,Weymouth,village,82,Section of Weymouth
+2023,Wayland,Wayland,exact,19,
+2023,Wellfleet,Wellfleet,exact,4,
+2023,Marstons Mills,Barnstable,village,7,Village of Barnstable
+2023,Marion,Marion,exact,7,
+2023,North Chatham,Chatham,village,1,Village of Chatham
+2023,Uxbridge,Uxbridge,exact,19,
+2023,Sagamore Beach,Bourne,village,5,Village mostly in Bourne
+2023,East Brookfield,East Brookfield,exact,3,
+2023,West Dennis,Dennis,village,3,Village of Dennis
+2023,Amherst,Amherst,exact,51,
+2023,Wilmington,Wilmington,exact,30,
+2023,Dalton,Dalton,exact,9,
+2023,E. Boston,Boston,neighborhood,54,Boston neighborhood (abbreviation)
+2023,Hardwick,Hardwick,exact,4,
+2023,Whately,Whately,exact,2,
+2023,Northfield,Northfield,exact,4,
+2023,Carver,Carver,exact,15,
+2023,West Boylston,West Boylston,exact,10,
+2023,Bradford,Haverhill,neighborhood,17,Section of Haverhill
+2023,Groveland,Groveland,exact,8,
+2023,Reading,Reading,exact,30,
+2023,Stow,Stow,exact,8,
+2023,Holland,Holland,exact,3,
+2023,Clarksburg,Clarksburg,exact,2,
+2023,Wendell,Wendell,exact,1,
+2023,Monson,Monson,exact,10,
+2023,Ashburnham,Ashburnham,exact,7,
+2023,Cummington,Cummington,exact,1,
+2023,Millis,Millis,exact,9,
+2023,Dighton,Dighton,exact,8,
+2023,Shutesbury,Shutesbury,exact,2,
+2023,Barre,Barre,exact,6,
+2023,Centerville,Barnstable,village,15,Village of Barnstable
+2023,North Falmouth,Falmouth,village,3,Village of Falmouth
+2023,Georgetown,Georgetown,exact,9,
+2023,West Tisbury,West Tisbury,exact,3,
+2023,Westport,Westport,exact,17,
+2023,Leverett,Leverett,exact,2,
+2023,Sturbridge,Sturbridge,exact,10,
+2023,Byfield,Newbury,village,3,Village of Newbury
+2023,Holliston,Holliston,exact,14,
+2023,East Freetown,Freetown,village,5,Village of Freetown
+2023,Hopedale,Hopedale,exact,6,
+2023,Cherry Valley,Leicester,village,11,Village of Leicester
+2023,Leicester,Leicester,exact,11,
+2023,North Easton,Easton,village,13,Village of Easton
+2023,Pembroke,Pembroke,exact,18,
+2023,Rutland,Rutland,exact,8,
+2023,Devens,,ambiguous,2,Spans Ayer/Harvard/Shirley; not allocated
+2023,Lenox,Lenox,exact,5,
+2023,North Truro,Truro,village,2,Village of Truro
+2023,Truro,Truro,exact,2,
+2023,Chatham,Chatham,exact,6,
+2023,Manchester,Manchester-by-the-Sea,alias,5,Legal name is Manchester-by-the-Sea
+2023,Granby,Granby,exact,6,
+2023,East Longmeadow,East Longmeadow,exact,15,
+2023,Goshen,Goshen,exact,1,
+2023,Millville,Millville,exact,3,
+2023,Bernardston,Bernardston,exact,2,
+2023,Duxbury,Duxbury,exact,14,
+2023,Milton,Milton,exact,25,
+2023,Cotuit,Barnstable,village,3,Village of Barnstable
+2023,Medfield,Medfield,exact,11,
+2023,Forestdale,Sandwich,village,4,Village of Sandwich
+2023,Needham,Needham,exact,26,
+2023,Hatfield,Hatfield,exact,3,
+2023,Cataumet,Bourne,village,1,Village of Bourne
+2023,Falmouth,Falmouth,exact,28,
+2023,Swansea,Swansea,exact,14,
+2023,Acushnet,Acushnet,exact,9,
+2023,Worthington,Worthington,exact,1,
+2023,Jefferson,Holden,village,3,Village of Holden
+2023,South Attleboro,Attleboro,village,7,Village of Attleboro
+2023,Brimfield,Brimfield,exact,3,
+2023,Somerset,Somerset,exact,15,
+2023,Blandford,Blandford,exact,1,
+2023,Chesterfield,Chesterfield,exact,1,
+2023,Sagamore,Bourne,village,3,Village of Bourne
+2023,Norfolk,Norfolk,exact,9,
+2023,Upton,Upton,exact,6,
+2023,Berkley,Berkley,exact,5,
+2023,Chester,Chester,exact,1,
+2023,Harwich,Harwich,exact,9,
+2023,Bourne,Bourne,exact,14,
+2023,North Dighton,Dighton,village,3,Village of Dighton
+2023,Plympton,Plympton,exact,2,
+2023,Southampton,Southampton,exact,4,
+2023,Onset,Wareham,village,15,Village of Wareham
+2023,Richmond,Richmond,exact,1,
+2023,Gill,Gill,exact,1,
+2023,Mattapoisett,Mattapoisett,exact,4,
+2023,Lanesborough,Lanesborough,exact,2,
+2023,Rochdale,Leicester,village,7,Village of Leicester
+2023,Dunstable,Dunstable,exact,2,
+2023,Otis,Otis,exact,1,
+2023,Sandwich,Sandwich,exact,13,
+2023,Westhampton,Westhampton,exact,1,
+2023,South Lancaster,Lancaster,village,1,Village of Lancaster
+2023,Southborough,Southborough,exact,6,
+2023,Rehoboth,Rehoboth,exact,7,
+2023,North Hatfield,Hatfield,village,2,Village of Hatfield
+2023,Phillipston,Phillipston,exact,1,
+2023,Princeton,Princeton,exact,2,
+2023,Essex,Essex,exact,2,
+2023,West Bridgewater,West Bridgewater,exact,4,
+2023,Becket,Becket,exact,1,
+2023,Concord,Concord,exact,10,
+2023,Russell,Russell,exact,1,
+2023,Needham Heights,Needham,village,16,Section of Needham
+2023,Sutton,Sutton,exact,5,
+2023,West Falmouth,Falmouth,village,1,Village of Falmouth
+2023,Westminster,Westminster,exact,4,
+2023,Dover,Dover,exact,3,
+2023,Mendon,Mendon,exact,3,
+2023,East Bridgewater,East Bridgewater,exact,7,
+2023,Grafton,Grafton,exact,9,
+2023,Newton Upper Falls,Newton,village,3,Village of Newton
+2023,South Dartmouth,Dartmouth,village,17,Village of Dartmouth
+2023,Lincoln,Lincoln,exact,3,
+2023,West Townsend,Townsend,village,1,Village of Townsend
+2023,Hubbardston,Hubbardston,exact,2,
+2023,Huntington,Huntington,exact,1,
+2023,Groton,Groton,exact,5,
+2023,Middleton,Middleton,exact,4,
+2023,North Oxford,Oxford,village,1,Village of Oxford
+2023,Townsend,Townsend,exact,4,
+2023,Wellesley Hills,Wellesley,village,13,Section of Wellesley
+2023,Holden,Holden,exact,7,
+2023,Hamilton,Hamilton,exact,3,
+2023,Hampden,Hampden,exact,2,
+2023,North Grafton,Grafton,village,3,Village of Grafton
+2023,Norwell,Norwell,exact,4,
+2023,Rochdale (Leicester),Leicester,village,1,Village of Leicester
+2023,South Barre,Barre,village,2,Village of Barre
+2023,West Newton,Newton,village,5,Village of Newton
+2023,Weston,Weston,exact,4,
+2023,Scituate,Scituate,exact,6,
+2023,South Lee,Lee,village,2,Village of Lee
+2023,Ashby,Ashby,exact,1,
+2023,Topsfield,Topsfield,exact,2,
+2023,Wellesley,Wellesley,exact,9,
+2023,Newbury,Newbury,exact,2,
+2023,Winchester,Winchester,exact,6,
+2023,Newton Centre,Newton,village,1,Village of Newton
+2023,Boxford,Boxford,exact,2,
+2023,Longmeadow,Longmeadow,exact,4,
+2023,South Hamilton,Hamilton,village,2,Village of Hamilton
+2023,East Templeton,Templeton,village,2,Village of Templeton
+2023,North Pembroke,Pembroke,village,1,Village of Pembroke
+2023,Montague,Montague,exact,2,
+2023,West Newbury,West Newbury,exact,1,
+2023,Assonet,Freetown,village,2,Village of Freetown
+2023,Boylston,Boylston,exact,1,
+2023,Bolton,Bolton,exact,1,
+2023,Paxton,Paxton,exact,1,
+2023,Deerfield,Deerfield,exact,1,
+2023,East Walpole,Walpole,village,5,Village of Walpole
+2023,Rochester,Rochester,exact,1,
+2023,Newton,Newton,exact,14,
+2023,Newton Highlands,Newton,village,14,Village of Newton
+2023,West Harwich,Harwich,village,2,Village of Harwich
+2023,Harvard,Harvard,exact,1,
+2023,Dennis,Dennis,exact,2,
+2023,North Weymouth,Weymouth,village,8,Section of Weymouth
+2023,Templeton,Templeton,exact,1,
+2023,Waban,Newton,village,1,Village of Newton
+2023,Wollaston,Quincy,neighborhood,1,Quincy neighborhood
+2023,Yarmouth,Yarmouth,exact,2,
+2023,North Uxbridge,Uxbridge,village,1,Village of Uxbridge
+2023,Easton,Easton,exact,1,
+2023,E. Weymouth,Weymouth,village,2,Section of Weymouth (abbreviation)
+2023,South Walpole,Walpole,village,1,Village of Walpole
+2023,Barnstable,Barnstable,exact,1,
+2023,Dartmouth,Dartmouth,exact,1,
+2023,Newton Lower Falls,Newton,village,1,Village of Newton
+2023,North Quincy,Quincy,neighborhood,1,Quincy neighborhood
+2023,West Medford,Medford,neighborhood,1,Medford neighborhood
+2023,(not given),,missing,307,City field blank in court record
+2023,span,,invalid,17,Clerical/markup artifact in the court-record city field
+2024,Florence,Northampton,village,73,Village of Northampton
+2024,Chestnut Hill,,ambiguous,50,Spans Newton/Brookline/Boston; not allocated to one town
+2024,Woronoco,Russell,village,2,Village of Russell
+2024,Holyoke,Holyoke,exact,606,
+2024,Springfield,Springfield,exact,2188,
+2024,Fall River,Fall River,exact,1199,
+2024,Mattapan,Boston,neighborhood,479,Boston neighborhood
+2024,North Adams,North Adams,exact,178,
+2024,Randolph,Randolph,exact,407,
+2024,Framingham,Framingham,exact,856,
+2024,Southbridge,Southbridge,exact,208,
+2024,Dorchester,Boston,neighborhood,1137,Boston neighborhood
+2024,Pittsfield,Pittsfield,exact,552,
+2024,Chelsea,Chelsea,exact,427,
+2024,Mount Washington,Mount Washington,exact,2,
+2024,Lawrence,Lawrence,exact,883,
+2024,Lowell,Lowell,exact,1218,
+2024,New Bedford,New Bedford,exact,1087,
+2024,Lynn,Lynn,exact,1029,
+2024,Roxbury,Boston,neighborhood,674,Boston neighborhood
+2024,Norwood,Norwood,exact,322,
+2024,Brockton,Brockton,exact,1010,
+2024,Fitchburg,Fitchburg,exact,430,
+2024,Buzzards Bay,Bourne,village,36,Village of Bourne
+2024,Indian Orchard,Springfield,neighborhood,105,Springfield neighborhood
+2024,Chicopee,Chicopee,exact,568,
+2024,Ware,Ware,exact,100,
+2024,Salem,Salem,exact,416,
+2024,Worcester,Worcester,exact,1817,
+2024,Revere,Revere,exact,518,
+2024,Malden,Malden,exact,567,
+2024,Berlin,Berlin,exact,27,
+2024,Roslindale,Boston,neighborhood,258,Boston neighborhood
+2024,Gardner,Gardner,exact,175,
+2024,Hyannis,Barnstable,village,122,Village of Barnstable
+2024,Everett,Everett,exact,341,
+2024,Three Rivers,Palmer,village,24,Village of Palmer
+2024,East Falmouth,Falmouth,village,47,Village of Falmouth
+2024,Hyde Park,Boston,neighborhood,270,Boston neighborhood
+2024,Greenfield,Greenfield,exact,138,
+2024,Gilbertville,Hardwick,village,9,Village of Hardwick
+2024,Haverhill,Haverhill,exact,475,
+2024,West Springfield,West Springfield,exact,214,
+2024,Adams,Adams,exact,63,
+2024,Stoughton,Stoughton,exact,193,
+2024,Webster,Webster,exact,119,
+2024,Taunton,Taunton,exact,396,
+2024,Turners Falls,Montague,village,29,Village of Montague
+2024,Canton,Canton,exact,149,
+2024,Vineyard Haven,Tisbury,village,13,Village of Tisbury
+2024,Sunderland,Sunderland,exact,25,
+2024,Rockland,Rockland,exact,117,
+2024,Braintree,Braintree,exact,236,
+2024,Athol,Athol,exact,76,
+2024,Woburn,Woburn,exact,249,
+2024,Quincy,Quincy,exact,602,
+2024,Charlemont,Charlemont,exact,8,
+2024,Westborough,Westborough,exact,113,
+2024,Bridgewater,Bridgewater,exact,161,
+2024,Charlestown,Boston,neighborhood,101,Boston neighborhood
+2024,South Easton,Easton,village,59,Village of Easton
+2024,East Boston,Boston,neighborhood,231,Boston neighborhood
+2024,North Andover,North Andover,exact,158,
+2024,Humarock,Scituate,village,1,Village mostly in Scituate
+2024,Jamaica Plain,Boston,neighborhood,203,Boston neighborhood
+2024,Milford,Milford,exact,151,
+2024,Waltham,Waltham,exact,325,
+2024,Dorchester Center,Boston,neighborhood,490,Boston neighborhood (postal name)
+2024,Peabody,Peabody,exact,269,
+2024,Leominster,Leominster,exact,211,
+2024,Stockbridge,Stockbridge,exact,10,
+2024,Cambridge,Cambridge,exact,539,
+2024,Allston,Boston,neighborhood,149,Boston neighborhood
+2024,Feeding Hills,Agawam,village,57,Village of Agawam
+2024,Spencer,Spencer,exact,57,
+2024,Tewksbury,Tewksbury,exact,139,
+2024,Baldwinville,Templeton,village,9,Village of Templeton
+2024,Kingston,Kingston,exact,60,
+2024,Dennis Port,Dennis,village,15,Village of Dennis
+2024,West Yarmouth,Yarmouth,village,25,Village of Yarmouth
+2024,Plainville,Plainville,exact,39,
+2024,Brighton,Boston,neighborhood,205,Boston neighborhood
+2024,Maynard,Maynard,exact,47,
+2024,Danvers,Danvers,exact,121,
+2024,Orange,Orange,exact,35,
+2024,Middleborough,Middleborough,exact,103,
+2024,Northampton,Northampton,exact,127,
+2024,Gloucester,Gloucester,exact,126,
+2024,South Dennis,Dennis,village,16,Village of Dennis
+2024,Whitman,Whitman,exact,63,
+2024,Attleborough,Attleboro,alias,189,Spelling variant of the city name
+2024,Foxborough,Foxborough,exact,73,
+2024,Abington,Abington,exact,69,
+2024,West Boylston,West Boylston,exact,33,
+2024,Palmer,Palmer,exact,52,
+2024,Hull,Hull,exact,43,
+2024,Whitinsville,Northbridge,village,29,Village of Northbridge
+2024,Methuen,Methuen,exact,196,
+2024,Pocasset,Bourne,village,12,Village of Bourne
+2024,Somerville,Somerville,exact,314,
+2024,West Wareham,Wareham,village,9,Village of Wareham
+2024,Westfield,Westfield,exact,170,
+2024,Winthrop,Winthrop,exact,72,
+2024,Ayer,Ayer,exact,30,
+2024,North Billerica,Billerica,village,43,Village of Billerica
+2024,Wellfleet,Wellfleet,exact,11,
+2024,Florida,Florida,exact,3,
+2024,Holbrook,Holbrook,exact,43,
+2024,Tyngsborough,Tyngsborough,exact,45,
+2024,Great Barrington,Great Barrington,exact,28,
+2024,Beverly,Beverly,exact,153,
+2024,Clinton,Clinton,exact,52,
+2024,Winchendon,Winchendon,exact,39,
+2024,Andover,Andover,exact,124,
+2024,Cheshire,Cheshire,exact,12,
+2024,Bedford,Bedford,exact,49,
+2024,Mansfield,Mansfield,exact,85,
+2024,Medford,Medford,exact,206,
+2024,South Boston,Boston,neighborhood,123,Boston neighborhood
+2024,South Hadley,South Hadley,exact,64,
+2024,Ashland,Ashland,exact,60,
+2024,West Roxbury,Boston,neighborhood,110,Boston neighborhood
+2024,Newton Center,Newton,village,14,Village of Newton
+2024,North Attleborough,North Attleborough,exact,102,
+2024,Marion,Marion,exact,17,
+2024,Seekonk,Seekonk,exact,47,
+2024,Shelburne Falls,Shelburne,village,6,Village spans Shelburne and Buckland; assigned to Shelburne
+2024,Amesbury,Amesbury,exact,55,
+2024,Wrentham,Wrentham,exact,37,
+2024,Burlington,Burlington,exact,82,
+2024,Rockport,Rockport,exact,23,
+2024,Watertown,Watertown,exact,104,
+2024,Weymouth,Weymouth,exact,175,
+2024,Fiskdale,Sturbridge,village,10,Village of Sturbridge
+2024,North Brookfield,North Brookfield,exact,15,
+2024,Dracut,Dracut,exact,94,
+2024,Saugus,Saugus,exact,85,
+2024,North Chelmsford,Chelmsford,village,29,Village of Chelmsford
+2024,Franklin,Franklin,exact,100,
+2024,Salisbury,Salisbury,exact,26,
+2024,North Oxford,Oxford,village,7,Village of Oxford
+2024,Lunenburg,Lunenburg,exact,31,
+2024,Oxford,Oxford,exact,42,
+2024,Chester,Chester,exact,4,
+2024,Lakeville,Lakeville,exact,31,
+2024,South Yarmouth,Yarmouth,village,34,Village of Yarmouth
+2024,Warren,Warren,exact,15,
+2024,Roxbury Crossing,Boston,neighborhood,173,Boston neighborhood (postal name)
+2024,Thorndike,Palmer,village,2,Village of Palmer
+2024,East Sandwich,Sandwich,village,10,Village of Sandwich
+2024,Plymouth,Plymouth,exact,162,
+2024,Hadley,Hadley,exact,15,
+2024,North Chatham,Chatham,village,2,Village of Chatham
+2024,Wakefield,Wakefield,exact,71,
+2024,Fairhaven,Fairhaven,exact,45,
+2024,Raynham,Raynham,exact,38,
+2024,Swampscott,Swampscott,exact,39,
+2024,Cohasset,Cohasset,exact,21,
+2024,Northborough,Northborough,exact,39,
+2024,Belchertown,Belchertown,exact,40,
+2024,Granby,Granby,exact,17,
+2024,Ludlow,Ludlow,exact,57,
+2024,Hopkinton,Hopkinton,exact,40,
+2024,Wilmington,Wilmington,exact,60,
+2024,Haydenville,Williamsburg,village,3,Village of Williamsburg
+2024,Housatonic,Great Barrington,village,2,Village of Great Barrington
+2024,Shrewsbury,Shrewsbury,exact,94,
+2024,Dedham,Dedham,exact,65,
+2024,Hudson,Hudson,exact,50,
+2024,Easthampton,Easthampton,exact,42,
+2024,Melrose,Melrose,exact,70,
+2024,Billerica,Billerica,exact,104,
+2024,Lenox,Lenox,exact,13,
+2024,Monson,Monson,exact,22,
+2024,East Wareham,Wareham,village,56,Village of Wareham
+2024,Warwick,Warwick,exact,2,
+2024,Brewster,Brewster,exact,25,
+2024,Shirley,Shirley,exact,18,
+2024,Hinsdale,Hinsdale,exact,5,
+2024,Marshfield,Marshfield,exact,62,
+2024,South Lancaster,Lancaster,village,4,Village of Lancaster
+2024,Eastham,Eastham,exact,12,
+2024,Ipswich,Ipswich,exact,32,
+2024,Mashpee,Mashpee,exact,34,
+2024,Norton,Norton,exact,46,
+2024,Ashley Falls,Sheffield,village,2,Village of Sheffield (outcome reports)
+2024,Agawam,Agawam,exact,68,
+2024,Acton,Acton,exact,52,
+2024,Provincetown,Provincetown,exact,7,
+2024,Dalton,Dalton,exact,16,
+2024,West Townsend,Townsend,village,5,Village of Townsend
+2024,Belmont,Belmont,exact,58,
+2024,East Weymouth,Weymouth,village,126,Section of Weymouth
+2024,Southwick,Southwick,exact,22,
+2024,Hanover,Hanover,exact,32,
+2024,Natick,Natick,exact,75,
+2024,Marstons Mills,Barnstable,village,11,Village of Barnstable
+2024,Russell,Russell,exact,4,
+2024,Littleton,Littleton,exact,20,
+2024,Lee,Lee,exact,13,
+2024,Groveland,Groveland,exact,14,
+2024,Chelmsford,Chelmsford,exact,73,
+2024,Bellingham,Bellingham,exact,35,
+2024,Lenox Dale,Lenox,village,1,Village of Lenox
+2024,West Barnstable,Barnstable,village,6,Village of Barnstable
+2024,Newtonville,Newton,village,11,Village of Newton
+2024,Wareham,Wareham,exact,46,
+2024,Sharon,Sharon,exact,36,
+2024,Essex,Essex,exact,7,
+2024,Medfield,Medfield,exact,24,
+2024,Truro,Truro,exact,4,
+2024,Auburn,Auburn,exact,32,
+2024,Leeds,Northampton,village,2,Village of Northampton
+2024,Boston,Boston,exact,1208,
+2024,South Deerfield,Deerfield,village,4,Village of Deerfield
+2024,North Reading,North Reading,exact,29,
+2024,Dudley,Dudley,exact,22,
+2024,Granville,Granville,exact,3,
+2024,Westford,Westford,exact,42,
+2024,Sagamore,Bourne,village,7,Village of Bourne
+2024,Arlington,Arlington,exact,81,
+2024,Otis,Otis,exact,3,
+2024,West Dennis,Dennis,village,4,Village of Dennis
+2024,Carver,Carver,exact,21,
+2024,West Tisbury,West Tisbury,exact,5,
+2024,Sudbury,Sudbury,exact,32,
+2024,Millbury,Millbury,exact,24,
+2024,Bradford,Haverhill,neighborhood,24,Section of Haverhill
+2024,Nantucket,Nantucket,exact,18,
+2024,West Warren,Warren,village,2,Village of Warren
+2024,Nahant,Nahant,exact,6,
+2024,Ashfield,Ashfield,exact,3,
+2024,East Taunton,Taunton,village,11,Section of Taunton
+2024,Centerville,Barnstable,village,23,Village of Barnstable
+2024,Hopedale,Hopedale,exact,10,
+2024,Hardwick,Hardwick,exact,5,
+2024,Hingham,Hingham,exact,37,
+2024,Acushnet,Acushnet,exact,17,
+2024,South Weymouth,Weymouth,village,89,Section of Weymouth
+2024,Chesterfield,Chesterfield,exact,2,
+2024,Pembroke,Pembroke,exact,29,
+2024,Marblehead,Marblehead,exact,32,
+2024,Northbridge,Northbridge,exact,25,
+2024,Hanson,Hanson,exact,16,
+2024,Lynnfield,Lynnfield,exact,18,
+2024,Millers Falls,Montague,village,2,Village spans Montague and Erving; assigned to Montague (larger share)
+2024,Oak Bluffs,Oak Bluffs,exact,7,
+2024,Plainfield,Plainfield,exact,1,
+2024,Williamstown,Williamstown,exact,12,
+2024,Amherst,Amherst,exact,58,
+2024,Walpole,Walpole,exact,37,
+2024,Millis,Millis,exact,12,
+2024,Sturbridge,Sturbridge,exact,14,
+2024,Medway,Medway,exact,19,
+2024,North Falmouth,Falmouth,village,4,Village of Falmouth
+2024,Georgetown,Georgetown,exact,12,
+2024,Lexington,Lexington,exact,44,
+2024,Avon,Avon,exact,6,
+2024,Cherry Valley,Leicester,village,15,Village of Leicester
+2024,Forestdale,Sandwich,village,6,Village of Sandwich
+2024,Stoneham,Stoneham,exact,29,
+2024,West Brookfield,West Brookfield,exact,5,
+2024,Gill,Gill,exact,2,
+2024,Blackstone,Blackstone,exact,12,
+2024,Newburyport,Newburyport,exact,23,
+2024,Auburndale,Newton,village,12,Village of Newton
+2024,Pepperell,Pepperell,exact,15,
+2024,West Bridgewater,West Bridgewater,exact,9,
+2024,Brookline,Brookline,exact,76,
+2024,Lanesborough,Lanesborough,exact,4,
+2024,Sterling,Sterling,exact,10,
+2024,Westport,Westport,exact,20,
+2024,North Dartmouth,Dartmouth,village,30,Village of Dartmouth
+2024,Westminster,Westminster,exact,9,
+2024,Edgartown,Edgartown,exact,5,
+2024,Woods Hole,Falmouth,village,1,Village of Falmouth
+2024,Williamsburg,Williamsburg,exact,3,
+2024,Douglas,Douglas,exact,10,
+2024,Teaticket,Falmouth,village,2,Village of Falmouth
+2024,Wendell,Wendell,exact,1,
+2024,Hampden,Hampden,exact,6,
+2024,North Grafton,Grafton,village,9,Village of Grafton
+2024,Somerset,Somerset,exact,21,
+2024,Wayland,Wayland,exact,15,
+2024,Osterville,Barnstable,village,4,Village of Barnstable
+2024,Southborough,Southborough,exact,11,
+2024,Barre,Barre,exact,6,
+2024,Erving,Erving,exact,2,
+2024,Rehoboth,Rehoboth,exact,13,
+2024,Lincoln,Lincoln,exact,7,
+2024,Reading,Reading,exact,27,
+2024,Charlton,Charlton,exact,14,
+2024,Wellesley Hills,Wellesley,village,32,Section of Wellesley
+2024,Plympton,Plympton,exact,3,
+2024,Needham,Needham,exact,30,
+2024,Southampton,Southampton,exact,6,
+2024,Rowley,Rowley,exact,6,
+2024,Wenham,Wenham,exact,5,
+2024,Concord,Concord,exact,18,
+2024,East Bridgewater,East Bridgewater,exact,14,
+2024,New Salem,New Salem,exact,1,
+2024,Orleans,Orleans,exact,6,
+2024,Townsend,Townsend,exact,9,
+2024,Devens,,ambiguous,2,Spans Ayer/Harvard/Shirley; not allocated
+2024,North Truro,Truro,village,2,Village of Truro
+2024,Yarmouth Port,Yarmouth,village,5,Village of Yarmouth
+2024,Hanscom Afb,,ambiguous,2,Base spans Bedford/Lincoln/Lexington/Concord; not allocated
+2024,Milton,Milton,exact,26,
+2024,West Newton,Newton,village,13,Village of Newton
+2024,East Longmeadow,East Longmeadow,exact,15,
+2024,Westwood,Westwood,exact,14,
+2024,Millville,Millville,exact,3,
+2024,Halifax,Halifax,exact,7,
+2024,Sheffield,Sheffield,exact,3,
+2024,Huntington,Huntington,exact,2,
+2024,Stow,Stow,exact,6,
+2024,Cataumet,Bourne,village,1,Village of Bourne
+2024,Longmeadow,Longmeadow,exact,14,
+2024,Swansea,Swansea,exact,14,
+2024,Templeton,Templeton,exact,7,
+2024,Holden,Holden,exact,15,
+2024,North Easton,Easton,village,11,Village of Easton
+2024,Wilbraham,Wilbraham,exact,12,
+2024,Sagamore Beach,Bourne,village,3,Village mostly in Bourne
+2024,Chatham,Chatham,exact,5,
+2024,Petersham,Petersham,exact,1,
+2024,Holland,Holland,exact,2,
+2024,Royalston,Royalston,exact,1,
+2024,Deerfield,Deerfield,exact,4,
+2024,East Dennis,Dennis,village,2,Village of Dennis
+2024,Manchester,Manchester-by-the-Sea,alias,4,Legal name is Manchester-by-the-Sea
+2024,Falmouth,Falmouth,exact,24,
+2024,West Stockbridge,West Stockbridge,exact,1,
+2024,Rutland,Rutland,exact,6,
+2024,Lancaster,Lancaster,exact,6,
+2024,Uxbridge,Uxbridge,exact,10,
+2024,Harwich,Harwich,exact,9,
+2024,Holliston,Holliston,exact,10,
+2024,South Egremont,Egremont,village,1,Village of Egremont
+2024,Scituate,Scituate,exact,13,
+2024,Richmond,Richmond,exact,1,
+2024,South Grafton,Grafton,village,3,Village of Grafton
+2024,Duxbury,Duxbury,exact,10,
+2024,Mattapoisett,Mattapoisett,exact,4,
+2024,Whately,Whately,exact,1,
+2024,Newton Upper Falls,Newton,village,4,Village of Newton
+2024,E. Boston,Boston,neighborhood,26,Boston neighborhood (abbreviation)
+2024,Wellesley,Wellesley,exact,18,
+2024,Leicester,Leicester,exact,7,
+2024,Merrimac,Merrimac,exact,4,
+2024,Berkley,Berkley,exact,4,
+2024,Sandwich,Sandwich,exact,13,
+2024,Westhampton,Westhampton,exact,1,
+2024,Groton,Groton,exact,7,
+2024,Bourne,Bourne,exact,12,
+2024,Boxborough,Boxborough,exact,3,
+2024,Winchester,Winchester,exact,13,
+2024,Colrain,Colrain,exact,1,
+2024,Phillipston,Phillipston,exact,1,
+2024,West Hatfield,Hatfield,village,2,Village of Hatfield
+2024,Princeton,Princeton,exact,2,
+2024,Harwich Port,Harwich,village,1,Village of Harwich
+2024,Jefferson,Holden,village,2,Village of Holden
+2024,Becket,Becket,exact,1,
+2024,Grafton,Grafton,exact,10,
+2024,Shutesbury,Shutesbury,exact,1,
+2024,Brimfield,Brimfield,exact,2,
+2024,Needham Heights,Needham,village,16,Section of Needham
+2024,West Falmouth,Falmouth,village,1,Village of Falmouth
+2024,Buckland,Buckland,exact,1,
+2024,South Dartmouth,Dartmouth,village,18,Village of Dartmouth
+2024,Waban,Newton,village,4,Village of Newton
+2024,Boxford,Boxford,exact,4,
+2024,Onset,Wareham,village,11,Village of Wareham
+2024,Ashburnham,Ashburnham,exact,3,
+2024,Montague,Montague,exact,4,
+2024,Hubbardston,Hubbardston,exact,2,
+2024,Newbury,Newbury,exact,3,
+2024,Middleton,Middleton,exact,4,
+2024,Norwell,Norwell,exact,4,
+2024,South Barre,Barre,village,2,Village of Barre
+2024,South Hamilton,Hamilton,village,3,Village of Hamilton
+2024,Newton,Newton,exact,31,
+2024,Rochdale,Leicester,village,4,Village of Leicester
+2024,South Attleboro,Attleboro,village,3,Village of Attleboro
+2024,Mendon,Mendon,exact,2,
+2024,Sutton,Sutton,exact,3,
+2024,Ashby,Ashby,exact,1,
+2024,Northfield,Northfield,exact,1,
+2024,Cotuit,Barnstable,village,1,Village of Barnstable
+2024,Harvard,Harvard,exact,2,
+2024,Hatfield,Hatfield,exact,1,
+2024,Dennis,Dennis,exact,4,
+2024,Dennisport,Dennis,village,1,Village of Dennis (spelling variant)
+2024,Dighton,Dighton,exact,2,
+2024,Newton Highlands,Newton,village,24,Village of Newton
+2024,Norfolk,Norfolk,exact,3,
+2024,Upton,Upton,exact,2,
+2024,North Dighton,Dighton,village,1,Village of Dighton
+2024,West Newbury,West Newbury,exact,1,
+2024,Assonet,Freetown,village,2,Village of Freetown
+2024,Boylston,Boylston,exact,1,
+2024,North Weymouth,Weymouth,village,12,Section of Weymouth
+2024,Carlisle,Carlisle,exact,1,
+2024,Dartmouth,Dartmouth,exact,7,
+2024,East Freetown,Freetown,village,1,Village of Freetown
+2024,Paxton,Paxton,exact,1,
+2024,East Harwich,Harwich,village,1,Village of Harwich
+2024,East Walpole,Walpole,village,5,Village of Walpole
+2024,South Lee,Lee,village,1,Village of Lee
+2024,Topsfield,Topsfield,exact,1,
+2024,West Harwich,Harwich,village,2,Village of Harwich
+2024,East Templeton,Templeton,village,1,Village of Templeton
+2024,Easton,Easton,exact,3,
+2024,Manchaug,Sutton,village,1,Village of Sutton
+2024,Newton Lower Falls,Newton,village,9,Village of Newton
+2024,Barnstable,Barnstable,exact,4,
+2024,West Groton,Groton,village,1,Village of Groton
+2024,Weston,Weston,exact,1,
+2024,Tiverton,,out_of_state,1,Rhode Island address; excluded
+2024,Yarmouth,Yarmouth,exact,1,
+2024,South Walpole,Walpole,village,1,Village of Walpole
+2024,Marlborough,Marlborough,exact,1,
+2024,E. Weymouth,Weymouth,village,1,Section of Weymouth (abbreviation)
+2024,North Quincy,Quincy,neighborhood,1,Quincy neighborhood
+2024,(not given),,missing,492,City field blank in court record
+2024,Beaufort,,out_of_state,1,No Massachusetts place of this name (outcome reports)
+2024,span,,invalid,23,Clerical/markup artifact in the court-record city field

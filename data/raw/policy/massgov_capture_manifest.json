@@ -1,0 +1,27 @@
+[
+  {
+    "file": "data/raw/policy/massgov_tenants_guide_eviction.txt",
+    "url": "https://www.mass.gov/info-details/tenants-guide-to-eviction",
+    "retrieved_at": "2026-12-08T06:41:28+00:00",
+    "bytes": 13874,
+    "sha256": "eb4cb5bde63430795887cdc08dd82f82442c2e5b9621b974fe334de2b5dc8409",
+    "method": "Captured in a web browser on 8 December 2026: the text of the page's <main> element with whitespace collapsed, from the page title to the end of the content (feedback form removed). Mass.gov refuses scripted downloads (HTTP 403), so this snapshot is kept instead of being re-downloaded; the SHA-256 was computed in the browser and matches the saved file.",
+    "page_last_updated": "July 9, 2025"
+  },
+  {
+    "file": "data/raw/policy/massgov_apply_raft.txt",
+    "url": "https://www.mass.gov/how-to/apply-for-raft-emergency-help-for-housing-costs",
+    "retrieved_at": "2026-12-08T06:41:01+00:00",
+    "bytes": 7245,
+    "sha256": "abcf0b56cab46925ebadd37fec93543774ffd7b891b8e5f1a0dbabd2d9db89a6",
+    "method": "Captured in a web browser on 8 December 2026: the text of the page's <main> element with whitespace collapsed, from the page title to the end of the content (feedback form removed). Mass.gov refuses scripted downloads (HTTP 403), so this snapshot is kept instead of being re-downloaded; the SHA-256 was computed in the browser and matches the saved file."
+  },
+  {
+    "file": "data/raw/policy/massgov_security_deposits.txt",
+    "url": "https://www.mass.gov/info-details/security-deposits-and-last-months-rent",
+    "retrieved_at": "2026-12-08T06:40:32+00:00",
+    "bytes": 8673,
+    "sha256": "b66e2ab810f8d081cd8b17a91fe983ec3753547d8e7ad3cbabacbfc9f6898b87",
+    "method": "Captured in a web browser on 8 December 2026: the text of the page's <main> element with whitespace collapsed, from the page title to the end of the content (feedback form removed). Mass.gov refuses scripted downloads (HTTP 403), so this snapshot is kept instead of being re-downloaded; the SHA-256 was computed in the browser and matches the saved file."
+  }
+]

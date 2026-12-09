@@ -1,0 +1,146 @@
+{
+  "row_counts": {
+    "dim_county": 14,
+    "dim_municipality": 351,
+    "dim_year": 8,
+    "dim_filing_cause": 5,
+    "dim_case_outcome": 5,
+    "dim_policy_topic": 7,
+    "fact_eviction_filings": 1537,
+    "fact_housing_affordability": 351,
+    "fact_county_filings": 70,
+    "fact_county_affordability": 14,
+    "fact_statewide_filings_by_cause": 25,
+    "fact_unallocated_filings": 17,
+    "fact_town_filings_history": 2204,
+    "fact_case_outcomes": 175,
+    "fact_case_representation": 56,
+    "fact_judgments_by_cause": 35,
+    "fact_outcome_year_summary": 7,
+    "policy_section": 21,
+    "ref_mapc_filings_2022h1": 147,
+    "etl_reconciliation": 5,
+    "etl_reconciliation_outcome_reports": 7
+  },
+  "town_fact_total_equals_processed_csv": true,
+  "orphan_fact_rows": 0,
+  "allocated_plus_unallocated_by_year": [
+    [
+      2021,
+      22791,
+      22791
+    ],
+    [
+      2022,
+      32792,
+      32792
+    ],
+    [
+      2023,
+      38859,
+      38859
+    ],
+    [
+      2024,
+      38596,
+      38596
+    ],
+    [
+      2025,
+      37886,
+      37886
+    ]
+  ],
+  "mapc_rows_unmatched_to_town": 0,
+  "outcomes_equal_disposed_cases_by_year": [
+    [
+      2018,
+      true
+    ],
+    [
+      2019,
+      true
+    ],
+    [
+      2020,
+      true
+    ],
+    [
+      2021,
+      true
+    ],
+    [
+      2022,
+      true
+    ],
+    [
+      2023,
+      true
+    ],
+    [
+      2024,
+      true
+    ]
+  ],
+  "representation_equals_total_cases_by_year": [
+    [
+      2018,
+      true
+    ],
+    [
+      2019,
+      true
+    ],
+    [
+      2020,
+      true
+    ],
+    [
+      2021,
+      true
+    ],
+    [
+      2022,
+      true
+    ],
+    [
+      2023,
+      true
+    ],
+    [
+      2024,
+      true
+    ]
+  ],
+  "history_allocated_plus_unallocated_by_year": [
+    [
+      2018,
+      true
+    ],
+    [
+      2019,
+      true
+    ],
+    [
+      2020,
+      true
+    ],
+    [
+      2021,
+      true
+    ],
+    [
+      2022,
+      true
+    ],
+    [
+      2023,
+      true
+    ],
+    [
+      2024,
+      true
+    ]
+  ],
+  "town_counts_agree_2024_filing_vs_outcome_report_r": 0.9992
+}

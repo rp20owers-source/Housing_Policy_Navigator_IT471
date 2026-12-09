@@ -1,0 +1,12 @@
+affordability_measure,pearson_r,towns
+Share of renters cost-burdened (30%+),0.239,209
+Share of renters severely burdened (50%+),0.142,209
+Median renter household income,-0.282,205
+Median gross rent,-0.111,209
+Ratio of medians (12 x median rent / median renter income),0.235,205
+Median rent as % of household income (Census B25071),0.197,209
+Poverty rate,0.293,209
+Rental vacancy rate,0.078,209
+Renter homes in single-family buildings,-0.136,209
+Renter homes in 20+ unit buildings,0.055,209
+Renter homes built 1980 or later,0.132,209

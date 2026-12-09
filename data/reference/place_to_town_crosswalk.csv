@@ -1,0 +1,189 @@
+place_name,town_name,match_type,note
+Dorchester,Boston,neighborhood,Boston neighborhood
+Dorchester Center,Boston,neighborhood,Boston neighborhood (postal name)
+Roxbury,Boston,neighborhood,Boston neighborhood
+Roxbury Crossing,Boston,neighborhood,Boston neighborhood (postal name)
+Roxbury Xing,Boston,neighborhood,Boston neighborhood (abbreviated postal name)
+Mattapan,Boston,neighborhood,Boston neighborhood
+Hyde Park,Boston,neighborhood,Boston neighborhood
+East Boston,Boston,neighborhood,Boston neighborhood
+E. Boston,Boston,neighborhood,Boston neighborhood (abbreviation)
+Roslindale,Boston,neighborhood,Boston neighborhood
+Jamaica Plain,Boston,neighborhood,Boston neighborhood
+Brighton,Boston,neighborhood,Boston neighborhood
+Allston,Boston,neighborhood,Boston neighborhood
+South Boston,Boston,neighborhood,Boston neighborhood
+West Roxbury,Boston,neighborhood,Boston neighborhood
+Charlestown,Boston,neighborhood,Boston neighborhood
+Attleborough,Attleboro,alias,Spelling variant of the city name
+South Attleboro,Attleboro,village,Village of Attleboro
+North Attleboro,North Attleborough,alias,Spelling variant of the town name
+Attleboro Falls,North Attleborough,village,Village of North Attleborough
+Marlboro,Marlborough,alias,Spelling variant of the city name
+Foxboro,Foxborough,alias,Spelling variant of the town name
+Southboro,Southborough,alias,Spelling variant of the town name
+Middleboro,Middleborough,alias,Spelling variant of the town name
+Boxboro,Boxborough,alias,Spelling variant of the town name
+Manchester,Manchester-by-the-Sea,alias,Legal name is Manchester-by-the-Sea
+Hyannis,Barnstable,village,Village of Barnstable
+Centerville,Barnstable,village,Village of Barnstable
+Osterville,Barnstable,village,Village of Barnstable
+Marstons Mills,Barnstable,village,Village of Barnstable
+West Barnstable,Barnstable,village,Village of Barnstable
+Cotuit,Barnstable,village,Village of Barnstable
+West Hyannisport,Barnstable,village,Village of Barnstable
+Cummaquid,Barnstable,village,Village of Barnstable
+East Weymouth,Weymouth,village,Section of Weymouth
+E. Weymouth,Weymouth,village,Section of Weymouth (abbreviation)
+South Weymouth,Weymouth,village,Section of Weymouth
+North Weymouth,Weymouth,village,Section of Weymouth
+Indian Orchard,Springfield,neighborhood,Springfield neighborhood
+East Wareham,Wareham,village,Village of Wareham
+West Wareham,Wareham,village,Village of Wareham
+Onset,Wareham,village,Village of Wareham
+South Easton,Easton,village,Village of Easton
+North Easton,Easton,village,Village of Easton
+East Falmouth,Falmouth,village,Village of Falmouth
+North Falmouth,Falmouth,village,Village of Falmouth
+West Falmouth,Falmouth,village,Village of Falmouth
+Teaticket,Falmouth,village,Village of Falmouth
+Woods Hole,Falmouth,village,Village of Falmouth
+South Yarmouth,Yarmouth,village,Village of Yarmouth
+West Yarmouth,Yarmouth,village,Village of Yarmouth
+Yarmouth Port,Yarmouth,village,Village of Yarmouth
+Feeding Hills,Agawam,village,Village of Agawam
+Whitinsville,Northbridge,village,Village of Northbridge
+Florence,Northampton,village,Village of Northampton
+Leeds,Northampton,village,Village of Northampton
+North Billerica,Billerica,village,Village of Billerica
+North Dartmouth,Dartmouth,village,Village of Dartmouth
+South Dartmouth,Dartmouth,village,Village of Dartmouth
+Buzzards Bay,Bourne,village,Village of Bourne
+Pocasset,Bourne,village,Village of Bourne
+Sagamore,Bourne,village,Village of Bourne
+Sagamore Beach,Bourne,village,Village mostly in Bourne
+Monument Beach,Bourne,village,Village of Bourne
+Cataumet,Bourne,village,Village of Bourne
+Forestdale,Sandwich,village,Village of Sandwich
+East Sandwich,Sandwich,village,Village of Sandwich
+Turners Falls,Montague,village,Village of Montague
+Millers Falls,Montague,village,Village spans Montague and Erving; assigned to Montague (larger share)
+South Dennis,Dennis,village,Village of Dennis
+Dennis Port,Dennis,village,Village of Dennis
+Dennisport,Dennis,village,Village of Dennis (spelling variant)
+West Dennis,Dennis,village,Village of Dennis
+East Dennis,Dennis,village,Village of Dennis
+Needham Heights,Needham,village,Section of Needham
+East Taunton,Taunton,village,Section of Taunton
+North Chelmsford,Chelmsford,village,Village of Chelmsford
+Newton Highlands,Newton,village,Village of Newton
+Newtonville,Newton,village,Village of Newton
+Auburndale,Newton,village,Village of Newton
+Newton Center,Newton,village,Village of Newton
+Newton Centre,Newton,village,Village of Newton
+West Newton,Newton,village,Village of Newton
+Newton Lower Falls,Newton,village,Village of Newton
+Newton Upper Falls,Newton,village,Village of Newton
+Waban,Newton,village,Village of Newton
+Nonantum,Newton,village,Village of Newton
+Wellesley Hills,Wellesley,village,Section of Wellesley
+Three Rivers,Palmer,village,Village of Palmer
+Thorndike,Palmer,village,Village of Palmer
+Bondsville,Palmer,village,Village spans Palmer and Belchertown; assigned to Palmer
+Fiskdale,Sturbridge,village,Village of Sturbridge
+Cherry Valley,Leicester,village,Village of Leicester
+Rochdale,Leicester,village,Village of Leicester
+Rochdale (Leicester),Leicester,village,Village of Leicester
+Bradford,Haverhill,neighborhood,Section of Haverhill
+Vineyard Haven,Tisbury,village,Village of Tisbury
+South Grafton,Grafton,village,Village of Grafton
+North Grafton,Grafton,village,Village of Grafton
+Gilbertville,Hardwick,village,Village of Hardwick
+Wheelwright,Hardwick,village,Village of Hardwick
+Baldwinville,Templeton,village,Village of Templeton
+East Templeton,Templeton,village,Village of Templeton
+East Walpole,Walpole,village,Village of Walpole
+South Walpole,Walpole,village,Village of Walpole
+West Warren,Warren,village,Village of Warren
+North Truro,Truro,village,Village of Truro
+Shelburne Falls,Shelburne,village,Village spans Shelburne and Buckland; assigned to Shelburne
+Assonet,Freetown,village,Village of Freetown
+East Freetown,Freetown,village,Village of Freetown
+Harwich Port,Harwich,village,Village of Harwich
+West Harwich,Harwich,village,Village of Harwich
+East Harwich,Harwich,village,Village of Harwich
+South Deerfield,Deerfield,village,Village of Deerfield
+Jefferson,Holden,village,Village of Holden
+West Townsend,Townsend,village,Village of Townsend
+North Oxford,Oxford,village,Village of Oxford
+South Barre,Barre,village,Village of Barre
+South Lancaster,Lancaster,village,Village of Lancaster
+West Chatham,Chatham,village,Village of Chatham
+South Chatham,Chatham,village,Village of Chatham
+North Chatham,Chatham,village,Village of Chatham
+North Dighton,Dighton,village,Village of Dighton
+South Hamilton,Hamilton,village,Village of Hamilton
+Housatonic,Great Barrington,village,Village of Great Barrington
+South Egremont,Egremont,village,Village of Egremont
+Woronoco,Russell,village,Village of Russell
+Fayville,Southborough,village,Village of Southborough
+Lenox Dale,Lenox,village,Village of Lenox
+North Uxbridge,Uxbridge,village,Village of Uxbridge
+Byfield,Newbury,village,Village of Newbury
+Haydenville,Williamsburg,village,Village of Williamsburg
+Southfield,New Marlborough,village,Village of New Marlborough
+East Otis,Otis,village,Village of Otis
+West Hatfield,Hatfield,village,Village of Hatfield
+North Hatfield,Hatfield,village,Village of Hatfield
+South Lee,Lee,village,Village of Lee
+Manchaug,Sutton,village,Village of Sutton
+West Groton,Groton,village,Village of Groton
+Manomet,Plymouth,village,Village of Plymouth
+North Quincy,Quincy,neighborhood,Quincy neighborhood
+Wollaston,Quincy,neighborhood,Quincy neighborhood
+Wendell Depot,Wendell,village,Village of Wendell
+Monroe Bridge,Monroe,village,Village of Monroe
+Raynham Center,Raynham,village,Village of Raynham
+North Scituate,Scituate,village,Village of Scituate
+Greenbush,Scituate,village,Village of Scituate
+Humarock,Scituate,village,Village mostly in Scituate
+West Medford,Medford,neighborhood,Medford neighborhood
+Drury,Florida,village,Village of Florida (Berkshire County)
+North Eastham,Eastham,village,Village of Eastham
+East Orleans,Orleans,village,Village of Orleans
+North Pembroke,Pembroke,village,Village of Pembroke
+Chestnut Hill,,ambiguous,Spans Newton/Brookline/Boston; not allocated to one town
+Boston College,,ambiguous,Campus postal name spanning Newton/Boston; not allocated
+Devens,,ambiguous,Spans Ayer/Harvard/Shirley; not allocated
+Hanscom Afb,,ambiguous,Base spans Bedford/Lincoln/Lexington/Concord; not allocated
+Spring Valley,,ambiguous,Not a uniquely identifiable Massachusetts place; not allocated
+Perry,,ambiguous,Not a uniquely identifiable Massachusetts place; not allocated
+Providence,,out_of_state,Rhode Island address; excluded
+Tiverton,,out_of_state,Rhode Island address; excluded
+(not given),,missing,City field blank in court record
+span,,invalid,Clerical/markup artifact in the court-record city field
+Arlington Heights,Arlington,village,Village of Arlington (outcome reports)
+Ashley Falls,Sheffield,village,Village of Sheffield (outcome reports)
+Beverly Farms,Beverly,neighborhood,Beverly neighborhood (outcome reports)
+Brant Rock,Marshfield,village,Village of Marshfield (outcome reports)
+Charlton City,Charlton,village,Village of Charlton (outcome reports)
+Mill River,New Marlborough,village,Village of New Marlborough (outcome reports)
+North Egremont,Egremont,village,Village of Egremont (outcome reports)
+Siasconset,Nantucket,village,Village of Nantucket (outcome reports)
+South Harwich,Harwich,village,Village of Harwich (outcome reports)
+Squantum,Quincy,neighborhood,Quincy neighborhood (outcome reports)
+Westport Point,Westport,village,Village of Westport (outcome reports)
+White Horse Beach,Plymouth,village,Village of Plymouth (outcome reports)
+First Floor Lynn,Lynn,alias,Address fragment typed into the city field (outcome reports)
+Linwood,,ambiguous,Village split between Northbridge and Uxbridge; not allocated (outcome reports)
+Chesnut Hill,,ambiguous,Misspelling of Chestnut Hill (spans Newton/Brookline/Boston); not allocated (outcome reports)
+Charleston,,ambiguous,Could be Charlestown (Boston) or an out-of-state city; not allocated (outcome reports)
+Berkshire,,ambiguous,County name or a Lanesborough village; not allocated (outcome reports)
+RB Springfield,,ambiguous,Unclear prefix (Springfield or West Springfield); not allocated (outcome reports)
+J,,invalid,Truncated city field (outcome reports)
+Whi,,invalid,Truncated city field (outcome reports)
+Ashford,,out_of_state,No Massachusetts place of this name (outcome reports)
+Beaufort,,out_of_state,No Massachusetts place of this name (outcome reports)
+Duncannon,,out_of_state,No Massachusetts place of this name (outcome reports)
+Eau Claire,,out_of_state,No Massachusetts place of this name (outcome reports)
+New Castle,,out_of_state,No Massachusetts place of this name (outcome reports)

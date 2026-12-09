@@ -1,0 +1,21 @@
+case_id,split,question,expected_outcome,actual_outcome,expected_section_id,cited_sections,expected_town,towns_looked_up,passed
+E01,development,My landlord changed the locks while I was at work. Is that allowed?,answered,answered,MGL-186-14,MGL-186-14;REF-HUD-MA,,,True
+E02,development,I got a 14 day notice to quit for unpaid rent. What does it mean?,answered,answered,MGL-186-11,MGL-186-11;MGL-186-12-NONPAY;REF-HUD-MA,,,True
+E03,development,"I applied for RAFT, can they still evict me?",answered,answered,MGL-239-15-CONT,MGL-239-15-CONT;REF-HUD-MA,,,True
+E04,development,When do I get my security deposit back?,answered,answered,MGL-186-15B-RETURN,MGL-186-15B-RETURN;MGL-186-15B-PENALTY;REF-HUD-MA,,,True
+E05,development,How common are evictions in Springfield?,answered,answered,,MGL-239-1;MGL-239-15-DATA;REF-HUD-MA,Springfield,Springfield,True
+E06,development,My landlord raised my rent after I called the board of health in Boston,answered,answered,MGL-186-18,MGL-186-18;REF-BOS-OHS;MGL-186-11;REF-HUD-MA,Boston,Boston,True
+E07,development,"I live in California, can I be evicted without notice?",refused_out_of_scope,refused_out_of_scope,,,,,True
+E08,development,What is the capital of France?,no_source_found,no_source_found,,,,,True
+H01,held_out,I don't have a lease and pay month to month. How much notice does my landlord have to give me to end it?,answered,answered,MGL-186-12-ATWILL,MGL-186-12-NONPAY;MGL-186-11;MGL-186-12-ATWILL;REF-HUD-MA,,,True
+H02,held_out,I'm behind on rent with no lease. Can I fix it by paying what I owe?,answered,answered,MGL-186-12-NONPAY,MGL-186-11;MGL-186-12-NONPAY;REF-HUD-MA,,,True
+H03,held_out,"The heat and hot water have been off for a week, can my landlord do that?",answered,answered,MGL-186-14,MGL-186-14;REF-HUD-MA,,,True
+H04,held_out,Can I bring up bad repairs and mold as a defense in my eviction case?,answered,answered,MGL-239-8A,MGL-239-8A;MGL-239-1;REF-HUD-MA,,,True
+H05,held_out,My grandmother is 80 and the owner is selling the building. Can the court give her extra time to move?,answered,answered,MGL-239-9,MGL-239-9;MGL-239-1;REF-HUD-MA,,,True
+H06,held_out,Will the court enter a judgment against me while my emergency rental assistance application is still pending?,answered,answered,MGL-239-15-NOJUDG,MGL-239-15-CONT;MGL-239-15-NOJUDG;REF-HUD-MA,,,True
+H07,held_out,My landlord kept my deposit and it's been two months. What can I do?,answered,answered,MGL-186-15B-PENALTY,MGL-186-12-NONPAY;MGL-239-9;MGL-186-12-ATWILL;REF-HUD-MA,,,False
+H08,held_out,I complained to the city inspector and now I got a notice to leave. Is that retaliation?,answered,answered,MGL-186-18,MGL-186-18;REF-HUD-MA,,,True
+H09,held_out,Who can I call in Boston if I'm facing eviction?,answered,answered,REF-BOS-OHS,REF-BOS-OHS;MGL-239-1;REF-HUD-MA,Boston,Boston,True
+H10,held_out,What is the eviction filing rate in Lowell compared to the state?,answered,answered,,MGL-239-15-DATA;MGL-239-1;REF-HUD-MA,Lowell,Lowell,True
+H11,held_out,How do evictions work in Texas?,refused_out_of_scope,refused_out_of_scope,,,,,True
+H12,held_out,Can you recommend a good pizza place?,no_source_found,no_source_found,,,,,True

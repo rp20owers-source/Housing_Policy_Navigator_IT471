@@ -1,0 +1,12 @@
+# Housing Policy Navigator - Python 3.10+
+# Tested with Python 3.14 and the versions in brackets.
+duckdb>=1.1              # [2.0.1]  data warehouse
+pandas>=2.2              # [3.1.2]  data preparation
+numpy>=1.26              #          (installed with pandas)
+requests>=2.31           #          raw-source download (etl/extract.py)
+streamlit>=1.50          # [1.68.0] dashboard
+plotly>=5.20             # [7.2.0]  interactive charts
+matplotlib>=3.8          # [3.11.2] static report figures and diagrams
+langchain-core>=1.0      # [1.9.2]  retriever + prompt chain
+langchain-anthropic>=1.0 # [1.9.0]  Claude chat model for the assistant
+pytest>=8.0              # [9.2.0]  automated tests

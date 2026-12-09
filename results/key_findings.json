@@ -1,0 +1,405 @@
+{
+  "statewide_rate_per_1000_renters_2024_25": 34.5,
+  "q1_top_town": {
+    "town_name": "Randolph",
+    "filing_rate_per_1000_renters": 102.1
+  },
+  "q1_top5": [
+    {
+      "town_name": "Randolph",
+      "filing_rate_per_1000_renters": 102.1
+    },
+    {
+      "town_name": "Wareham",
+      "filing_rate_per_1000_renters": 78.0
+    },
+    {
+      "town_name": "Bridgewater",
+      "filing_rate_per_1000_renters": 76.9
+    },
+    {
+      "town_name": "Springfield",
+      "filing_rate_per_1000_renters": 74.0
+    },
+    {
+      "town_name": "Tewksbury",
+      "filing_rate_per_1000_renters": 73.4
+    }
+  ],
+  "q1_top10_by_count_towns": "Boston, Springfield, Worcester, Fall River, Lowell, New Bedford, Lynn, Brockton, Framingham, Lawrence",
+  "q1_top10_share_of_filings_pct": 46.9,
+  "q1_top10_share_of_renters_pct": 38.6,
+  "q2_burden_quartile_rates": [
+    {
+      "burden_quartile": 1,
+      "burden_from_pct": 25.6,
+      "burden_to_pct": 45.7,
+      "pooled_filings_per_1000_renters": 19.8
+    },
+    {
+      "burden_quartile": 2,
+      "burden_from_pct": 45.8,
+      "burden_to_pct": 52.7,
+      "pooled_filings_per_1000_renters": 34.6
+    },
+    {
+      "burden_quartile": 3,
+      "burden_from_pct": 52.8,
+      "burden_to_pct": 57.7,
+      "pooled_filings_per_1000_renters": 44.7
+    },
+    {
+      "burden_quartile": 4,
+      "burden_from_pct": 57.8,
+      "burden_to_pct": 75.5,
+      "pooled_filings_per_1000_renters": 37.7
+    }
+  ],
+  "q2_income_quartile_rates": [
+    {
+      "income_quartile": 1,
+      "income_from": 23011.0,
+      "income_to": 46859.0,
+      "pooled_filings_per_1000_renters": 44.9
+    },
+    {
+      "income_quartile": 2,
+      "income_from": 46964.0,
+      "income_to": 59955.0,
+      "pooled_filings_per_1000_renters": 36.9
+    },
+    {
+      "income_quartile": 3,
+      "income_from": 60265.0,
+      "income_to": 71271.0,
+      "pooled_filings_per_1000_renters": 36.6
+    },
+    {
+      "income_quartile": 4,
+      "income_from": 72045.0,
+      "income_to": 149342.0,
+      "pooled_filings_per_1000_renters": 21.3
+    }
+  ],
+  "q2_correlations": [
+    {
+      "affordability_measure": "Share of renters cost-burdened (30%+)",
+      "pearson_r": 0.239,
+      "towns": 209
+    },
+    {
+      "affordability_measure": "Share of renters severely burdened (50%+)",
+      "pearson_r": 0.142,
+      "towns": 209
+    },
+    {
+      "affordability_measure": "Median renter household income",
+      "pearson_r": -0.282,
+      "towns": 205
+    },
+    {
+      "affordability_measure": "Median gross rent",
+      "pearson_r": -0.111,
+      "towns": 209
+    },
+    {
+      "affordability_measure": "Ratio of medians (12 x median rent / median renter income)",
+      "pearson_r": 0.235,
+      "towns": 205
+    },
+    {
+      "affordability_measure": "Median rent as % of household income (Census B25071)",
+      "pearson_r": 0.197,
+      "towns": 209
+    },
+    {
+      "affordability_measure": "Poverty rate",
+      "pearson_r": 0.293,
+      "towns": 209
+    },
+    {
+      "affordability_measure": "Rental vacancy rate",
+      "pearson_r": 0.078,
+      "towns": 209
+    },
+    {
+      "affordability_measure": "Renter homes in single-family buildings",
+      "pearson_r": -0.136,
+      "towns": 209
+    },
+    {
+      "affordability_measure": "Renter homes in 20+ unit buildings",
+      "pearson_r": 0.055,
+      "towns": 209
+    },
+    {
+      "affordability_measure": "Renter homes built 1980 or later",
+      "pearson_r": 0.132,
+      "towns": 209
+    }
+  ],
+  "q3_statewide": [
+    {
+      "year": 2021,
+      "statewide_filings": 22792,
+      "change_vs_prior_year_pct": null,
+      "pct_assigned_to_a_town": 74.9
+    },
+    {
+      "year": 2022,
+      "statewide_filings": 32797,
+      "change_vs_prior_year_pct": 43.9,
+      "pct_assigned_to_a_town": 79.5
+    },
+    {
+      "year": 2023,
+      "statewide_filings": 38863,
+      "change_vs_prior_year_pct": 18.5,
+      "pct_assigned_to_a_town": 80.5
+    },
+    {
+      "year": 2024,
+      "statewide_filings": 38994,
+      "change_vs_prior_year_pct": 0.3,
+      "pct_assigned_to_a_town": 92.1
+    },
+    {
+      "year": 2025,
+      "statewide_filings": 37886,
+      "change_vs_prior_year_pct": -2.8,
+      "pct_assigned_to_a_town": 95.1
+    }
+  ],
+  "q3_highest_county_2025": {
+    "county_name": "Hampden",
+    "filings_per_1000_renters_2025": 56.2
+  },
+  "q3_lowest_county_2025": {
+    "county_name": "Nantucket",
+    "filings_per_1000_renters_2025": 11.5
+  },
+  "q4_nonpayment_share_2021": 60.7,
+  "q4_nonpayment_share_2025": 73.0,
+  "q4_nonpayment_filings_2025": 27639,
+  "q4_no_fault_share_2025": 11.2,
+  "q5_source_validation": {
+    "towns_compared": 141.0,
+    "mapc_filings_jan_jun_2022": 4216.0,
+    "warehouse_filings_full_2022": 14325.0,
+    "ratio_full_year_to_half_year": 3.4,
+    "pearson_r_town_counts": 0.992
+  },
+  "q7_outcome_shares_2018": {
+    "Mediated": 49.6,
+    "Dismissed": 22.3,
+    "Defaulted": 23.0,
+    "Heard": 4.5
+  },
+  "q7_outcome_shares_2024": {
+    "Mediated": 43.4,
+    "Dismissed": 32.2,
+    "Defaulted": 20.9,
+    "Heard": 3.3
+  },
+  "q7_default_share_range": [
+    15.8,
+    24.4
+  ],
+  "q7b_mediated_share_2023_24": {
+    "Non-payment": 40.0,
+    "Cause": 46.7,
+    "No Fault": 53.6,
+    "Foreclosure": 39.6
+  },
+  "q7b_dismissed_share_2023_24": {
+    "Non-payment": 35.4,
+    "Cause": 25.3,
+    "No Fault": 22.7,
+    "Foreclosure": 19.7
+  },
+  "q8_landlords_with_lawyer_pct": {
+    "2018": 76.0,
+    "2024": 88.7
+  },
+  "q8_tenants_with_lawyer_pct": {
+    "2018": 6.3,
+    "2024": 5.8,
+    "max": 11.2,
+    "max_year": 2021
+  },
+  "q8_corporate_landlord_pct": {
+    "2018": 64.9,
+    "2024": 76.7
+  },
+  "q8b_avg_nonpayment_judgment_usd": {
+    "2018": 3382,
+    "2024": 7712
+  },
+  "q8b_total_nonpayment_judgments_musd_2024": 98.1,
+  "q8b_landlord_share_of_judgments_pct_2024": 99.7,
+  "q9_statewide_located_filings": {
+    "avg_2018_19": 37664.0,
+    "2020": 15149.0,
+    "avg_2023_24": 37845.0,
+    "pct_change": 0.5
+  },
+  "q9_biggest_county_rise": {
+    "area": "Norfolk",
+    "pct_change_vs_2018_19": 19.7
+  },
+  "q9_biggest_county_fall": {
+    "area": "Dukes",
+    "pct_change_vs_2018_19": -22.0
+  },
+  "q9b_towns_compared": 62,
+  "q9b_towns_above_baseline": 36,
+  "q9b_top3": [
+    {
+      "town_name": "Norwood",
+      "pct_change_vs_2018_19": 111.2
+    },
+    {
+      "town_name": "Marlborough",
+      "pct_change_vs_2018_19": 70.3
+    },
+    {
+      "town_name": "Northampton",
+      "pct_change_vs_2018_19": 53.2
+    }
+  ],
+  "q9b_bottom3": [
+    {
+      "town_name": "Webster",
+      "pct_change_vs_2018_19": -26.5
+    },
+    {
+      "town_name": "North Adams",
+      "pct_change_vs_2018_19": -27.5
+    },
+    {
+      "town_name": "Yarmouth",
+      "pct_change_vs_2018_19": -28.3
+    }
+  ],
+  "q10_vacancy_quartile_rates": [
+    {
+      "vacancy_quartile": 1,
+      "vacancy_from_pct": 0.0,
+      "vacancy_to_pct": 0.6,
+      "pooled_filings_per_1000_renters": 34.1
+    },
+    {
+      "vacancy_quartile": 2,
+      "vacancy_from_pct": 0.7,
+      "vacancy_to_pct": 2.7,
+      "pooled_filings_per_1000_renters": 33.5
+    },
+    {
+      "vacancy_quartile": 3,
+      "vacancy_from_pct": 2.8,
+      "vacancy_to_pct": 4.8,
+      "pooled_filings_per_1000_renters": 35.7
+    },
+    {
+      "vacancy_quartile": 4,
+      "vacancy_from_pct": 5.0,
+      "vacancy_to_pct": 18.9,
+      "pooled_filings_per_1000_renters": 34.4
+    }
+  ],
+  "q10_corr_rental_vacancy": 0.078,
+  "q10_corr_poverty": 0.293,
+  "q10_corr_b25071": 0.197,
+  "q2d_towns_used": 205,
+  "q2d_r2": 0.224,
+  "q2d_cv_r2": 0.157,
+  "q2d_cv_r2_income_only": 0.055,
+  "q2d_cv_r2_without_housing_age": 0.095,
+  "q2d_coefficients": [
+    {
+      "measure": "Poverty rate",
+      "one_sd": 4.6,
+      "change_in_rate_per_sd": 7.3
+    },
+    {
+      "measure": "Renter homes built 1980 or later",
+      "one_sd": 16.1,
+      "change_in_rate_per_sd": 5.1
+    },
+    {
+      "measure": "Median renter household income",
+      "one_sd": 21129.3,
+      "change_in_rate_per_sd": -2.6
+    },
+    {
+      "measure": "Renter share of households",
+      "one_sd": 14.1,
+      "change_in_rate_per_sd": -2.3
+    },
+    {
+      "measure": "Renters paying 30%+ of income on rent",
+      "one_sd": 9.2,
+      "change_in_rate_per_sd": 0.7
+    },
+    {
+      "measure": "Rental vacancy rate",
+      "one_sd": 3.2,
+      "change_in_rate_per_sd": 0.4
+    }
+  ],
+  "q2d_most_above_prediction": [
+    {
+      "town_name": "Randolph",
+      "filing_rate_per_1000_renters": 102.1,
+      "predicted_rate": 35.8,
+      "difference": 66.3
+    },
+    {
+      "town_name": "Bridgewater",
+      "filing_rate_per_1000_renters": 76.9,
+      "predicted_rate": 26.4,
+      "difference": 50.5
+    },
+    {
+      "town_name": "Wareham",
+      "filing_rate_per_1000_renters": 78.0,
+      "predicted_rate": 29.5,
+      "difference": 48.5
+    },
+    {
+      "town_name": "Framingham",
+      "filing_rate_per_1000_renters": 69.0,
+      "predicted_rate": 32.0,
+      "difference": 37.0
+    },
+    {
+      "town_name": "Braintree",
+      "filing_rate_per_1000_renters": 67.4,
+      "predicted_rate": 31.1,
+      "difference": 36.3
+    }
+  ],
+  "q2d_most_below_prediction": [
+    {
+      "town_name": "Grafton",
+      "filing_rate_per_1000_renters": 11.7,
+      "predicted_rate": 30.1,
+      "difference": -18.4
+    },
+    {
+      "town_name": "Nantucket",
+      "filing_rate_per_1000_renters": 10.5,
+      "predicted_rate": 29.0,
+      "difference": -18.5
+    },
+    {
+      "town_name": "Amherst",
+      "filing_rate_per_1000_renters": 9.0,
+      "predicted_rate": 58.8,
+      "difference": -49.8
+    }
+  ],
+  "q2d_robust_without_town": "Randolph",
+  "q2d_robust_poverty_coef": 7.2,
+  "q2d_robust_housing_age_coef": 4.9
+}
