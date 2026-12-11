@@ -110,7 +110,7 @@ data/processed/ cleaned and integrated CSVs, quality and validation reports
 warehouse/      housing_navigator.duckdb
 results/        query results, figures, key findings, assistant evaluation
 docs/           report, proposal, slides, requirements checklist, data dictionary, AI-use log, demo guide,
-                team-contributions template, diagrams, app screenshots
+                team contributions, diagrams, app screenshots
 tests/          pytest suite (warehouse integrity + assistant behaviour)
 archive/        the team's earlier prototype, kept unchanged for the record (not run by the pipeline)
 ```

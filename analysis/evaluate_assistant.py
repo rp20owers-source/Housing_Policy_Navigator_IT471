@@ -16,7 +16,7 @@ On top of the three checks above, a case passes only when
 The full answers are written to results/assistant_llm_answers.md for human review.
 
 Run:  python analysis/evaluate_assistant.py            (retrieval-only, free)
-      python analysis/evaluate_assistant.py --llm      (Claude, about 24 API calls)
+      python analysis/evaluate_assistant.py --llm      (Claude, about 35 API calls)
 """
 from __future__ import annotations
 
