@@ -5,7 +5,7 @@
     "dim_year": 8,
     "dim_filing_cause": 5,
     "dim_case_outcome": 5,
-    "dim_policy_topic": 7,
+    "dim_policy_topic": 8,
     "fact_eviction_filings": 1537,
     "fact_housing_affordability": 351,
     "fact_county_filings": 70,
@@ -17,7 +17,7 @@
     "fact_case_representation": 56,
     "fact_judgments_by_cause": 35,
     "fact_outcome_year_summary": 7,
-    "policy_section": 21,
+    "policy_section": 30,
     "ref_mapc_filings_2022h1": 147,
     "etl_reconciliation": 5,
     "etl_reconciliation_outcome_reports": 7

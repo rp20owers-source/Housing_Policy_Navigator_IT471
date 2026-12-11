@@ -1,0 +1,11 @@
+{
+  "snapshot_date": "2026-12-09",
+  "policy_input_rows": 15,
+  "policy_rows": 15,
+  "duplicate_policy_rows": 0,
+  "event_input_rows": 20,
+  "synthetic_events": 20,
+  "duplicate_event_rows": 0,
+  "policy_versions": 15,
+  "human_reviewed_sections": 0
+}

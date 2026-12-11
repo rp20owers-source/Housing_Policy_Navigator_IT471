@@ -216,6 +216,6 @@
     }
   ],
   "outcome_report_tables_reconciled": "outcomes = disposed, representation = total cases, judgments by cause = judgments entered, disposed + not disposed = total (all years)",
-  "policy_sections_loaded": 21,
+  "policy_sections_loaded": 30,
   "policy_sections_rejected": []
 }

@@ -401,7 +401,7 @@ class Navigator:
                     "so I won't guess.\n\n**Practical next step**\n" +
                     "\n".join(f"- {h['plain_language_summary']} [{h['section_id']}]" for h in help_sections(self.retriever, True)) +
                     "\n\nTry asking about notices to quit, the eviction court process, rental assistance (RAFT), lockouts, "
-                    f"retaliation, or security deposits.\n\n_{DISCLAIMER}_")
+                    f"retaliation, security deposits, or repairs in Boston.\n\n_{DISCLAIMER}_")
             return AssistantAnswer(text=text, outcome="no_source_found", mode="retrieval_only")
 
         topic = docs[0].metadata["topic_name"] if docs else None

@@ -161,6 +161,20 @@
     "sha256": "a5b46b30ae56a869baa6edf991317f647f68e39aa7a82abc81ae6e51d73f86f4"
   },
   {
+    "file": "data/raw/policy/ref_boston_311.html",
+    "url": "https://www.boston.gov/departments/boston-311",
+    "retrieved_at": "2026-12-10T23:50:43+00:00",
+    "bytes": 115008,
+    "sha256": "397902ef8350b02cb802748986009e2dcf92935f07ea0d8d9383fffc8e1efc0d"
+  },
+  {
+    "file": "data/raw/policy/ref_boston_help_housing.html",
+    "url": "https://www.boston.gov/help-housing",
+    "retrieved_at": "2026-12-10T23:50:46+00:00",
+    "bytes": 128408,
+    "sha256": "08dc0203b27c1673a33d8675c442d11add2192317624a65096ae0daf487aad37"
+  },
+  {
     "file": "data/raw/evictions/outcomes_2018.html",
     "url": "https://masslandlords.net/policy/eviction-data/outcomes-2018/",
     "retrieved_at": "2026-12-09T18:35:55+00:00",

@@ -27,6 +27,7 @@ TOPICS = [
     (5, "retaliation", "Retaliation protections"),
     (6, "security_deposits", "Security deposits"),
     (7, "getting_help", "Where to get help"),
+    (8, "repairs", "Repairs and housing conditions"),
 ]
 CAUSES = {"Non-payment": "tenant-fault", "Cause": "tenant-fault", "No Fault": "no-fault",
           "Foreclosure": "other", "Unknown/Other": "other"}

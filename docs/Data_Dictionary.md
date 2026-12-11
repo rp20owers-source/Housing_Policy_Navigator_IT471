@@ -117,13 +117,13 @@ How a disposed case ended, using the outcome reports' own grouping of court reco
 
 Topics used to group the official source sections the assistant can cite.
 
-**Rows:** 7
+**Rows:** 8
 
 | Column | Type | Meaning | Values in the data |
 |---|---|---|---|
 | `topic_key` | INTEGER | Surrogate key (primary key) |  |
-| `topic_name` | VARCHAR | Short topic code used in the code and the usage log | 7 distinct, e.g. `court_process` |
-| `topic_label` | VARCHAR | Topic name shown to users | 7 distinct, e.g. `Notices to quit` |
+| `topic_name` | VARCHAR | Short topic code used in the code and the usage log | 8 distinct, e.g. `court_process` |
+| `topic_label` | VARCHAR | Topic name shown to users | 8 distinct, e.g. `Notices to quit` |
 
 ## Fact tables - filings subject area (2021-2025)
 
@@ -314,23 +314,23 @@ Case totals printed in each outcome report: disposed vs still open, judgments, a
 One row per verified excerpt of an official law or help source. The assistant may only cite these rows.
 
 **Grain:** one verified excerpt of one official source section  
-**Rows:** 21
+**Rows:** 30
 
 | Column | Type | Meaning | Values in the data |
 |---|---|---|---|
-| `section_id` | VARCHAR | Citation ID shown in answers, e.g. [MGL-186-14] | 21 distinct, e.g. `MASSGOV-DEPOSIT-DEDUCT` |
+| `section_id` | VARCHAR | Citation ID shown in answers, e.g. [MGL-186-14] | 30 distinct, e.g. `MASSGOV-DEPOSIT-DEDUCT` |
 | `topic_key` | INTEGER | Foreign key to dim_policy_topic |  |
 | `jurisdiction` | VARCHAR | Massachusetts \| Boston | `Boston`, `Massachusetts` |
 | `title` | VARCHAR | Short plain-English title of the rule |  |
-| `publisher` | VARCHAR | Official body that publishes the source | `City of Boston, Office of Housing Stability`, `Executive Office of Housing and Livable Communities (Mass.gov)`, `Massachusetts General Court`, `U.S. Department of Housing and Urban Development` |
+| `publisher` | VARCHAR | Official body that publishes the source | 7 distinct, e.g. `City of Boston` |
 | `url` | VARCHAR | Official page the excerpt was copied from |  |
-| `section_locator` | VARCHAR | Chapter / section or page heading of the excerpt | 20 distinct, e.g. `Apply for RAFT (emergency help for housing costs): What is RAFT? and Eligibility` |
+| `section_locator` | VARCHAR | Chapter / section or page heading of the excerpt | 28 distinct, e.g. `Apply for RAFT (emergency help for housing costs): How to apply and Next steps` |
 | `excerpt` | VARCHAR | verbatim, verified during ETL |  |
 | `plain_language_summary` | VARCHAR | AI-drafted, reviewed against the source and accepted |  |
 | `conditions` | VARCHAR | When the rule applies or does not, `\|` separated |  |
 | `keywords` | VARCHAR | Extra search words used by the retriever |  |
 | `source_sha256` | VARCHAR | SHA-256 of the downloaded source page (proves which version was checked) |  |
-| `retrieved_at` | VARCHAR | When the source page was downloaded (UTC) | 16 distinct, e.g. `2026-12-07T21:05:08+00:00` |
+| `retrieved_at` | VARCHAR | When the source page was downloaded (UTC) | 19 distinct, e.g. `2026-12-07T21:05:08+00:00` |
 | `review_status` | VARCHAR | Human review state of the plain-language summary | `reviewed_and_accepted` |
 
 ## Reference and audit tables

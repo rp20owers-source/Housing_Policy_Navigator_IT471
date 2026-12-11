@@ -409,6 +409,10 @@ with tabs[6]:
     st.markdown("##### Policy knowledge base (every excerpt verified verbatim against the saved official page)")
     st.dataframe(pretty(q("SELECT section_id, title, publisher, section_locator, url, review_status FROM policy_section ORDER BY section_id")),
                  hide_index=True, width="stretch")
-    manifest = json.loads((ROOT / "data" / "raw" / "extract_manifest.json").read_text(encoding="utf-8"))
+    st.markdown("##### Knowledge-base coverage by topic and jurisdiction")
+    st.dataframe(pretty(sql_file("q11_knowledge_base_coverage")), hide_index=True, width="stretch")
+    st.caption("Massachusetts sections apply in Boston too; Boston rows count Boston-only resources. Where a topic has no "
+               "verified section, the assistant says it has no source instead of guessing.")
+    manifest =json.loads((ROOT / "data" / "raw" / "extract_manifest.json").read_text(encoding="utf-8"))
     st.markdown("##### Raw source files")
     st.dataframe(pd.DataFrame(manifest)[["file", "url", "retrieved_at", "bytes"]], hide_index=True, width="stretch")

@@ -133,7 +133,7 @@ def test_policy_excerpts_are_verbatim_in_saved_official_pages(con, root):
     from transform import flat_text
     sections = pd.read_csv(root / "data" / "reference" / "policy_sections.csv")
     stored = con.execute("SELECT section_id, excerpt, source_sha256 FROM policy_section").df().set_index("section_id")
-    assert len(stored) == len(sections) == 21
+    assert len(stored) == len(sections) == 30
     for s in sections.itertuples():
         text = flat_text(root / "data" / "raw" / "policy" / s.source_file)
         assert s.excerpt in text, s.section_id
@@ -160,7 +160,7 @@ def test_policy_sources_are_official(con):
                                   "q3b_statewide_trend", "q4_filing_causes", "q5_source_validation", "q6_unallocated_quality",
                                   "q7_case_outcomes", "q7b_outcomes_by_cause", "q8_legal_representation",
                                   "q8b_money_judgments", "q9_long_run_by_county", "q9b_towns_vs_baseline",
-                                  "q10_rental_vacancy"])
+                                  "q10_rental_vacancy", "q11_knowledge_base_coverage"])
 def test_analysis_queries_return_rows(con, root, name):
     df = con.execute((root / "sql" / "analysis" / f"{name}.sql").read_text(encoding="utf-8")).df()
     assert len(df) > 0
@@ -180,7 +180,7 @@ def test_every_sql_file_is_tested(root):
               "q2b_affordability_correlations", "q2c_income_quartiles", "q2d_model_data", "q3_trend_by_county", "q3b_statewide_trend",
               "q4_filing_causes", "q5_source_validation", "q6_unallocated_quality", "q7_case_outcomes",
               "q7b_outcomes_by_cause", "q8_legal_representation", "q8b_money_judgments", "q9_long_run_by_county",
-              "q9b_towns_vs_baseline", "q10_rental_vacancy"}
+              "q9b_towns_vs_baseline", "q10_rental_vacancy", "q11_knowledge_base_coverage"}
     assert {p.stem for p in (root / "sql" / "analysis").glob("*.sql")} == tested
 
 

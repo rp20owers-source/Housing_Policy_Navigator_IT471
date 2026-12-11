@@ -54,7 +54,7 @@ Then switch on **Use Claude for answers** in the sidebar. The default model is `
 ```
 python run_pipeline.py              # transform -> load -> analysis -> assistant evaluation -> diagrams -> data dictionary
 python run_pipeline.py --download   # first re-download every raw source (needs internet)
-python run_pipeline.py --test       # also run the 97 automated tests
+python run_pipeline.py --test       # also run the 98 automated tests
 ```
 
 | Step | Script | Output |
@@ -80,6 +80,7 @@ python run_pipeline.py --test       # also run the 97 automated tests
 | Q9 | Are filings above or below 2018-19 levels, by county and town? | `q9_*.sql` | Court outcomes & long run |
 | Q10 | Are filing rates related to rental vacancy? | `q10_*.sql` | Court outcomes & long run |
 | Q5-Q6 | Do the sources agree, and what could not be assigned to a town? | `q5_*.sql`, `q6_*.sql` | Data quality & sources |
+| Q11 | Which topics does the assistant's verified knowledge base cover, and where are the gaps? | `q11_*.sql` | Data quality & sources |
 
 ## Data sources
 
@@ -89,11 +90,11 @@ python run_pipeline.py --test       # also run the 97 automated tests
 | Eviction case outcomes, representation, money judgments and town filings, 2018-2024 ([example page](https://masslandlords.net/policy/eviction-data/outcomes-2024/)) | Same MassCourts records, MassLandlords annual outcome reports | Fact tables for outcomes and the long-run town history |
 | Eviction filings by municipality, Jan-Jun 2022 ([dataset](https://datawrapper.dwcdn.net/azEC6/2/dataset.csv)) | Published Datawrapper dataset (chart azEC6), "Source: Massachusetts Trial Court", towns interpolated from ZIP codes | Independent cross-check |
 | ACS 2020-2024 5-year tables B01003, B25002, B25003, B25004, B25032, B25036, B25064, B25070, B25071, B25119, B17001, B19013 ([API](https://api.censusreporter.org/)) | U.S. Census Bureau, via Census Reporter (the Census Bureau API has required a free key since May 2026) | Renters, rent, income, rent burden, poverty, vacancy, housing stock (building size and age) |
-| Mass.gov tenant guides: [Tenants' guide to eviction](https://www.mass.gov/info-details/tenants-guide-to-eviction), [Apply for RAFT](https://www.mass.gov/how-to/apply-for-raft-emergency-help-for-housing-costs), [Security deposits and last month's rent](https://www.mass.gov/info-details/security-deposits-and-last-months-rent) | Executive Office of Housing and Livable Communities (Mass.gov) | AI assistant knowledge base (4 sections) |
-| Massachusetts General Laws c.186 s.11, 12, 14, 15B, 18, 31 and c.239 s.1, 8A, 9, 15 ([malegislature.gov](https://malegislature.gov/Laws/GeneralLaws)) | Massachusetts General Court | AI assistant knowledge base (14 sections) |
-| Boston Office of Housing Stability pages; HUD Massachusetts page | City of Boston; U.S. HUD | Referral ("where to get help") sections (3) |
+| Mass.gov tenant guides: [Tenants' guide to eviction](https://www.mass.gov/info-details/tenants-guide-to-eviction), [Apply for RAFT](https://www.mass.gov/how-to/apply-for-raft-emergency-help-for-housing-costs), [Security deposits and last month's rent](https://www.mass.gov/info-details/security-deposits-and-last-months-rent) | Executive Office of Housing and Livable Communities (Mass.gov) | AI assistant knowledge base (5 sections) |
+| Massachusetts General Laws c.186 s.11, 12, 14, 15B, 18, 31 and c.239 s.1, 8A, 9, 15 ([malegislature.gov](https://malegislature.gov/Laws/GeneralLaws)) | Massachusetts General Court | AI assistant knowledge base (19 sections) |
+| Boston pages: Office of Housing Stability, [Renting in Boston](https://www.boston.gov/renting-boston), [Boston 311](https://www.boston.gov/departments/boston-311), [Help With Housing](https://www.boston.gov/help-housing); HUD Massachusetts page | City of Boston; U.S. HUD | Referral ("where to get help") and Boston repairs sections (6) |
 
-Raw snapshots were retrieved on 7-9 December 2026 (each file's date is in `data/raw/extract_manifest.json`; Mass.gov pages on 8 December 2026) and are included in `data/raw/`. Mass.gov refuses scripted downloads (HTTP 403), so its three pages were captured in a web browser. Their SHA-256 hashes are recorded in `data/raw/policy/massgov_capture_manifest.json` and checked by the extract step and the tests. See the report for why the town-level Trial Court counts come from the MassLandlords compilation.
+Raw snapshots were retrieved on 7-10 December 2026 (each file's date is in `data/raw/extract_manifest.json`; Mass.gov pages on 8 December 2026) and are included in `data/raw/`. Mass.gov refuses scripted downloads (HTTP 403), so its three pages were captured in a web browser. Their SHA-256 hashes are recorded in `data/raw/policy/massgov_capture_manifest.json` and checked by the extract step and the tests. See the report for why the town-level Trial Court counts come from the MassLandlords compilation.
 
 ## Project layout
 
@@ -101,7 +102,7 @@ Raw snapshots were retrieved on 7-9 December 2026 (each file's date is in `data/
 app/            streamlit_app.py (dashboard), assistant.py (LangChain assistant)
 .streamlit/     config.toml (no first-run email prompt, no usage statistics)
 etl/            extract.py, transform.py, load.py
-sql/            schema.sql (fact constellation), analysis/*.sql (18 queries: business questions and data-quality checks)
+sql/            schema.sql (fact constellation), analysis/*.sql (19 queries: business questions and data-quality checks)
 analysis/       run_analysis.py, affordability_model.py (Q2d), evaluate_assistant.py, make_diagrams.py, make_data_dictionary.py
 data/raw/       downloaded source snapshots + manifest
 data/reference/ place-to-town crosswalk, policy sections, evaluation questions
@@ -111,6 +112,7 @@ results/        query results, figures, key findings, assistant evaluation
 docs/           report, proposal, slides, requirements checklist, data dictionary, AI-use log, demo guide,
                 team-contributions template, diagrams, app screenshots
 tests/          pytest suite (warehouse integrity + assistant behaviour)
+archive/        the team's earlier prototype, kept unchanged for the record (not run by the pipeline)
 ```
 
 ## Important limitations
@@ -121,6 +123,7 @@ tests/          pytest suite (warehouse integrity + assistant behaviour)
 - **Located filings only.** The statewide rate (34.5 per 1,000 renter households) counts filings that name a town; counting every filing gives about 36.8.
 - **Census vintage.** ACS 2020-2024 is the latest release; the 2021-2025 estimates are expected in January 2027.
 - **Correlation is not causation.** Town averages can hide differences between neighbourhoods and households.
-- **Not legal advice.** The assistant gives general information from official sources. The 21 plain-language summaries were AI-drafted, then reviewed against the statutes, corrected and accepted.
+- **Not legal advice.** The assistant gives general information from official sources. The 30 plain-language summaries were AI-drafted from the official text, then reviewed against it, corrected and accepted. Repairs are covered only for Boston so far.
+- **One known assistant miss.** "Can I add a roommate to my lease without the landlord's permission?" gets the notice-to-quit sections instead of "no source found" (evaluation case T12, kept on purpose; see report section 7.10).
 
 See `docs/AI_Use_and_Decision_Log.md` for how AI tools were used in building this project.

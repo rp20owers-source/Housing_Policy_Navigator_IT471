@@ -1,0 +1,98 @@
+{
+  "snapshot_date": "2026-12-09",
+  "start_date": "2026-12-01",
+  "event_set": "synthetic",
+  "coverage": [
+    {
+      "topic_name": "Emergency rental assistance navigation",
+      "jurisdiction_name": "Boston only",
+      "captured_sections": 2,
+      "source_checked_sections": 2,
+      "human_reviewed_sections": 0
+    },
+    {
+      "topic_name": "Emergency rental assistance navigation",
+      "jurisdiction_name": "Massachusetts statewide",
+      "captured_sections": 3,
+      "source_checked_sections": 3,
+      "human_reviewed_sections": 0
+    },
+    {
+      "topic_name": "Repairs and habitability",
+      "jurisdiction_name": "Boston only",
+      "captured_sections": 2,
+      "source_checked_sections": 2,
+      "human_reviewed_sections": 0
+    },
+    {
+      "topic_name": "Repairs and habitability",
+      "jurisdiction_name": "Massachusetts statewide",
+      "captured_sections": 2,
+      "source_checked_sections": 2,
+      "human_reviewed_sections": 0
+    },
+    {
+      "topic_name": "Security deposits",
+      "jurisdiction_name": "Boston only",
+      "captured_sections": 0,
+      "source_checked_sections": 0,
+      "human_reviewed_sections": 0
+    },
+    {
+      "topic_name": "Security deposits",
+      "jurisdiction_name": "Massachusetts statewide",
+      "captured_sections": 6,
+      "source_checked_sections": 6,
+      "human_reviewed_sections": 0
+    }
+  ],
+  "abstentions": [
+    {
+      "topic_name": "Emergency rental assistance navigation",
+      "total_events": 7,
+      "abstentions": 3,
+      "errors": 0,
+      "abstention_pct": 42.9
+    },
+    {
+      "topic_name": "Repairs and habitability",
+      "total_events": 6,
+      "abstentions": 1,
+      "errors": 1,
+      "abstention_pct": 16.7
+    },
+    {
+      "topic_name": "Security deposits",
+      "total_events": 7,
+      "abstentions": 1,
+      "errors": 0,
+      "abstention_pct": 14.3
+    }
+  ],
+  "source_support": [
+    {
+      "topic_name": "Emergency rental assistance navigation",
+      "answered": 4,
+      "reviewed_answers": 3,
+      "unreviewed_answers": 1,
+      "unsupported_answers": 2,
+      "unsupported_answer_pct": 66.7
+    },
+    {
+      "topic_name": "Security deposits",
+      "answered": 6,
+      "reviewed_answers": 5,
+      "unreviewed_answers": 1,
+      "unsupported_answers": 1,
+      "unsupported_answer_pct": 20.0
+    },
+    {
+      "topic_name": "Repairs and habitability",
+      "answered": 4,
+      "reviewed_answers": 3,
+      "unreviewed_answers": 1,
+      "unsupported_answers": 0,
+      "unsupported_answer_pct": 0.0
+    }
+  ]
+}

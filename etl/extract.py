@@ -70,6 +70,8 @@ REFERRAL_URLS = {
     "boston_tips_landlord": "https://www.boston.gov/departments/housing/tips-talking-your-landlord",
     "boston_renting": "https://www.boston.gov/renting-boston",
     "hud_massachusetts": "https://www.hud.gov/states/massachusetts",
+    "boston_311": "https://www.boston.gov/departments/boston-311",
+    "boston_help_housing": "https://www.boston.gov/help-housing",
 }
 # 5) Mass.gov tenant guides (the proposal's "official housing policy information from Mass.gov").
 #    Mass.gov refuses scripted downloads (HTTP 403), so these pages were captured once in a web

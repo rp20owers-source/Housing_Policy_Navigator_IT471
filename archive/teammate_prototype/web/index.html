@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Housing Policy Navigator</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/navigator.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="identity" href="#ask" aria-label="Housing Policy Navigator home">
+        <span class="mark" aria-hidden="true"><span></span></span>
+        <span>Housing Policy Navigator</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#ask" data-page="ask">Ask a question</a>
+        <a href="#warehouse" data-page="warehouse">BI reports</a>
+        <a href="#evaluation" data-page="evaluation">Evaluation</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <section id="ask" class="page">
+      <div class="intro">
+        <p class="context">Massachusetts renters · UMass Boston IT 471</p>
+        <h1>Find answers to<br class="desktop-break"> housing questions.</h1>
+        <p>Explore security deposits, repairs, and rental assistance with answers linked to official sources.</p>
+      </div>
+      <div class="question-grid">
+        <form class="card" id="ask-form">
+          <label for="scope">Where are you renting?</label>
+          <select id="scope" name="scope">
+            <option value="MA">Massachusetts (statewide)</option>
+            <option value="BOSTON">Boston</option>
+          </select>
+          <label for="question">What would you like to know?</label>
+          <textarea id="question" name="question" rows="4" required maxlength="500" placeholder="For example, what should I do if my landlord won’t make a repair?" aria-describedby="privacy"></textarea>
+          <p class="field-note" id="privacy">Keep names, addresses, and case details out of your question.</p>
+          <label class="model-option" id="model-option" hidden>
+            <input type="checkbox" id="use-model"> Use OpenAI to organize the answer
+          </label>
+          <p class="field-note" id="model-privacy" hidden>OpenAI receives the question and public source excerpts when enabled.</p>
+          <button class="primary" id="ask-button" type="submit">Find an answer <span aria-hidden="true">→</span></button>
+        </form>
+        <aside class="examples">
+          <h2>Try a question</h2>
+          <button type="button" class="example" data-scope="MA">When should my landlord return my security deposit after my written lease ends?</button>
+          <button type="button" class="example" data-scope="MA">How do I report a repair problem to my landlord?</button>
+          <button type="button" class="example" data-scope="BOSTON">How do I report a heating problem in Boston?</button>
+          <button type="button" class="example" data-scope="MA">Can you guarantee I qualify for RAFT?</button>
+          <label class="demo-option"><input type="checkbox" id="record-demo" form="ask-form"> Record the topic and outcome for the class demo</label>
+        </aside>
+      </div>
+      <p class="status" role="status" id="ask-status"></p>
+      <section id="result" class="card result" tabindex="-1" hidden>
+        <div class="result-title">
+          <h2 id="result-title">Answer</h2>
+          <p class="tag" id="result-mode"></p>
+        </div>
+        <div class="answer-text" id="result-answer"></div>
+        <div id="sources-wrap" class="sources" hidden>
+          <h3>Sources</h3>
+          <ul id="result-sources"></ul>
+        </div>
+        <p class="field-note">General housing information. For advice about your situation, contact a housing counselor or legal aid provider.</p>
+      </section>
+    </section>
+    <section id="warehouse" class="page" hidden>
+      <div class="intro compact">
+        <p class="context">Data warehouse</p>
+        <h1>BI reports</h1>
+        <p>Three read-only SQL reports track the policy collection and classroom test events.</p>
+      </div>
+      <label for="report-set">Question event data</label>
+      <select id="report-set" class="report-set">
+        <option value="synthetic">Fictional fixtures</option>
+        <option value="demo">Recorded class demo</option>
+      </select>
+      <div id="report-tables" class="stack" aria-live="polite"></div>
+    </section>
+    <section id="evaluation" class="page" hidden>
+      <div class="intro compact">
+        <p class="context">Prototype testing</p>
+        <h1>Evaluation</h1>
+        <p>Automated checks from a saved run show how the assistant uses evidence and handles unsupported requests.</p>
+      </div>
+      <div id="evaluation-tables" class="stack" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer class="shell footer">Housing Policy Navigator <span>·</span> IT 471 class prototype</footer>
+</body>
+</html>
