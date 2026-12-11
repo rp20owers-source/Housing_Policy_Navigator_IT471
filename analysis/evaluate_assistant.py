@@ -4,7 +4,7 @@ Default (free, no API key): retrieval-only mode. A case passes when (1) the outc
 (answered / refused_out_of_scope / no_source_found), (2) the expected official section is among
 the cited sources, and (3) the expected town's statistics were looked up. 'development' cases were
 used while tuning the retriever; 'held_out' cases were written separately and not used for tuning;
-'teammate' cases were adapted from the team's earlier prototype (T12 is a documented known failure).
+'teammate' cases were adapted from the team's earlier prototype (T12 failed until decision D28).
 
 --llm (paid, needs ANTHROPIC_API_KEY or `ant auth login`): the same questions answered by Claude.
 On top of the three checks above, a case passes only when

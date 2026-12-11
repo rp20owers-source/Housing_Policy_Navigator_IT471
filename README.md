@@ -54,7 +54,7 @@ Then switch on **Use Claude for answers** in the sidebar. The default model is `
 ```
 python run_pipeline.py              # transform -> load -> analysis -> assistant evaluation -> diagrams -> data dictionary
 python run_pipeline.py --download   # first re-download every raw source (needs internet)
-python run_pipeline.py --test       # also run the 110 automated tests
+python run_pipeline.py --test       # also run the 120 automated tests
 ```
 
 | Step | Script | Output |
@@ -124,6 +124,6 @@ archive/        the team's earlier prototype, kept unchanged for the record (not
 - **Census vintage.** ACS 2020-2024 is the latest release; the 2021-2025 estimates are expected in January 2027.
 - **Correlation is not causation.** Town averages can hide differences between neighbourhoods and households.
 - **Not legal advice.** The assistant gives general information from official sources. The 30 plain-language summaries were AI-drafted from the official text, then reviewed against it, corrected and accepted. Repairs are covered only for Boston so far.
-- **One known assistant miss.** "Can I add a roommate to my lease without the landlord's permission?" gets the notice-to-quit sections instead of "no source found" (evaluation case T12, kept on purpose; see report section 7.10).
+- **Keyword retrieval.** The assistant matches keyword phrases and words, not meaning, so a question worded in an unexpected way can get "no source found" even when a section covers it; it says so rather than guessing. All 42 evaluation questions pass, but two of them (H07, T12) led to fixes, so the report also gives the first-run scores (section 7.10).
 
 See `docs/AI_Use_and_Decision_Log.md` for how AI tools were used in building this project.

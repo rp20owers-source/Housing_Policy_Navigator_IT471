@@ -52,6 +52,12 @@ class BrokenModel(BaseChatModel):
     ("My landlord wants first, last, security and a broker fee. Is that legal?", "MGL-186-15B-LIMIT"),
     ("My RAFT application was denied, what now?", "MASSGOV-RAFT-STATUS"),
     ("How do I report a heating problem in Boston?", "REF-BOS-311"),
+    ("What is RAFT?", "MASSGOV-RAFT-APPLY"),
+    ("I owe $3000 in back rent", "MASSGOV-RAFT-APPLY"),
+    ("Can I set up a repayment plan with my Boston landlord?", "REF-BOS-REPAY"),
+    ("My landlord says I have to leave in 3 days", "MGL-239-1"),
+    ("My lease ends next month, do I have to move?", "MGL-239-1"),
+    ("Can my landlord keep my last month's rent?", "MGL-186-15B-LIMIT"),
 ])
 def test_retriever_finds_the_right_law(nav, question, section):
     ids = [d.metadata["section_id"] for d in nav.retriever.invoke(question)]
@@ -212,11 +218,10 @@ def test_usage_log_stores_no_question_text(nav, tmp_path):
     assert "Jane" not in flat and "Main St" not in flat
 
 
-# T12 ("Can I add a roommate to my lease without the landlord's permission?", from the teammate's prototype) is a
-# known retrieval failure, kept in the evaluation on purpose: the single word "lease" matches the notice-to-quit
-# sections, so the assistant answers instead of saying it has no source. Two fixes were tried and each broke other
-# questions (report section 7.10), so it is reported rather than tuned away. If it starts passing, update this set.
-KNOWN_FAILURES = ["T12"]
+# Every reference question must pass. T12 ("Can I add a roommate to my lease without the landlord's permission?", from
+# the teammate's prototype) failed until keyword matching kept negations and stopped one shared word from being enough
+# (decision D28); it stays in the set so that weakness cannot come back unnoticed.
+KNOWN_FAILURES: list[str] = []
 
 
 def test_evaluation_set_passes(nav, root):
@@ -313,3 +318,29 @@ def test_town_only_answer_says_no_source_and_gives_help(nav):
     assert text.startswith("**Short answer** - This tool's verified sources do not answer that question directly")
     assert "**Practical next step**" in text and "[REF-HUD-MA]" in text
     assert "**Local data**" in text and "Springfield (Hampden County)" in text and DISCLAIMER in text
+
+
+# ----------------------------------------------------------------------------- keyword matching rules (D28)
+def test_negated_keyword_needs_a_negation(nav):
+    """'no lease' must not match every question that mentions a lease, but must match "I don't have a lease"."""
+    assert nav.ask("Can I add a roommate to my lease without the landlord's permission?").outcome == "no_source_found"
+    ids = [d.metadata["section_id"] for d in nav.retriever.invoke("I don't have a lease and pay month to month")]
+    assert "MGL-186-12-ATWILL" in ids
+
+
+def test_curly_apostrophes_are_understood(nav):
+    straight = [d.metadata["section_id"] for d in nav.retriever.invoke("I don't have a lease and pay month to month")]
+    curly = [d.metadata["section_id"] for d in nav.retriever.invoke("I don\u2019t have a lease and pay month to month")]
+    assert curly == straight
+
+
+def test_one_shared_word_is_not_enough(nav):
+    """A question that shares a single word with a section's title and summary gets no source, not a weak match."""
+    assert nav.retriever.invoke("What about my lease?") == []
+
+
+def test_possessives_and_repeated_words(nav):
+    """"month's" reads as "month", but the keyword "month to month" needs "month" twice, and "6 months" needs the 6."""
+    assert assistant._tokens("my landlord's lawyer, what's next") == ["landlord", "lawyer", "next"]
+    ids = [d.metadata["section_id"] for d in nav.retriever.invoke("Can my landlord keep my last month's rent?")]
+    assert "MGL-186-12-ATWILL" not in ids and "MGL-239-9" not in ids

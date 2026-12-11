@@ -25,6 +25,7 @@ import math
 import os
 import pathlib
 import re
+from collections import Counter
 from dataclasses import dataclass, field
 
 import duckdb
@@ -87,8 +88,31 @@ def _stem(t: str) -> str:
     return t[:-1] if len(t) > 3 and t.endswith("s") and not t.endswith("ss") else t
 
 
+def _words(text: str) -> list[str]:
+    words = re.findall(r"[a-z0-9']+", text.lower().replace("\u2019", "'"))   # phones type a curly apostrophe
+    # "landlord's" -> "landlord", "what's" -> "what"; contractions such as "don't" keep their apostrophe
+    return [w[:-2] if w.endswith("'s") else w.strip("'") for w in words]
+
+
 def _tokens(text: str) -> list[str]:
-    return [_stem(t) for t in re.findall(r"[a-z0-9']+", text.lower()) if t not in STOPWORDS and len(t) > 1]
+    return [_stem(t) for t in _words(text) if t not in STOPWORDS and len(t) > 1]
+
+
+NEGATION = "<not>"
+NEGATION_WORDS = {"no", "not", "never", "nothing", "none", "dont", "doesnt", "didnt", "wont", "cant", "isnt", "wasnt",
+                  "arent", "werent", "havent", "hasnt", "hadnt", "shouldnt", "wouldnt", "couldnt"}
+
+
+def _phrase_tokens(text: str) -> list[str]:
+    """Tokens for keyword matching. Unlike _tokens, a negation ("no", "not", "don't", "won't", ...) is kept as one shared
+    token, so the keyword "no lease" needs a negation in the question instead of matching every mention of a lease."""
+    out = []
+    for t in _words(text):
+        if t.replace("'", "") in NEGATION_WORDS or t.endswith("n't"):
+            out.append(NEGATION)
+        elif t not in STOPWORDS and (len(t) > 1 or t.isdigit()):   # keep "6" so "6 months" is not just "months"
+            out.append(_stem(t))
+    return out
 
 
 class PolicyRetriever(BaseRetriever):
@@ -105,15 +129,16 @@ class PolicyRetriever(BaseRetriever):
         return cls(sections=rows.to_dict("records"), **kw)
 
     def score(self, question: str, s: dict) -> float:
-        qt = set(_tokens(question))
+        qt, qp = set(_tokens(question)), Counter(_phrase_tokens(question))
         score = 0.0
         for phrase in (s.get("keywords") or "").split("|"):
-            pt = set(_tokens(phrase))
-            if pt and pt <= qt:                     # every word of the keyword phrase is in the question
-                score += 3.0 if len(pt) > 1 else 2.0
-        specific = qt - GENERIC
-        score += 1.5 * len(specific & set(_tokens(s["title"])))
-        score += 0.5 * len(specific & set(_tokens(s["plain_language_summary"])))
+            pt = Counter(_phrase_tokens(phrase))
+            if pt and pt <= qp:                     # every word of the keyword phrase is in the question ("month to
+                score += 3.0 if len(pt) > 1 else 2.0  # month" needs "month" twice, so "last month's rent" is no match)
+        title, summary = set(_tokens(s["title"])), set(_tokens(s["plain_language_summary"]))
+        # each other question word counts once (1.5 in the title, else 0.5 in the summary), so one shared word on its
+        # own can never reach min_score: an answer needs a keyword phrase or several matching words
+        score += sum(1.5 if w in title else 0.5 if w in summary else 0.0 for w in qt - GENERIC)
         if s.get("topic_name") == "getting_help":
             score *= 0.8                            # prefer the law itself; help pages are added separately
         return score

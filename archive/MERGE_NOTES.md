@@ -36,9 +36,9 @@ prototype used a Massachusetts/Boston selector that our assistant does not have.
 - T13 and T20 failed because we had mistranslated the prototype's expected answers. The prototype expected the
   Boston shelter list and Boston's eviction-help referral, and the assistant gave both, so the expectations were
   corrected.
-- T12 ("Can I add a roommate to my lease without the landlord's permission?") is a real retrieval failure. Two fixes
-  were tried and each broke other questions, so it stays in the evaluation as the one documented known failure
-  (`KNOWN_FAILURES` in `tests/test_assistant.py`).
+- T12 ("Can I add a roommate to my lease without the landlord's permission?") was a real retrieval failure. Two quick
+  fixes each broke other questions; it was then fixed by changing two general keyword-matching rules (decision D28 in
+  `docs/AI_Use_and_Decision_Log.md`), and all 18 teammate questions now pass.
 
 ## SQL reports (`teammate_prototype/sql/`)
 
