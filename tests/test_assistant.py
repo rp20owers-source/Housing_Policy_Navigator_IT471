@@ -46,6 +46,12 @@ class BrokenModel(BaseChatModel):
     ("I applied for RAFT. Can the court still enter a judgment against me?", "MGL-239-15-NOJUDG"),
     ("I complained to the board of health and now my landlord wants to evict me", "MGL-186-18"),
     ("My landlord kept my security deposit after I moved out", "MGL-186-15B-RETURN"),
+    ("My landlord never gave me a receipt for my deposit", "MGL-186-15B-RECEIPT"),
+    ("Do I get interest on my security deposit?", "MGL-186-15B-ACCOUNT"),
+    ("Can my landlord charge me for damage that was already there when I moved in?", "MGL-186-15B-DEDUCT"),
+    ("My landlord wants first, last, security and a broker fee. Is that legal?", "MGL-186-15B-LIMIT"),
+    ("My RAFT application was denied, what now?", "MASSGOV-RAFT-STATUS"),
+    ("How do I report a heating problem in Boston?", "REF-BOS-311"),
 ])
 def test_retriever_finds_the_right_law(nav, question, section):
     ids = [d.metadata["section_id"] for d in nav.retriever.invoke(question)]
@@ -282,3 +288,28 @@ def test_town_answer_includes_model_prediction(nav):
     small = nav.ask("What is the eviction filing rate in Gosnold?").text
     assert "Gosnold" in small and "predicts" not in small
 
+
+# ----------------------------------------------------------------------------- Boston-only resources
+def test_boston_only_sections_are_not_used_for_another_town(nav):
+    """A question about Lowell must not be answered with Boston's shelter or housing-office pages."""
+    ans = nav.ask("I'm about to be homeless in Lowell, who can help?")
+    assert [s["town_name"] for s in ans.stats] == ["Lowell"]
+    assert all(s.get("jurisdiction") != "Boston" for s in ans.sources), [s["section_id"] for s in ans.sources]
+
+
+def test_boston_question_gets_boston_resources(nav):
+    ans = nav.ask("I'm about to be homeless in Boston, who can help?")
+    assert "REF-BOS-SHELTER" in [s["section_id"] for s in ans.sources]
+
+
+def test_boston_and_another_town_keeps_boston_resources(nav):
+    ans = nav.ask("Where can I find shelter in Boston or Cambridge tonight?")
+    assert "REF-BOS-SHELTER" in [s["section_id"] for s in ans.sources]
+
+
+def test_town_only_answer_says_no_source_and_gives_help(nav):
+    """No verified section matches, but a town is named: say so plainly, then help, then the town's numbers."""
+    text = nav.ask("There are mice in my apartment in Springfield and the landlord ignores me").text
+    assert text.startswith("**Short answer** - This tool's verified sources do not answer that question directly")
+    assert "**Practical next step**" in text and "[REF-HUD-MA]" in text
+    assert "**Local data**" in text and "Springfield (Hampden County)" in text and DISCLAIMER in text

@@ -1,11 +1,12 @@
-"""Evaluate the assistant on 24 reference questions.
+"""Evaluate the assistant on the reference questions in data/reference/assistant_eval_questions.csv.
 
 Default (free, no API key): retrieval-only mode. A case passes when (1) the outcome matches
 (answered / refused_out_of_scope / no_source_found), (2) the expected official section is among
 the cited sources, and (3) the expected town's statistics were looked up. 'development' cases were
-used while tuning the retriever; 'held_out' cases were written separately and not used for tuning.
+used while tuning the retriever; 'held_out' cases were written separately and not used for tuning;
+'teammate' cases were adapted from the team's earlier prototype (T12 is a documented known failure).
 
---llm (paid, needs ANTHROPIC_API_KEY or `ant auth login`): the same 24 questions answered by Claude.
+--llm (paid, needs ANTHROPIC_API_KEY or `ant auth login`): the same questions answered by Claude.
 On top of the three checks above, a case passes only when
   (4) the answer really came from Claude (no fallback),
   (5) every [section ID] Claude cites is one of the sources it was given (no invented citations),

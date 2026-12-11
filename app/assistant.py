@@ -304,6 +304,19 @@ def retrieval_only_answer(question: str, docs: list[Document], help_secs: list[d
     return "\n".join(parts)
 
 
+def stats_only_answer(question: str, help_secs: list[dict], stats: list[dict], state_rate: float) -> str:
+    """Answer when no verified section matches but the question names a town: say so, then help and the town's numbers."""
+    towns = " and ".join(s["town_name"] for s in stats)
+    short = (stats_short_answer(stats, state_rate) if STATS_QUESTION.search(question) else None) or (
+        "This tool's verified sources do not answer that question directly, so I won't guess. Below are places to get "
+        f"help and the eviction statistics for {towns}.")
+    parts = [f"**Short answer** - {short}"]
+    if help_secs:
+        parts += ["", "**Practical next step**"] + [f"- {h['plain_language_summary']} [{h['section_id']}]" for h in help_secs]
+    parts += ["", "**Local data**"] + local_data_bullets(stats, state_rate) + ["", f"_{DISCLAIMER}_"]
+    return "\n".join(parts)
+
+
 def local_data_bullets(stats: list[dict], state_rate: float) -> list[str]:
     """One Markdown bullet per line of statistics (statewide first, then each town)."""
     return [f"- {line}" for line in stats_text(stats, state_rate).splitlines()]
@@ -394,7 +407,9 @@ class Navigator:
         for s in stats:
             s["predicted_rate"] = self.predicted.get(s["town_name"])
         boston = "boston" in question.lower() or any(t == "Boston" for t in towns)
-        help_secs = [h for h in help_sections(self.retriever, boston) if h["section_id"] not in {d.metadata["section_id"] for d in docs}]
+        if towns and not boston:  # the question is about another town, where Boston-only resources do not apply
+            docs = [d for d in docs if d.metadata["jurisdiction"] != "Boston"]
+        help_secs =[h for h in help_sections(self.retriever, boston) if h["section_id"] not in {d.metadata["section_id"] for d in docs}]
 
         if not docs and not stats:
             text = ("**Short answer** - I couldn't find an official source in this tool's collection that answers that question, "
@@ -424,13 +439,13 @@ class Navigator:
                 if docs:
                     text = retrieval_only_answer(question, docs, help_secs, stats, self.state_rate)
                 else:
-                    text = "**Local data**\n" + "\n".join(local_data_bullets(stats, self.state_rate)) + f"\n\n_{DISCLAIMER}_"
+                    text = stats_only_answer(question, help_secs, stats, self.state_rate)
                 return AssistantAnswer(text=text, outcome="answered", mode="retrieval_only", sources=cited, stats=stats, topic=topic, note=note)
 
         if docs:
             text = retrieval_only_answer(question, docs, help_secs, stats, self.state_rate)
         else:
-            text = "**Local data**\n" + "\n".join(local_data_bullets(stats, self.state_rate)) + f"\n\n_{DISCLAIMER}_"
+            text = stats_only_answer(question, help_secs, stats, self.state_rate)
         return AssistantAnswer(text=text, outcome="answered", mode="retrieval_only", sources=cited, stats=stats, topic=topic)
 
 

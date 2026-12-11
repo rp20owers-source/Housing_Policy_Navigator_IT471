@@ -149,6 +149,23 @@ def test_massgov_browser_captures_match_recorded_hashes(root):
         assert hashlib.sha256((root / e["file"]).read_bytes()).hexdigest() == e["sha256"], e["file"]
 
 
+def test_every_policy_source_page_is_in_the_manifest(root):
+    """Each knowledge-base section's saved page has a manifest entry (URL, retrieval time, hash)."""
+    sections = pd.read_csv(root / "data" / "reference" / "policy_sections.csv")
+    files = {e["file"] for e in json.loads((root / "data" / "raw" / "extract_manifest.json").read_text(encoding="utf-8"))}
+    missing = {f for f in sections.source_file if f"data/raw/policy/{f}" not in files}
+    assert not missing
+
+
+def test_knowledge_base_coverage_query_counts_every_section(con, root):
+    """Q11 lists every topic for both jurisdictions, and its counts add up to the policy_section table."""
+    cov = con.execute((root / "sql" / "analysis" / "q11_knowledge_base_coverage.sql").read_text(encoding="utf-8")).df()
+    topics = con.execute("SELECT COUNT(*) FROM dim_policy_topic").fetchone()[0]
+    assert len(cov) == 2 * topics and set(cov.jurisdiction) == {"Massachusetts", "Boston"}
+    assert cov.verified_sections.sum() == con.execute("SELECT COUNT(*) FROM policy_section").fetchone()[0]
+    assert (cov.statute_sections + cov.guide_sections == cov.verified_sections).all()
+
+
 def test_policy_sources_are_official(con):
     hosts = con.execute("SELECT DISTINCT regexp_extract(url, 'https?://([^/]+)', 1) FROM policy_section").fetchall()
     assert {h[0] for h in hosts} <= {"malegislature.gov", "www.mass.gov", "mass.gov", "www.boston.gov", "boston.gov",

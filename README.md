@@ -54,7 +54,7 @@ Then switch on **Use Claude for answers** in the sidebar. The default model is `
 ```
 python run_pipeline.py              # transform -> load -> analysis -> assistant evaluation -> diagrams -> data dictionary
 python run_pipeline.py --download   # first re-download every raw source (needs internet)
-python run_pipeline.py --test       # also run the 98 automated tests
+python run_pipeline.py --test       # also run the 110 automated tests
 ```
 
 | Step | Script | Output |

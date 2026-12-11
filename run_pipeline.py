@@ -20,7 +20,7 @@ STEPS = [
     ("Transform: clean, standardise and integrate raw sources", "etl/transform.py"),
     ("Load: rebuild the DuckDB star schema and validate it", "etl/load.py"),
     ("Analysis: run the business-question SQL and draw charts", "analysis/run_analysis.py"),
-    ("Evaluate the assistant on 24 reference questions", "analysis/evaluate_assistant.py"),
+    ("Evaluate the assistant on the reference questions", "analysis/evaluate_assistant.py"),
     ("Draw the architecture and star-schema diagrams", "analysis/make_diagrams.py"),
     ("Write the data dictionary from the warehouse", "analysis/make_data_dictionary.py"),
 ]

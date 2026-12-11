@@ -278,7 +278,9 @@ def parse_mapc() -> pd.DataFrame:
 # ----------------------------------------------------------------------------- policy
 def build_policy() -> tuple[pd.DataFrame, list[dict]]:
     rows, rejected = [], []
-    for r in csv.DictReader(open(REF / "policy_sections.csv", encoding="utf-8")):
+    with open(REF / "policy_sections.csv", encoding="utf-8") as f:
+        sections = list(csv.DictReader(f))
+    for r in sections:
         src = RAW / "policy" / r["source_file"]
         text = flat_text(src)
         if r["excerpt"] not in text:  # R9

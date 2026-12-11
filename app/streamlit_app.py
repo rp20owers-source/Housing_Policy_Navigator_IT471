@@ -343,6 +343,8 @@ with tabs[5]:
     st.subheader("Ask the Navigator")
     st.caption("Plain-language answers about Massachusetts eviction and tenant law, grounded in verified official sources. "
                "Mention a city or town to include its eviction statistics. Do not enter names, addresses or case numbers.")
+    st.caption("Covers notices to quit, the eviction court process, tenant defenses, rental assistance (RAFT), retaliation, "
+               "lockouts and utility shut-offs, security deposits, and repairs, shelter and housing help in Boston.")
     if "chat" not in st.session_state:
         st.session_state.chat = []
     examples = ["I got a 14-day notice to quit for unpaid rent. What does it mean?",
@@ -385,7 +387,7 @@ with tabs[5]:
         st.session_state.chat.append({"role": "assistant", "content": ans.text})
         try:
             nav_mod.log_question(ans)
-        except Exception:
+        except Exception:  # the usage log is optional and must never stop an answer from showing
             pass
     log = nav_mod.read_log()
     if log is not None and not log.empty:

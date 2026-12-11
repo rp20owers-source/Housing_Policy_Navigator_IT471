@@ -74,7 +74,8 @@ def main() -> None:
     towns = pd.read_csv(PROC / "acs_towns.csv")
     counties = pd.read_csv(PROC / "acs_counties.csv")
     mapc = pd.read_csv(PROC / "mapc_filings_2022h1.csv")
-    xwalk = {r["place_name"]: r["town_name"] for r in csv.DictReader(open(ROOT / "data/reference/place_to_town_crosswalk.csv", encoding="utf-8"))}
+    with open(ROOT / "data/reference/place_to_town_crosswalk.csv", encoding="utf-8") as f:
+        xwalk = {r["place_name"]: r["town_name"] for r in csv.DictReader(f)}
     mapc["town_name"] = mapc["place_name"].map(lambda p: xwalk.get(p) or p)
 
     # ---- dimensions

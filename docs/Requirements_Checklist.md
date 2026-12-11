@@ -52,13 +52,13 @@ This checklist maps every requirement in the course's *IT471 Project Overview* a
 | `docs/Team_Contributions.md` | Template for the team to fill in, if the instructor asks for contributions |
 | `docs/Requirements_Checklist.md` | This checklist |
 | `docs/Data_Dictionary.md` | Every table and column (generated from the warehouse) |
-| `docs/AI_Use_and_Decision_Log.md` | AI tools used, decisions D1-D26, summary review, items for the team |
+| `docs/AI_Use_and_Decision_Log.md` | AI tools used, decisions D1-D27, summary review, items for the team |
 | `README.md`, `START_APP.cmd`, `requirements.txt` | How to install and run |
 | `app/`, `etl/`, `sql/`, `analysis/`, `run_pipeline.py`, `tests/` | Source code, SQL and tests |
 | `data/`, `warehouse/`, `results/` | Raw snapshots, reference files, processed data, the DuckDB warehouse, query results and charts |
 | `archive/` | The team's earlier prototype, unchanged, with `MERGE_NOTES.md` on what was carried over (not run by the pipeline) |
 
-The ZIP was checked by extracting it into an empty folder, installing the requirements in a new Python environment, running `run_pipeline.py --test` (identical results, 41/42 evaluation with the one documented known failure, 98 tests passing) and starting the app with `START_APP.cmd`.
+The ZIP was checked by extracting it into an empty folder, installing the requirements in a new Python environment, running `run_pipeline.py --test` (identical results, 41/42 evaluation with the one documented known failure, 110 tests passing) and starting the app with `START_APP.cmd`.
 
 ## 5. Open items for the team
 
