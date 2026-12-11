@@ -49,7 +49,7 @@ This checklist maps every requirement in the course's *IT471 Project Overview* a
 | `docs/IT471_Project_Proposal.pdf` / `.docx` | Approved proposal |
 | `docs/Demo_Guide.md` | 8-minute demo script |
 | `docs/IT471_Housing_Policy_Navigator_Slides.pptx` | 14-slide presentation with speaker notes and a presenter for each slide (every number comes from `results/`) |
-| `docs/Team_Contributions.md` | Who led each part of the project, who helped, and who presents each slide, with a sign-off line for each member |
+| `docs/Team_Contributions.md`, `docs/IT471_Team_Contributions.pdf` / `.docx` | Who led each part of the project, who helped, and who presents each slide, with a sign-off line for each member (the PDF and Word files are the same page, ready to print or submit) |
 | `docs/Requirements_Checklist.md` | This checklist |
 | `docs/Data_Dictionary.md` | Every table and column (generated from the warehouse) |
 | `docs/AI_Use_and_Decision_Log.md` | AI tools used, decisions D1-D29, summary review, items for the team |
